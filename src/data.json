@@ -1,7 +1,11 @@
 {
-  "generated_at": "2026-12-22T08:30:00+01:00",
-  "note": "Complete deduplicated catalog of ALL repos, skills, UI libraries, shader/VFX/motion libraries, MCP servers, tools, and reference sites across ALL 13 saved reels plus 16 entries from Scout research plus 2 user submissions (Open UI link, Atlas Stripe Motion uploaded skill ZIP) in main.reels (including DhNirg5qY40 and DhK22nRMFRY). Note: exprmntl/orb-ui, dickwu/apple-design-skill, and naplesblue/apple-design-skill are included as verified disambiguation/alternative entries flagged during research.",
+  "generated_at": "2026-12-22T20:10:00+01:00",
+  "note": "Complete deduplicated catalog of ALL repos, skills, UI libraries, shader/VFX/motion libraries, MCP servers, tools, and reference sites across ALL 17 saved reels plus 16 entries from Scout research plus 2 user submissions (Open UI link, Atlas Stripe Motion uploaded skill ZIP) in main.reels (including DhQpVdHR1M9, DhQijQEROr4, Df0mrzht2q1 and DffEWqKhKWo). Note: exprmntl/orb-ui, dickwu/apple-design-skill, and naplesblue/apple-design-skill are included as verified disambiguation/alternative entries flagged during research.",
   "saved_reels_included": [
+    "https://www.instagram.com/reel/DffEWqKhKWo/",
+    "https://www.instagram.com/reel/Df0mrzht2q1/",
+    "https://www.instagram.com/reel/DhQijQEROr4/",
+    "https://www.instagram.com/reel/DhQpVdHR1M9/",
     "https://www.instagram.com/reel/DhK22nRMFRY/",
     "https://www.instagram.com/reel/DhNirg5qY40/",
     "https://www.instagram.com/reel/DhNwQCwKPzW/",
@@ -17,20 +21,21 @@
     "https://www.instagram.com/reel/DgDL0qsR_uD/"
   ],
   "pending_reels_not_yet_in_db": [],
-  "total_items": 93,
+  "total_items": 99,
   "items": [
     {
       "name": "Taste Skill (Leonxlnx/taste-skill)",
       "type": "skill",
       "repo_url": "https://github.com/Leonxlnx/taste-skill",
-      "site_url": null,
+      "site_url": "https://tasteskill.dev",
       "license": "MIT",
       "pricing": "free — open-source MIT skill repo",
-      "stars": 132014,
+      "stars": 132388,
       "description": "AI agent skill focused on art direction, distinctive design, reference images, and browser checks.",
       "caveats": "In DerxrOmTkCt (caption only), mapping 'Taste' to Leonxlnx/taste-skill was inferred by name and description match.",
       "source_reel_urls": [
-        "https://www.instagram.com/reel/DerxrOmTkCt/"
+        "https://www.instagram.com/reel/DerxrOmTkCt/",
+        "https://www.instagram.com/reel/DhQijQEROr4/"
       ],
       "preferred_stack": false,
       "image": "assets/taste-skill-leonxlnx-taste-skill.webp",
@@ -83,12 +88,13 @@
       "site_url": "https://impeccable.style/",
       "license": "Apache-2.0",
       "pricing": "free — open-source Apache-2.0 skill & site",
-      "stars": 129205,
+      "stars": 129656,
       "description": "Design vocabulary and layout/typography/color polish skill for AI coding agents.",
       "caveats": "Source reel DerxrOmTkCt was processed from caption only (video not fetched).",
       "source_reel_urls": [
         "https://www.instagram.com/reel/DerxrOmTkCt/",
-        "https://www.instagram.com/reel/DhNirg5qY40/"
+        "https://www.instagram.com/reel/DhNirg5qY40/",
+        "https://www.instagram.com/reel/DhQijQEROr4/"
       ],
       "preferred_stack": false,
       "image": "assets/impeccable.webp",
@@ -140,13 +146,14 @@
       "site_url": "https://aiforui.dev/skills/apple-design",
       "license": "MIT",
       "pricing": "free — open-source MIT skills repo (npx skills@latest add emilkowalski/skills)",
-      "stars": 67157,
+      "stars": 67408,
       "description": "Design & motion engineering skills for AI agents, including the viral apple-design sub-skill (17 sections translating WWDC 2018/2020/2026 talks to web CSS/JS).",
       "caveats": "Not made by Apple. DgTFLQespZg claims '8 key rules' — actually SKILL.md has 17 numbered sections (§16 covers Apple's 8 WWDC 2026 Principles; interruptibility is §3, momentum §6, depth §12). Referenced across 3 reels.",
       "source_reel_urls": [
         "https://www.instagram.com/reel/DerxrOmTkCt/",
         "https://www.instagram.com/reel/DgQVS1SR235/",
-        "https://www.instagram.com/reel/DgTFLQespZg/"
+        "https://www.instagram.com/reel/DgTFLQespZg/",
+        "https://www.instagram.com/reel/DhQijQEROr4/"
       ],
       "preferred_stack": false,
       "image": "assets/emil-kowalski-skills-incl-apple-design.webp",
@@ -452,11 +459,12 @@
       "site_url": "https://canvasui.dev/",
       "license": "MIT + Commons Clause v1.0 (source-available, NOT OSI open source)",
       "pricing": "free for personal/commercial apps & SaaS — resale/standalone redistribution prohibited under Commons Clause",
-      "stars": 6009,
+      "stars": 6055,
       "description": "TypeScript UI library focused on canvas-driven visual components and interactions.",
       "caveats": "MIT + Commons Clause v1.0 means source-available, NOT OSI-approved open source; you cannot resell or redistribute components standalone.",
       "source_reel_urls": [
-        "https://www.instagram.com/reel/DhNirg5qY40/"
+        "https://www.instagram.com/reel/DhNirg5qY40/",
+        "https://www.instagram.com/reel/DffEWqKhKWo/"
       ],
       "preferred_stack": false,
       "image": "assets/canvas-ui.webp",
@@ -536,11 +544,12 @@
       "site_url": "https://shaders.paper.design/",
       "license": "Apache-2.0",
       "pricing": "free — 100% free & open-source (@paper-design/shaders & @paper-design/shaders-react v0.0.84; Paper's separate hosted editor at paper.design is freemium)",
-      "stars": 4248,
+      "stars": 4253,
       "description": "Zero-dependency HTML canvas / WebGL shader components for React and vanilla JS (mesh gradients, dot orbits, god rays, liquid metal, noise).",
       "caveats": "README warns to pin your dependency version because breaking changes ship under 0.0.x versioning. Paper's cloud editor is separate from the OSS npm packages.",
       "source_reel_urls": [
-        "https://www.instagram.com/reel/DhK22nRMFRY/"
+        "https://www.instagram.com/reel/DhK22nRMFRY/",
+        "https://www.instagram.com/reel/DffEWqKhKWo/"
       ],
       "preferred_stack": false,
       "image": "assets/paper-shaders.webp",
@@ -1650,10 +1659,12 @@
       "site_url": "https://motion-primitives.com/docs",
       "license": null,
       "pricing": "preferred stack (see site for details)",
-      "stars": null,
+      "stars": 7305,
       "description": "Preferred UI & motion primitives library for React/Next.js/Tailwind/shadcn projects (from team memory).",
       "caveats": "Added from team memory preferred stack; stars/license/pricing not re-checked in this run.",
-      "source_reel_urls": [],
+      "source_reel_urls": [
+        "https://www.instagram.com/reel/Df0mrzht2q1/"
+      ],
       "preferred_stack": true,
       "image": "assets/motion-primitives.webp",
       "source": "Instagram reel",
@@ -1978,7 +1989,8 @@
       "description": "Open-source React 19 + Tailwind CSS 4 + Motion component platform and shadcn registry: animated UI, blocks, dashboards and templates, with MCP and llms.txt.",
       "caveats": "ui.watermelon.sh did not resolve (NXDOMAIN) when checked on 22 Dec 2026, though the GitHub repos are still active; preview is from the GitHub repo. The registry repo is spelled watermellon-registry (108 stars).",
       "source_reel_urls": [
-        "https://www.instagram.com/reel/DgKmsp3xCkv/"
+        "https://www.instagram.com/reel/DgKmsp3xCkv/",
+        "https://www.instagram.com/reel/Df0mrzht2q1/"
       ],
       "preferred_stack": false,
       "image": "assets/watermelon-ui.webp",
@@ -2002,11 +2014,12 @@
       "site_url": "https://kokonutui.com/",
       "license": "MIT (free components); commercial license for Pro",
       "pricing": "freemium — 100+ free components; Pro $119 once, Team $374 once (with promo), no refunds",
-      "stars": 2514,
+      "stars": 2516,
       "description": "React components built with Tailwind CSS, Motion and shadcn/ui, focused on AI chat and agent UI plus cards, buttons, media and backgrounds; installs via shadcn CLI or MCP.",
       "caveats": "Pro components (kokonutui.pro/pricing) are paid, commercially licensed and non-refundable.",
       "source_reel_urls": [
-        "https://www.instagram.com/reel/DgKmsp3xCkv/"
+        "https://www.instagram.com/reel/DgKmsp3xCkv/",
+        "https://www.instagram.com/reel/Df0mrzht2q1/"
       ],
       "preferred_stack": false,
       "image": "assets/kokonutui.webp",
@@ -2058,11 +2071,12 @@
       "site_url": "https://animejs.com/",
       "license": "MIT (core); commercial license for the Editor Kit",
       "pricing": "freemium — core and basic editor free; Editor Kit about €99 one-time, or €99/seat/yr for teams",
-      "stars": 76285,
+      "stars": 76306,
       "description": "Lightweight JavaScript animation engine (v5.1.0) for CSS, SVG, HTML, WebGL, WebGPU and Canvas2D, with a companion visual editor.",
       "caveats": "The Editor Kit (animejs.com/animatorkit) is paid and commercially licensed; the core library stays MIT.",
       "source_reel_urls": [
-        "https://www.instagram.com/reel/DgKmsp3xCkv/"
+        "https://www.instagram.com/reel/DgKmsp3xCkv/",
+        "https://www.instagram.com/reel/Df0mrzht2q1/"
       ],
       "preferred_stack": false,
       "image": "assets/anime-js.webp",
@@ -2569,6 +2583,177 @@
         "motionsites"
       ],
       "added": "2026-12-22"
+    },
+    {
+      "source_reel_urls": [
+        "https://www.instagram.com/reel/Df0mrzht2q1/"
+      ],
+      "preferred_stack": false,
+      "image": "assets/bklit-ui.webp",
+      "source": "Instagram reel",
+      "added": "2026-12-22",
+      "name": "Bklit UI",
+      "slug": "bklit-ui",
+      "type": "dataviz-library",
+      "site_url": "https://bklit.com",
+      "repo_url": "https://github.com/bklit/bklit-ui",
+      "stars": 2258,
+      "pricing": "free — open source",
+      "license": "MIT",
+      "framework": "React (shadcn/ui, Tailwind v4, d3, Motion) + React Native/Expo",
+      "maturity": "growing",
+      "install": "npx shadcn@latest add @bklit/area-chart",
+      "description": "Open-source library of 24 composable animated React chart components (plus 12 React Native/Expo beta charts) built on d3, Motion and Tailwind v4 via the shadcn registry, with an Agent Skill.",
+      "use_when": "You want customizable animated React dashboard charts (line, bar, area, candlestick, heatmap, globe, sankey, waterfall) whose source you own.",
+      "avoid_when": "You need mature Android-native charts or heavy non-React BI canvas rendering.",
+      "caveats": "The reel caption misspells it \"Backlit UI\". Web charts are SVG/d3, not WebGL. React Native charts are in beta (Android not yet tested).",
+      "alternatives": [
+        "evil-charts",
+        "apache-echarts"
+      ]
+    },
+    {
+      "source_reel_urls": [
+        "https://www.instagram.com/reel/DffEWqKhKWo/"
+      ],
+      "preferred_stack": false,
+      "image": "assets/charles-skills-charles-hero-effects.webp",
+      "source": "Instagram reel",
+      "added": "2026-12-22",
+      "name": "Charles Skills (charles-hero-effects)",
+      "slug": "charles-skills-charles-hero-effects",
+      "type": "skill",
+      "site_url": "https://skills.sh/LemonFace0309/charles-skills",
+      "repo_url": "https://github.com/LemonFace0309/charles-skills",
+      "stars": 681,
+      "pricing": "free — open source",
+      "license": "MIT",
+      "framework": "Agent skill (Claude Code, Codex, vanilla HTML/WebGL2)",
+      "maturity": "growing",
+      "install": "npx skills add LemonFace0309/charles-skills --skill charles-hero-effects",
+      "description": "AI coding agent skill for stacking live hero background effects (grainy gradients, fluted/prism glass, 3D parallax, clouds, god rays, halftone, dithering, water caustics) in HTML/WebGL2.",
+      "use_when": "You want layered, mobile-checked hero background effects staged in plain HTML/WebGL2.",
+      "avoid_when": "You want a lightweight npm-only dependency, or the overlay would hurt the readability of finished photography.",
+      "caveats": "Companion match: the reel names 22 techniques but no library. Requires WebGL2, Node 20+, Chrome with playwright-core, and uv/Python for depth maps (about 240 MB PyTorch, or about 1.3 GB rembg off macOS).",
+      "alternatives": [
+        "shader-gradient",
+        "paper-shaders",
+        "charles-skills-charles-ux-animation"
+      ]
+    },
+    {
+      "source_reel_urls": [
+        "https://www.instagram.com/reel/DffEWqKhKWo/"
+      ],
+      "preferred_stack": false,
+      "image": "assets/shader-gradient.webp",
+      "source": "Instagram reel",
+      "added": "2026-12-22",
+      "name": "Shader Gradient",
+      "slug": "shader-gradient",
+      "type": "shader-library",
+      "site_url": "https://shadergradient.co",
+      "repo_url": "https://github.com/ruucm/shadergradient",
+      "stars": 3426,
+      "pricing": "free — open source",
+      "license": "MIT (claimed in README/npm; no root LICENSE file)",
+      "framework": "React (R3F/Three.js), Framer, Figma",
+      "maturity": "established",
+      "install": "npm i @shadergradient/react @react-three/fiber three three-stdlib camera-controls",
+      "description": "Customizable 3D moving mesh and shader gradients for React, Framer and Figma.",
+      "use_when": "You want smooth animated 3D gradient heroes shared across Figma, Framer and React.",
+      "avoid_when": "You need zero-dependency shaders or non-gradient textures (halftone, dither, fluted glass, ASCII).",
+      "caveats": "Companion match to the reel. Heavy peer dependencies (three, @react-three/fiber). Next.js 15 App Router needs React 19, R3F v9 and Three 0.158 or later. GitHub shows no standalone LICENSE file.",
+      "alternatives": [
+        "paper-shaders",
+        "charles-skills-charles-hero-effects",
+        "three-js"
+      ]
+    },
+    {
+      "source_reel_urls": [
+        "https://www.instagram.com/reel/DhQpVdHR1M9/"
+      ],
+      "preferred_stack": false,
+      "image": "assets/uberdesigner.webp",
+      "source": "Instagram reel",
+      "added": "2026-12-22",
+      "name": "uberdesigner",
+      "slug": "uberdesigner",
+      "type": "ui-library",
+      "site_url": "https://uberdesigner.ai",
+      "repo_url": null,
+      "stars": null,
+      "pricing": "freemium — 116 free templates (3/day on web, personal use only); Pro $29/mo or $249/yr (EU/SK geo-price $23/mo or $199/yr)",
+      "license": "Proprietary (commercial use on active Pro only; no AI training)",
+      "framework": "Vite + React, HTML/CSS, AI prompts, 26 Figma files",
+      "maturity": "growing",
+      "install": null,
+      "description": "Commercial library of 2,729 website/UI templates and browser micro-tools (text animation, ASCII, background remover, upscale, glass/relight) packaged as AI prompts and Vite + React projects.",
+      "use_when": "You want tested design prompts, Vite + React starters, or free in-browser background removal, upscale or text-animation tools.",
+      "avoid_when": "You need OSI open-source assets, free commercial templates, Figma files for every item, or unwatermarked prompts.",
+      "caveats": "Undisclosed self-promotion by the reel creator (@seanaiux). Only 116 of 2,729 (about 4.2%) are free, for personal use only. Only 26 Figma files. Every copied prompt embeds an invisible account-linked watermark. The 14-day refund is voided on the first Pro copy or download. /tools/background-remover is still labeled \"soon\" in the nav.",
+      "alternatives": [
+        "uberdesigner-skills",
+        "motionsites",
+        "kokonutui"
+      ]
+    },
+    {
+      "source_reel_urls": [
+        "https://www.instagram.com/reel/DhQpVdHR1M9/"
+      ],
+      "preferred_stack": false,
+      "image": "assets/uberdesigner-skills.webp",
+      "source": "Instagram reel",
+      "added": "2026-12-22",
+      "name": "uberdesigner MCP & Skills",
+      "slug": "uberdesigner-skills",
+      "type": "mcp-server",
+      "site_url": "https://uberdesigner.ai/mcp",
+      "repo_url": "https://github.com/seanaiux/uberdesigner-skills",
+      "stars": 1,
+      "pricing": "free — repo and MCP connection (Pro templates require a paid plan)",
+      "license": "Apache-2.0 (repo/skills; pulled templates proprietary)",
+      "framework": "HTTP MCP / Agent skill (Claude Code, Cursor, Codex, Gemini CLI)",
+      "maturity": "early",
+      "install": "claude mcp add --transport http uberdesigner https://uberdesigner.ai/api/mcp",
+      "description": "Open-source plugin bundling the hosted uberdesigner MCP server (ui_morph, template lookup) plus deploy-stack and agent-swarm-build skills.",
+      "use_when": "You want to pull uberdesigner templates straight into Claude Code or Cursor, or scaffold Cloudflare + Supabase deploys and build-replay videos.",
+      "avoid_when": "You want battle-tested community skills without a proprietary OAuth MCP backend.",
+      "caveats": "Requires an uberdesigner browser sign-in. Minimal adoption (1 star). The README still quotes \"200+\" templates. agent-swarm-build needs Node and ffmpeg.",
+      "alternatives": [
+        "uberdesigner",
+        "figma-mcp-server-guide"
+      ]
+    },
+    {
+      "source_reel_urls": [
+        "https://www.instagram.com/reel/DhQpVdHR1M9/"
+      ],
+      "preferred_stack": false,
+      "image": "assets/uberdesigner-studio.webp",
+      "source": "Instagram reel",
+      "added": "2026-12-22",
+      "name": "uberdesigner studio",
+      "slug": "uberdesigner-studio",
+      "type": "skill",
+      "site_url": "https://uberdesigner.ai/skill",
+      "repo_url": "https://github.com/bogdan239/uberdesigner-studio",
+      "stars": 181,
+      "pricing": "free — open source",
+      "license": "AGPL-3.0",
+      "framework": "Agent skill (Claude Code, Node.js)",
+      "maturity": "early",
+      "install": "git clone https://github.com/bogdan239/uberdesigner-studio ~/.claude/skills/uberdesigner-studio",
+      "description": "Local browser-based visual layer editor skill for Claude Code that tweaks CSS, text and spacing live and sends isolated component edits back to Claude.",
+      "use_when": "You do frontend work in Claude Code and want click-to-edit styling and scoped component prompts instead of full-file rewrites.",
+      "avoid_when": "You do not use Claude Code, or your team restricts AGPL-3.0 tooling.",
+      "caveats": "AGPL-3.0 strong copyleft. \"3–5× fewer tokens\" is creator-reported and unverified. Requires local Node.js and Claude Code.",
+      "alternatives": [
+        "impeccable",
+        "uberdesigner-skills"
+      ]
     }
   ]
 }

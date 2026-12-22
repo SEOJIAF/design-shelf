@@ -36,7 +36,7 @@ const reelId = (url: string) => url.replace(/\/+$/, '').split('/').pop()!
 const LICENSE_NOTE: Record<string, string> = {
   permissive: 'MIT, Apache, ISC or BSD: fine for commercial use with the notice kept',
   'open-core': 'open core or partly restricted: check which parts are commercial',
-  conditions: 'open with conditions (MPL, CC BY, Commons Clause): read the terms first',
+  conditions: 'open with conditions (MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first',
   proprietary: 'proprietary or reference only: do not copy code or assets',
   unclear: 'no clear license: ask before shipping anything from it',
 }

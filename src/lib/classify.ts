@@ -30,7 +30,7 @@ export function licenseOf(license: string | null): LicenseGroup {
   const l = license ?? ''
   if (!l || /^none|noassertion$|claimed/i.test(l)) return 'unclear'
   if (/^proprietary|^apple|^personal|^reference/i.test(l)) return 'proprietary'
-  if (/commons clause|^mpl|^cc-by/i.test(l)) return 'conditions'
+  if (/commons clause|^mpl|^cc-by|^a?gpl|^lgpl/i.test(l)) return 'conditions'
   if (/commercial|non-redistribution/i.test(l)) return 'open-core'
   if (/^(mit|apache|isc|bsd)/i.test(l)) return 'permissive'
   return 'unclear'
