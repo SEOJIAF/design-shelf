@@ -6,7 +6,7 @@
 - **Framework:** Agent skill (Claude Code, Codex, Cursor)
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — CC-BY-4.0 (commercial allowed WITH attribution to Damir Sokolovsky / @heydamir); creator also sells paid $199 reviews & 3-day unslops
-- **License:** CC-BY-4.0 (open with conditions (MPL, CC BY, Commons Clause): read the terms first)
+- **License:** CC-BY-4.0 (open with conditions (MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first)
 - **GitHub stars:** 32,558 (as of 2026-12-22)
 - **Website:** https://heydamir.design/unslop
 - **Repository:** https://github.com/heydamir/unslop

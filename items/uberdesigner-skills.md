@@ -1,0 +1,39 @@
+# uberdesigner MCP & Skills
+
+> Open-source plugin bundling the hosted uberdesigner MCP server (ui_morph, template lookup) plus deploy-stack and agent-swarm-build skills.
+
+- **Type:** MCP server
+- **Framework:** HTTP MCP / Agent skill (Claude Code, Cursor, Codex, Gemini CLI)
+- **Maturity:** early (new or small; pin versions and expect change)
+- **Pricing:** free: free — repo and MCP connection (Pro templates require a paid plan)
+- **License:** Apache-2.0 (repo/skills; pulled templates proprietary) (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **GitHub stars:** 1 (as of 2026-12-22)
+- **Website:** https://uberdesigner.ai/mcp
+- **Repository:** https://github.com/seanaiux/uberdesigner-skills
+- **Added:** 2026-12-22 · **Source:** Instagram reel (reel DhQpVdHR1M9)
+
+## Install
+
+```sh
+claude mcp add --transport http uberdesigner https://uberdesigner.ai/api/mcp
+```
+
+## Use when
+
+You want to pull uberdesigner templates straight into Claude Code or Cursor, or scaffold Cloudflare + Supabase deploys and build-replay videos.
+
+## Avoid when
+
+You want battle-tested community skills without a proprietary OAuth MCP backend.
+
+## Caveats
+
+Requires an uberdesigner browser sign-in. Minimal adoption (1 star). The README still quotes "200+" templates. agent-swarm-build needs Node and ffmpeg.
+
+## Alternatives
+
+- [uberdesigner](https://design.oryks.org/items/uberdesigner.md): You want tested design prompts, Vite + React starters, or free in-browser background removal, upscale or text-animation tools.
+- [Figma MCP Server Guide](https://design.oryks.org/items/figma-mcp-server-guide.md): Your agent should read Figma frames and turn them into code.
+
+---
+From The Design Shelf (https://design.oryks.org/#item=uberdesigner-skills). Full catalog: https://design.oryks.org/catalog.json

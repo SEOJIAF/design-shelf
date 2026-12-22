@@ -7,10 +7,10 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — 100% free & open-source (@paper-design/shaders & @paper-design/shaders-react v0.0.84; Paper's separate hosted editor at paper.design is freemium)
 - **License:** Apache-2.0 (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 4,248 (as of 2026-12-22)
+- **GitHub stars:** 4,253 (as of 2026-12-22)
 - **Website:** https://shaders.paper.design/
 - **Repository:** https://github.com/paper-design/shaders
-- **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhK22nRMFRY)
+- **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhK22nRMFRY, DffEWqKhKWo)
 
 ## Install
 

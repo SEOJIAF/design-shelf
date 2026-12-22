@@ -1,11 +1,11 @@
 ---
 name: design-shelf
-description: Use when choosing a UI library, component kit, motion or animation library, icon set, shader, WebGL or 3D library, chart library, design tokens, design reference site or agent design skill for a frontend task, or a whole stack for a landing page, dashboard, 3D hero, design system, AI app UI or agent design review. Looks the job up in The Design Shelf, a checked catalog of 93 entries with pricing, license, caveats and when to use each, and picks the best fit.
+description: Use when choosing a UI library, component kit, motion or animation library, icon set, shader, WebGL or 3D library, chart library, design tokens, design reference site or agent design skill for a frontend task, or a whole stack for a landing page, dashboard, 3D hero, design system, AI app UI or agent design review. Looks the job up in The Design Shelf, a checked catalog of 99 entries with pricing, license, caveats and when to use each, and picks the best fit.
 ---
 
 # The Design Shelf
 
-A curated catalog of 93 frontend tools at https://design.oryks.org, checked on 2026-12-22. Every entry has its pricing, license, maturity, install command, when to use it, when not to, and the catch.
+A curated catalog of 99 frontend tools at https://design.oryks.org, checked on 2026-12-22. Every entry has its pricing, license, maturity, install command, when to use it, when not to, and the catch.
 
 ## Rules
 
@@ -127,3 +127,9 @@ A curated catalog of 93 frontend tools at https://design.oryks.org, checked on 2
 | ibelick-skills | Agent skill | Agent skill (Claude Code, Codex, Cursor) | free | MIT | growing |
 | open-ui | Reference | Agnostic (SwiftUI snippets) | free | None (no LICENSE file; all rights reserved by default) | experimental |
 | atlas-stripe-motion | Agent skill | Agent skill (Three.js, Python 3, Puppeteer/FFmpeg) | free | Proprietary / Unclear (bundled Three.js r187 MIT; Inter SIL OFL 1.1) | early |
+| bklit-ui | Data viz library | React (shadcn/ui, Tailwind v4, d3, Motion) + React Native/Expo | free | MIT | growing |
+| charles-skills-charles-hero-effects | Agent skill | Agent skill (Claude Code, Codex, vanilla HTML/WebGL2) | free | MIT | growing |
+| shader-gradient | Shader library | React (R3F/Three.js), Framer, Figma | free | MIT (claimed in README/npm; no root LICENSE file) | established |
+| uberdesigner | UI library | Vite + React, HTML/CSS, AI prompts, 26 Figma files | freemium | Proprietary (commercial use on active Pro only; no AI training) | growing |
+| uberdesigner-skills | MCP server | HTTP MCP / Agent skill (Claude Code, Cursor, Codex, Gemini CLI) | free | Apache-2.0 (repo/skills; pulled templates proprietary) | early |
+| uberdesigner-studio | Agent skill | Agent skill (Claude Code, Node.js) | free | AGPL-3.0 | early |

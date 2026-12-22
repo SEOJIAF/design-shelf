@@ -10,7 +10,7 @@
 - **GitHub stars:** 351 (as of 2026-12-22)
 - **Website:** https://ui.watermelon.sh
 - **Repository:** https://github.com/WatermelonCorp/watermelon-platform
-- **Added:** 2026-12-22 · **Source:** Instagram reel (reel DgKmsp3xCkv)
+- **Added:** 2026-12-22 · **Source:** Instagram reel (reel DgKmsp3xCkv, Df0mrzht2q1)
 
 ## Install
 

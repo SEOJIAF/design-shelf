@@ -7,8 +7,9 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** unlisted: preferred stack (see site for details)
 - **License:** not specified (no clear license: ask before shipping anything from it)
+- **GitHub stars:** 7,305 (as of 2026-12-22)
 - **Website:** https://motion-primitives.com/docs
-- **Added:** 2026-12-21 · **Source:** Instagram reel
+- **Added:** 2026-12-21 · **Source:** Instagram reel (reel Df0mrzht2q1)
 
 ## Install
 

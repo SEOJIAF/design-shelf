@@ -3,7 +3,7 @@
   "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, design references and agent design skills, each with pricing, license, caveats and when to use it.",
   "siteUrl": "https://design.oryks.org",
   "updated": "2026-12-22",
-  "count": 93,
+  "count": 99,
   "schemaVersion": 2,
   "files": {
     "catalog": "https://design.oryks.org/catalog.json",
@@ -26,7 +26,7 @@
     "licenseGroup": {
       "permissive": "MIT, Apache, ISC or BSD: fine for commercial use with the notice kept",
       "open-core": "open core or partly restricted: check which parts are commercial",
-      "conditions": "open with conditions (MPL, CC BY, Commons Clause): read the terms first",
+      "conditions": "open with conditions (MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first",
       "proprietary": "proprietary or reference only: do not copy code or assets",
       "unclear": "no clear license: ask before shipping anything from it"
     },
@@ -42,17 +42,17 @@
   },
   "types": {
     "ui-library": "UI library",
-    "reference": "Reference",
     "skill": "Agent skill",
+    "reference": "Reference",
     "motion-library": "Motion library",
     "tool": "Tool",
-    "creative-coding": "Creative coding",
     "shader-library": "Shader library",
-    "utility": "Utility",
-    "webgl-library": "WebGL library",
     "mcp-server": "MCP server",
-    "icon-library": "Icon library",
+    "creative-coding": "Creative coding",
+    "utility": "Utility",
     "dataviz-library": "Data viz library",
+    "webgl-library": "WebGL library",
+    "icon-library": "Icon library",
     "vfx-library": "VFX library",
     "color-library": "Color library",
     "asset-library": "Asset library"
@@ -61,7 +61,7 @@
     {
       "slug": "taste-skill-leonxlnx-taste-skill",
       "name": "Taste Skill (Leonxlnx/taste-skill)",
-      "url": "https://github.com/Leonxlnx/taste-skill",
+      "url": "https://tasteskill.dev",
       "repo": "https://github.com/Leonxlnx/taste-skill",
       "type": "skill",
       "typeLabel": "Agent skill",
@@ -71,7 +71,7 @@
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
-      "stars": 132014,
+      "stars": 132388,
       "install": "npx skills add Leonxlnx/taste-skill",
       "use_when": "You want an agent to choose a distinctive art direction and check its own output in a browser.",
       "avoid_when": "You only need small polish fixes on an existing design system.",
@@ -92,10 +92,12 @@
       "preferredStack": false,
       "source": "Instagram reel",
       "reels": [
-        "DerxrOmTkCt"
+        "DerxrOmTkCt",
+        "DhQijQEROr4"
       ],
       "reelUrls": [
-        "https://www.instagram.com/reel/DerxrOmTkCt/"
+        "https://www.instagram.com/reel/DerxrOmTkCt/",
+        "https://www.instagram.com/reel/DhQijQEROr4/"
       ],
       "added": "2026-12-21",
       "image": "https://design.oryks.org/assets/taste-skill-leonxlnx-taste-skill.webp",
@@ -160,7 +162,7 @@
       "tier": "free",
       "license": "Apache-2.0",
       "licenseGroup": "permissive",
-      "stars": 129205,
+      "stars": 129656,
       "install": "npx skills add pbakaus/impeccable",
       "use_when": "You want an agent to polish layout, type and colour or audit a frontend.",
       "avoid_when": "You need art direction from scratch rather than refinement.",
@@ -182,11 +184,13 @@
       "source": "Instagram reel",
       "reels": [
         "DerxrOmTkCt",
-        "DhNirg5qY40"
+        "DhNirg5qY40",
+        "DhQijQEROr4"
       ],
       "reelUrls": [
         "https://www.instagram.com/reel/DerxrOmTkCt/",
-        "https://www.instagram.com/reel/DhNirg5qY40/"
+        "https://www.instagram.com/reel/DhNirg5qY40/",
+        "https://www.instagram.com/reel/DhQijQEROr4/"
       ],
       "added": "2026-12-21",
       "image": "https://design.oryks.org/assets/impeccable.webp",
@@ -250,7 +254,7 @@
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
-      "stars": 67157,
+      "stars": 67408,
       "install": "npx skills@latest add emilkowalski/skills",
       "use_when": "You want an agent to build fluid, Apple-like motion and interaction.",
       "avoid_when": "The job is static content with no interaction to design.",
@@ -273,12 +277,14 @@
       "reels": [
         "DerxrOmTkCt",
         "DgQVS1SR235",
-        "DgTFLQespZg"
+        "DgTFLQespZg",
+        "DhQijQEROr4"
       ],
       "reelUrls": [
         "https://www.instagram.com/reel/DerxrOmTkCt/",
         "https://www.instagram.com/reel/DgQVS1SR235/",
-        "https://www.instagram.com/reel/DgTFLQespZg/"
+        "https://www.instagram.com/reel/DgTFLQespZg/",
+        "https://www.instagram.com/reel/DhQijQEROr4/"
       ],
       "added": "2026-12-21",
       "image": "https://design.oryks.org/assets/emil-kowalski-skills-incl-apple-design.webp",
@@ -743,7 +749,7 @@
       "tier": "free",
       "license": "MIT + Commons Clause v1.0 (source-available, NOT OSI open source)",
       "licenseGroup": "conditions",
-      "stars": 6009,
+      "stars": 6055,
       "install": null,
       "use_when": "You want canvas-driven visual components with rich interaction.",
       "avoid_when": "You need accessible form controls and plain DOM semantics.",
@@ -764,10 +770,12 @@
       "preferredStack": false,
       "source": "Instagram reel",
       "reels": [
-        "DhNirg5qY40"
+        "DhNirg5qY40",
+        "DffEWqKhKWo"
       ],
       "reelUrls": [
-        "https://www.instagram.com/reel/DhNirg5qY40/"
+        "https://www.instagram.com/reel/DhNirg5qY40/",
+        "https://www.instagram.com/reel/DffEWqKhKWo/"
       ],
       "added": "2026-12-21",
       "image": "https://design.oryks.org/assets/canvas-ui.webp",
@@ -876,7 +884,7 @@
       "tier": "free",
       "license": "Apache-2.0",
       "licenseGroup": "permissive",
-      "stars": 4248,
+      "stars": 4253,
       "install": "npm i @paper-design/shaders-react",
       "use_when": "You need lightweight shader backgrounds such as mesh gradients without a 3D library.",
       "avoid_when": "You need a full 3D scene (use Three.js or React Three Fiber).",
@@ -898,10 +906,12 @@
       "preferredStack": false,
       "source": "Instagram reel",
       "reels": [
-        "DhK22nRMFRY"
+        "DhK22nRMFRY",
+        "DffEWqKhKWo"
       ],
       "reelUrls": [
-        "https://www.instagram.com/reel/DhK22nRMFRY/"
+        "https://www.instagram.com/reel/DhK22nRMFRY/",
+        "https://www.instagram.com/reel/DffEWqKhKWo/"
       ],
       "added": "2026-12-21",
       "image": "https://design.oryks.org/assets/paper-shaders.webp",
@@ -2616,7 +2626,7 @@
       "tier": "unlisted",
       "license": null,
       "licenseGroup": "unclear",
-      "stars": null,
+      "stars": 7305,
       "install": null,
       "use_when": "You want motion primitives that fit a shadcn and Tailwind stack.",
       "avoid_when": "You are not using React.",
@@ -2636,8 +2646,12 @@
       "caveats": "Added from team memory preferred stack; stars/license/pricing not re-checked in this run.",
       "preferredStack": true,
       "source": "Instagram reel",
-      "reels": [],
-      "reelUrls": [],
+      "reels": [
+        "Df0mrzht2q1"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/Df0mrzht2q1/"
+      ],
       "added": "2026-12-21",
       "image": "https://design.oryks.org/assets/motion-primitives.webp",
       "page": "https://design.oryks.org/#item=motion-primitives",
@@ -3141,10 +3155,12 @@
       "preferredStack": false,
       "source": "Instagram reel",
       "reels": [
-        "DgKmsp3xCkv"
+        "DgKmsp3xCkv",
+        "Df0mrzht2q1"
       ],
       "reelUrls": [
-        "https://www.instagram.com/reel/DgKmsp3xCkv/"
+        "https://www.instagram.com/reel/DgKmsp3xCkv/",
+        "https://www.instagram.com/reel/Df0mrzht2q1/"
       ],
       "added": "2026-12-22",
       "image": "https://design.oryks.org/assets/watermelon-ui.webp",
@@ -3164,7 +3180,7 @@
       "tier": "freemium",
       "license": "MIT (free components); commercial license for Pro",
       "licenseGroup": "open-core",
-      "stars": 2514,
+      "stars": 2516,
       "install": null,
       "use_when": "You are building AI chat or agent UI on a shadcn stack.",
       "avoid_when": "You need classic app UI only.",
@@ -3185,10 +3201,12 @@
       "preferredStack": false,
       "source": "Instagram reel",
       "reels": [
-        "DgKmsp3xCkv"
+        "DgKmsp3xCkv",
+        "Df0mrzht2q1"
       ],
       "reelUrls": [
-        "https://www.instagram.com/reel/DgKmsp3xCkv/"
+        "https://www.instagram.com/reel/DgKmsp3xCkv/",
+        "https://www.instagram.com/reel/Df0mrzht2q1/"
       ],
       "added": "2026-12-22",
       "image": "https://design.oryks.org/assets/kokonutui.webp",
@@ -3252,7 +3270,7 @@
       "tier": "freemium",
       "license": "MIT (core); commercial license for the Editor Kit",
       "licenseGroup": "open-core",
-      "stars": 76285,
+      "stars": 76306,
       "install": "npm i animejs",
       "use_when": "You want a lightweight engine for CSS, SVG and canvas animation.",
       "avoid_when": "You are in React and want declarative animation (use Motion).",
@@ -3273,10 +3291,12 @@
       "preferredStack": false,
       "source": "Instagram reel",
       "reels": [
-        "DgKmsp3xCkv"
+        "DgKmsp3xCkv",
+        "Df0mrzht2q1"
       ],
       "reelUrls": [
-        "https://www.instagram.com/reel/DgKmsp3xCkv/"
+        "https://www.instagram.com/reel/DgKmsp3xCkv/",
+        "https://www.instagram.com/reel/Df0mrzht2q1/"
       ],
       "added": "2026-12-22",
       "image": "https://design.oryks.org/assets/anime-js.webp",
@@ -4040,6 +4060,272 @@
       "image": "https://design.oryks.org/assets/atlas-stripe-motion.webp",
       "page": "https://design.oryks.org/#item=atlas-stripe-motion",
       "markdown": "https://design.oryks.org/items/atlas-stripe-motion.md"
+    },
+    {
+      "slug": "bklit-ui",
+      "name": "Bklit UI",
+      "url": "https://bklit.com",
+      "repo": "https://github.com/bklit/bklit-ui",
+      "type": "dataviz-library",
+      "typeLabel": "Data viz library",
+      "framework": "React (shadcn/ui, Tailwind v4, d3, Motion) + React Native/Expo",
+      "maturity": "growing",
+      "pricing": "free — open source",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 2258,
+      "install": "npx shadcn@latest add @bklit/area-chart",
+      "use_when": "You want customizable animated React dashboard charts (line, bar, area, candlestick, heatmap, globe, sankey, waterfall) whose source you own.",
+      "avoid_when": "You need mature Android-native charts or heavy non-React BI canvas rendering.",
+      "alternatives": [
+        "evil-charts",
+        "apache-echarts"
+      ],
+      "tags": [
+        "dataviz-library",
+        "free",
+        "permissive",
+        "growing",
+        "github",
+        "reel"
+      ],
+      "description": "Open-source library of 24 composable animated React chart components (plus 12 React Native/Expo beta charts) built on d3, Motion and Tailwind v4 via the shadcn registry, with an Agent Skill.",
+      "caveats": "The reel caption misspells it \"Backlit UI\". Web charts are SVG/d3, not WebGL. React Native charts are in beta (Android not yet tested).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "Df0mrzht2q1"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/Df0mrzht2q1/"
+      ],
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/bklit-ui.webp",
+      "page": "https://design.oryks.org/#item=bklit-ui",
+      "markdown": "https://design.oryks.org/items/bklit-ui.md"
+    },
+    {
+      "slug": "charles-skills-charles-hero-effects",
+      "name": "Charles Skills (charles-hero-effects)",
+      "url": "https://skills.sh/LemonFace0309/charles-skills",
+      "repo": "https://github.com/LemonFace0309/charles-skills",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, vanilla HTML/WebGL2)",
+      "maturity": "growing",
+      "pricing": "free — open source",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 681,
+      "install": "npx skills add LemonFace0309/charles-skills --skill charles-hero-effects",
+      "use_when": "You want layered, mobile-checked hero background effects staged in plain HTML/WebGL2.",
+      "avoid_when": "You want a lightweight npm-only dependency, or the overlay would hurt the readability of finished photography.",
+      "alternatives": [
+        "shader-gradient",
+        "paper-shaders",
+        "charles-skills-charles-ux-animation"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "growing",
+        "github",
+        "reel"
+      ],
+      "description": "AI coding agent skill for stacking live hero background effects (grainy gradients, fluted/prism glass, 3D parallax, clouds, god rays, halftone, dithering, water caustics) in HTML/WebGL2.",
+      "caveats": "Companion match: the reel names 22 techniques but no library. Requires WebGL2, Node 20+, Chrome with playwright-core, and uv/Python for depth maps (about 240 MB PyTorch, or about 1.3 GB rembg off macOS).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DffEWqKhKWo"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DffEWqKhKWo/"
+      ],
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/charles-skills-charles-hero-effects.webp",
+      "page": "https://design.oryks.org/#item=charles-skills-charles-hero-effects",
+      "markdown": "https://design.oryks.org/items/charles-skills-charles-hero-effects.md"
+    },
+    {
+      "slug": "shader-gradient",
+      "name": "Shader Gradient",
+      "url": "https://shadergradient.co",
+      "repo": "https://github.com/ruucm/shadergradient",
+      "type": "shader-library",
+      "typeLabel": "Shader library",
+      "framework": "React (R3F/Three.js), Framer, Figma",
+      "maturity": "established",
+      "pricing": "free — open source",
+      "tier": "free",
+      "license": "MIT (claimed in README/npm; no root LICENSE file)",
+      "licenseGroup": "unclear",
+      "stars": 3426,
+      "install": "npm i @shadergradient/react @react-three/fiber three three-stdlib camera-controls",
+      "use_when": "You want smooth animated 3D gradient heroes shared across Figma, Framer and React.",
+      "avoid_when": "You need zero-dependency shaders or non-gradient textures (halftone, dither, fluted glass, ASCII).",
+      "alternatives": [
+        "paper-shaders",
+        "charles-skills-charles-hero-effects",
+        "three-js"
+      ],
+      "tags": [
+        "shader-library",
+        "free",
+        "unclear",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "Customizable 3D moving mesh and shader gradients for React, Framer and Figma.",
+      "caveats": "Companion match to the reel. Heavy peer dependencies (three, @react-three/fiber). Next.js 15 App Router needs React 19, R3F v9 and Three 0.158 or later. GitHub shows no standalone LICENSE file.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DffEWqKhKWo"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DffEWqKhKWo/"
+      ],
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/shader-gradient.webp",
+      "page": "https://design.oryks.org/#item=shader-gradient",
+      "markdown": "https://design.oryks.org/items/shader-gradient.md"
+    },
+    {
+      "slug": "uberdesigner",
+      "name": "uberdesigner",
+      "url": "https://uberdesigner.ai",
+      "repo": null,
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "Vite + React, HTML/CSS, AI prompts, 26 Figma files",
+      "maturity": "growing",
+      "pricing": "freemium — 116 free templates (3/day on web, personal use only); Pro $29/mo or $249/yr (EU/SK geo-price $23/mo or $199/yr)",
+      "tier": "freemium",
+      "license": "Proprietary (commercial use on active Pro only; no AI training)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": null,
+      "use_when": "You want tested design prompts, Vite + React starters, or free in-browser background removal, upscale or text-animation tools.",
+      "avoid_when": "You need OSI open-source assets, free commercial templates, Figma files for every item, or unwatermarked prompts.",
+      "alternatives": [
+        "uberdesigner-skills",
+        "motionsites",
+        "kokonutui"
+      ],
+      "tags": [
+        "ui-library",
+        "freemium",
+        "proprietary",
+        "growing",
+        "reel"
+      ],
+      "description": "Commercial library of 2,729 website/UI templates and browser micro-tools (text animation, ASCII, background remover, upscale, glass/relight) packaged as AI prompts and Vite + React projects.",
+      "caveats": "Undisclosed self-promotion by the reel creator (@seanaiux). Only 116 of 2,729 (about 4.2%) are free, for personal use only. Only 26 Figma files. Every copied prompt embeds an invisible account-linked watermark. The 14-day refund is voided on the first Pro copy or download. /tools/background-remover is still labeled \"soon\" in the nav.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhQpVdHR1M9"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhQpVdHR1M9/"
+      ],
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/uberdesigner.webp",
+      "page": "https://design.oryks.org/#item=uberdesigner",
+      "markdown": "https://design.oryks.org/items/uberdesigner.md"
+    },
+    {
+      "slug": "uberdesigner-skills",
+      "name": "uberdesigner MCP & Skills",
+      "url": "https://uberdesigner.ai/mcp",
+      "repo": "https://github.com/seanaiux/uberdesigner-skills",
+      "type": "mcp-server",
+      "typeLabel": "MCP server",
+      "framework": "HTTP MCP / Agent skill (Claude Code, Cursor, Codex, Gemini CLI)",
+      "maturity": "early",
+      "pricing": "free — repo and MCP connection (Pro templates require a paid plan)",
+      "tier": "free",
+      "license": "Apache-2.0 (repo/skills; pulled templates proprietary)",
+      "licenseGroup": "permissive",
+      "stars": 1,
+      "install": "claude mcp add --transport http uberdesigner https://uberdesigner.ai/api/mcp",
+      "use_when": "You want to pull uberdesigner templates straight into Claude Code or Cursor, or scaffold Cloudflare + Supabase deploys and build-replay videos.",
+      "avoid_when": "You want battle-tested community skills without a proprietary OAuth MCP backend.",
+      "alternatives": [
+        "uberdesigner",
+        "figma-mcp-server-guide"
+      ],
+      "tags": [
+        "mcp-server",
+        "free",
+        "permissive",
+        "early",
+        "github",
+        "reel"
+      ],
+      "description": "Open-source plugin bundling the hosted uberdesigner MCP server (ui_morph, template lookup) plus deploy-stack and agent-swarm-build skills.",
+      "caveats": "Requires an uberdesigner browser sign-in. Minimal adoption (1 star). The README still quotes \"200+\" templates. agent-swarm-build needs Node and ffmpeg.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhQpVdHR1M9"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhQpVdHR1M9/"
+      ],
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/uberdesigner-skills.webp",
+      "page": "https://design.oryks.org/#item=uberdesigner-skills",
+      "markdown": "https://design.oryks.org/items/uberdesigner-skills.md"
+    },
+    {
+      "slug": "uberdesigner-studio",
+      "name": "uberdesigner studio",
+      "url": "https://uberdesigner.ai/skill",
+      "repo": "https://github.com/bogdan239/uberdesigner-studio",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Node.js)",
+      "maturity": "early",
+      "pricing": "free — open source",
+      "tier": "free",
+      "license": "AGPL-3.0",
+      "licenseGroup": "conditions",
+      "stars": 181,
+      "install": "git clone https://github.com/bogdan239/uberdesigner-studio ~/.claude/skills/uberdesigner-studio",
+      "use_when": "You do frontend work in Claude Code and want click-to-edit styling and scoped component prompts instead of full-file rewrites.",
+      "avoid_when": "You do not use Claude Code, or your team restricts AGPL-3.0 tooling.",
+      "alternatives": [
+        "impeccable",
+        "uberdesigner-skills"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "conditions",
+        "early",
+        "github",
+        "reel"
+      ],
+      "description": "Local browser-based visual layer editor skill for Claude Code that tweaks CSS, text and spacing live and sends isolated component edits back to Claude.",
+      "caveats": "AGPL-3.0 strong copyleft. \"3–5× fewer tokens\" is creator-reported and unverified. Requires local Node.js and Claude Code.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhQpVdHR1M9"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhQpVdHR1M9/"
+      ],
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/uberdesigner-studio.webp",
+      "page": "https://design.oryks.org/#item=uberdesigner-studio",
+      "markdown": "https://design.oryks.org/items/uberdesigner-studio.md"
     }
   ]
 }

@@ -6,11 +6,11 @@
 - **Framework:** TypeScript (canvas)
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free for personal/commercial apps & SaaS — resale/standalone redistribution prohibited under Commons Clause
-- **License:** MIT + Commons Clause v1.0 (source-available, NOT OSI open source) (open with conditions (MPL, CC BY, Commons Clause): read the terms first)
-- **GitHub stars:** 6,009 (as of 2026-12-22)
+- **License:** MIT + Commons Clause v1.0 (source-available, NOT OSI open source) (open with conditions (MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first)
+- **GitHub stars:** 6,055 (as of 2026-12-22)
 - **Website:** https://canvasui.dev/
 - **Repository:** https://github.com/DavidHDev/canvas-ui
-- **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhNirg5qY40)
+- **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhNirg5qY40, DffEWqKhKWo)
 
 ## Install
 
