@@ -1,0 +1,2677 @@
+{
+  "name": "The Design Shelf",
+  "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, design references and agent design skills, each with pricing, license and caveats.",
+  "siteUrl": "https://design.oryks.org",
+  "updated": "2026-12-22",
+  "count": 87,
+  "files": {
+    "catalog": "https://design.oryks.org/catalog.json",
+    "llms": "https://design.oryks.org/llms.txt",
+    "skill": "https://design.oryks.org/SKILL.md"
+  },
+  "fields": {
+    "tier": "free | freemium | paid | unlisted, from pricing",
+    "licenseGroup": {
+      "permissive": "MIT, Apache, ISC or BSD: fine for commercial use with the notice kept",
+      "open-core": "open core or partly restricted: check which parts are commercial",
+      "conditions": "open with conditions (MPL, CC BY, Commons Clause): read the terms first",
+      "proprietary": "proprietary or reference only: do not copy code or assets",
+      "unclear": "no clear license: ask before shipping anything from it"
+    },
+    "stars": "GitHub stars as of 2026-12-22; null when there is no public repo",
+    "caveats": "the catch: setup traps, limits, licence or pricing gotchas. Apply them in code",
+    "preferredStack": "true when it fits the shelf owner's React, Tailwind and shadcn/ui stack",
+    "source": "Instagram reel (reels lists the reel ids) or Scout research"
+  },
+  "types": {
+    "ui-library": "UI library",
+    "reference": "Reference",
+    "skill": "Agent skill",
+    "motion-library": "Motion library",
+    "tool": "Tool",
+    "creative-coding": "Creative coding",
+    "shader-library": "Shader library",
+    "utility": "Utility",
+    "webgl-library": "WebGL library",
+    "mcp-server": "MCP server",
+    "icon-library": "Icon library",
+    "dataviz-library": "Data viz library",
+    "vfx-library": "VFX library",
+    "color-library": "Color library",
+    "asset-library": "Asset library"
+  },
+  "items": [
+    {
+      "id": "taste-skill-leonxlnx-taste-skill",
+      "name": "Taste Skill (Leonxlnx/taste-skill)",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "repo": "https://github.com/Leonxlnx/taste-skill",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "pricing": "free — open-source MIT skill repo",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 132014,
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "AI agent skill focused on art direction, distinctive design, reference images, and browser checks.",
+      "caveats": "In DerxrOmTkCt (caption only), mapping 'Taste' to Leonxlnx/taste-skill was inferred by name and description match.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DerxrOmTkCt"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DerxrOmTkCt/"
+      ],
+      "image": "https://design.oryks.org/assets/taste-skill-leonxlnx-taste-skill.webp"
+    },
+    {
+      "id": "shadcn-ui",
+      "name": "shadcn/ui",
+      "url": "https://ui.shadcn.com/",
+      "repo": "https://github.com/shadcn-ui/ui",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "free — open-source MIT copy-paste React component system",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 131208,
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Flagship copy-paste React/Tailwind CSS component library & CLI registry used by many ecosystems (Evil Charts, Liquid Glass, AffectUI, etc.).",
+      "caveats": "Component code is copied into your repo; underlying primitives (Radix UI / Base UI) are separate dependencies.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/shadcn-ui.webp"
+    },
+    {
+      "id": "impeccable",
+      "name": "Impeccable",
+      "url": "https://impeccable.style/",
+      "repo": "https://github.com/pbakaus/impeccable",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "pricing": "free — open-source Apache-2.0 skill & site",
+      "tier": "free",
+      "license": "Apache-2.0",
+      "licenseGroup": "permissive",
+      "stars": 129205,
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Design vocabulary and layout/typography/color polish skill for AI coding agents.",
+      "caveats": "Source reel DerxrOmTkCt was processed from caption only (video not fetched).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DerxrOmTkCt",
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DerxrOmTkCt/",
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/impeccable.webp"
+    },
+    {
+      "id": "three-js",
+      "name": "Three.js",
+      "url": "https://threejs.org/",
+      "repo": "https://github.com/mrdoob/three.js",
+      "type": "webgl-library",
+      "typeLabel": "WebGL library",
+      "pricing": "free — open-source MIT JavaScript 3D library",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 121915,
+      "tags": [
+        "webgl-library",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Foundational JavaScript 3D/WebGL/WebGPU library for interactive worlds, shaders, scenes, and spatial web graphics.",
+      "caveats": "High bundle size/GPU footprint if unoptimized; steep learning curve compared to drop-in components.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/three-js.webp"
+    },
+    {
+      "id": "emil-kowalski-skills-incl-apple-design",
+      "name": "Emil Kowalski Skills (incl. apple-design)",
+      "url": "https://aiforui.dev/skills/apple-design",
+      "repo": "https://github.com/emilkowalski/skills",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "pricing": "free — open-source MIT skills repo (npx skills@latest add emilkowalski/skills)",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 67157,
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Design & motion engineering skills for AI agents, including the viral apple-design sub-skill (17 sections translating WWDC 2018/2020/2026 talks to web CSS/JS).",
+      "caveats": "Not made by Apple. DgTFLQespZg claims '8 key rules' — actually SKILL.md has 17 numbered sections (§16 covers Apple's 8 WWDC 2026 Principles; interruptibility is §3, momentum §6, depth §12). Referenced across 3 reels.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DerxrOmTkCt",
+        "DgQVS1SR235",
+        "DgTFLQespZg"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DerxrOmTkCt/",
+        "https://www.instagram.com/reel/DgQVS1SR235/",
+        "https://www.instagram.com/reel/DgTFLQespZg/"
+      ],
+      "image": "https://design.oryks.org/assets/emil-kowalski-skills-incl-apple-design.webp"
+    },
+    {
+      "id": "playwright-mcp",
+      "name": "Playwright MCP",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "repo": "https://github.com/microsoft/playwright-mcp",
+      "type": "mcp-server",
+      "typeLabel": "MCP server",
+      "pricing": "free — open-source Apache-2.0 MCP server",
+      "tier": "free",
+      "license": "Apache-2.0",
+      "licenseGroup": "permissive",
+      "stars": 41308,
+      "tags": [
+        "mcp-server",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Official Microsoft MCP server giving AI coding agents Playwright browser automation and testing.",
+      "caveats": "Source reel DerxrOmTkCt was processed from caption only.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DerxrOmTkCt"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DerxrOmTkCt/"
+      ],
+      "image": "https://design.oryks.org/assets/playwright-mcp.webp"
+    },
+    {
+      "id": "gsap",
+      "name": "GSAP",
+      "url": "https://gsap.com/",
+      "repo": "https://github.com/greensock/GSAP",
+      "type": "motion-library",
+      "typeLabel": "Motion library",
+      "pricing": "free — no charge for personal & commercial sites incl. formerly paid Club GreenSock plugins (cannot build competing visual no-code animation builders)",
+      "tier": "free",
+      "license": "Proprietary — Webflow Standard 'No Charge' License",
+      "licenseGroup": "proprietary",
+      "stars": 32701,
+      "tags": [
+        "motion-library",
+        "free",
+        "proprietary",
+        "github",
+        "reel"
+      ],
+      "description": "Industry-standard JavaScript animation engine (v3.15.1) for timelines, scroll choreography, SVG, and UI motion.",
+      "caveats": "NOT OSI open source — governed by Webflow's Standard 'No Charge' License (prohibits competing visual no-code animation builders).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/gsap.webp"
+    },
+    {
+      "id": "unslop",
+      "name": "Unslop",
+      "url": "https://heydamir.design/unslop",
+      "repo": "https://github.com/heydamir/unslop",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "pricing": "free — CC-BY-4.0 (commercial allowed WITH attribution to Damir Sokolovsky / @heydamir); creator also sells paid $199 reviews & 3-day unslops",
+      "tier": "free",
+      "license": "CC-BY-4.0",
+      "licenseGroup": "conditions",
+      "stars": 32558,
+      "tags": [
+        "skill",
+        "free",
+        "conditions",
+        "github",
+        "reel"
+      ],
+      "description": "Audit-and-fix agent skill (Claude Code, Codex, Antigravity) that removes generic AI UI tells (purple gradients, glows, emoji labels) screen by screen.",
+      "caveats": "CC-BY-4.0 requires attribution and link back. Live snapshots/story videos require Playwright + Chromium + ffmpeg; optional image-gen MCPs may charge per generation.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNwQCwKPzW",
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNwQCwKPzW/",
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/unslop.webp"
+    },
+    {
+      "id": "anatomy",
+      "name": "Anatomy",
+      "url": "https://skills.wheresryan.sh/anatomy",
+      "repo": "https://github.com/wheresryan22/anatomy",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "pricing": "free — open-source MIT coding-agent skill",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 32276,
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Popular AI coding-agent skill for structured visual/anatomical diagrams and world decompositions.",
+      "caveats": "Targets coding agents (Claude Code/Codex/Cursor/etc.), not standard ChatGPT chat.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/anatomy.webp"
+    },
+    {
+      "id": "maptoposter",
+      "name": "MapToPoster",
+      "url": "https://github.com/originalankur/maptoposter",
+      "repo": "https://github.com/originalankur/maptoposter",
+      "type": "tool",
+      "typeLabel": "Tool",
+      "pricing": "free — open-source MIT Python tool",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 14411,
+      "tags": [
+        "tool",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Python generator that turns real-world geographic map data into minimalist poster artwork.",
+      "caveats": "Python-based offline artwork generator (not a browser/React library).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/maptoposter.webp"
+    },
+    {
+      "id": "pixelfx",
+      "name": "PixelFX",
+      "url": "https://patch-gg.github.io/pixelfx/",
+      "repo": "https://github.com/patch-gg/pixelfx",
+      "type": "vfx-library",
+      "typeLabel": "VFX library",
+      "pricing": "free — zero-dependency JS VFX library + optional Claude Code skill",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 13575,
+      "tags": [
+        "vfx-library",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "244 code-driven pixel art VFX modules across 21 categories (fire, explosions, magic, etc.) for games.",
+      "caveats": "Open issue #26 questions Patch Pixel font licensing for monetized YouTube videos; #29/#22 report straight-alpha RGB bugs in sprite-sheet export.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNwQCwKPzW"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNwQCwKPzW/"
+      ],
+      "image": "https://design.oryks.org/assets/pixelfx.webp"
+    },
+    {
+      "id": "apple-design-skill-dickwu",
+      "name": "apple-design-skill (dickwu)",
+      "url": "https://github.com/dickwu/apple-design-skill",
+      "repo": "https://github.com/dickwu/apple-design-skill",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "pricing": "free — open-source MIT alternative skill",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 9183,
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Cross-platform Apple Human Interface Guidelines (HIG) reviewer skill (surfaced as a distinct alternative during DgTFLQespZg research).",
+      "caveats": "Not the repo shown on screen in DgTFLQespZg (which was emilkowalski/skills); included as verified related alternative.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgTFLQespZg"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgTFLQespZg/"
+      ],
+      "image": "https://design.oryks.org/assets/apple-design-skill-dickwu.webp"
+    },
+    {
+      "id": "liquid-glass-ui",
+      "name": "Liquid Glass UI",
+      "url": "https://liquidglass.onemorethink.dev/",
+      "repo": "https://github.com/bilalgursen/liquid-glass",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "free — MIT-licensed registry delivering 38 copy-paste files + AI agent skill (llms.txt)",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 7557,
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "React WebGL2 refraction-shader UI component system with spring physics, tabs, range slider, dialogs, and page-turn sweep transitions.",
+      "caveats": "16 of 21 components depend on beta @ui-sdk/core and @ui-sdk/react; requires React 19, Tailwind v4, and @/ alias. Open issues include #159 missing keyboard focus, #128 high GPU usage on Chrome/M4, and #136 high-DPI Sweep cost.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhK69Q-gd1P",
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhK69Q-gd1P/",
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/liquid-glass-ui.webp"
+    },
+    {
+      "id": "transitions-dev",
+      "name": "Transitions.dev",
+      "url": "https://transitions.dev/",
+      "repo": "https://github.com/Jakubantalik/transitions.dev",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "freemium — Free (100 AI credits/mo, core library, 10 motion fixes/mo); Pro $12/mo (66 transitions, 600 credits/mo); Business $59/mo",
+      "tier": "freemium",
+      "license": "Custom / NOASSERTION (tooling MIT; transitions & skills non-redistribution)",
+      "licenseGroup": "open-core",
+      "stars": 7110,
+      "tags": [
+        "ui-library",
+        "freemium",
+        "open-core",
+        "github",
+        "reel"
+      ],
+      "description": "UI transitions & motion-agent library with copy-paste code and an AI coding skill; same creator as Libraries.dev (Jakub Antalik).",
+      "caveats": "Transitions and skills carry a custom non-redistribution license (GitHub shows NOASSERTION). Live homepage mentions 203 transitions across categories; free tier is credit-limited.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhI2acER___",
+        "DhK22nRMFRY"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhI2acER___/",
+        "https://www.instagram.com/reel/DhK22nRMFRY/"
+      ],
+      "image": "https://design.oryks.org/assets/transitions-dev.webp"
+    },
+    {
+      "id": "css-doodle",
+      "name": "css-doodle",
+      "url": "https://css-doodle.com/",
+      "repo": "https://github.com/css-doodle/css-doodle",
+      "type": "creative-coding",
+      "typeLabel": "Creative coding",
+      "pricing": "free — open-source MPL-2.0 web component",
+      "tier": "free",
+      "license": "MPL-2.0 (weak file-level copyleft — NOT MIT)",
+      "licenseGroup": "conditions",
+      "stars": 6115,
+      "tags": [
+        "creative-coding",
+        "free",
+        "conditions",
+        "github",
+        "reel"
+      ],
+      "description": "Web component (v0.76.0) for drawing generative patterns and textures with CSS rules.",
+      "caveats": "LICENSE ERROR IN REEL: video card falsely states 'MIT'; GitHub API, package.json, and LICENSE file all confirm MPL-2.0.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/css-doodle.webp"
+    },
+    {
+      "id": "canvas-ui",
+      "name": "Canvas UI",
+      "url": "https://canvasui.dev/",
+      "repo": "https://github.com/DavidHDev/canvas-ui",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "free for personal/commercial apps & SaaS — resale/standalone redistribution prohibited under Commons Clause",
+      "tier": "free",
+      "license": "MIT + Commons Clause v1.0 (source-available, NOT OSI open source)",
+      "licenseGroup": "conditions",
+      "stars": 6009,
+      "tags": [
+        "ui-library",
+        "free",
+        "conditions",
+        "github",
+        "reel"
+      ],
+      "description": "TypeScript UI library focused on canvas-driven visual components and interactions.",
+      "caveats": "MIT + Commons Clause v1.0 means source-available, NOT OSI-approved open source; you cannot resell or redistribute components standalone.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/canvas-ui.webp"
+    },
+    {
+      "id": "libraries-dev",
+      "name": "Libraries.dev",
+      "url": "https://libraries.dev/",
+      "repo": "https://github.com/Jakubantalik/Libraries.dev",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "freemium — 9 UI effect npm packages free/MIT; 3 on-device ML models free for personal/non-commercial only (Pro $9/mo up to 10k MAU, Business $29/mo up to 50k MAU)",
+      "tier": "freemium",
+      "license": "MIT (9 UI effect libs); Commercial restriction on 3 ML models",
+      "licenseGroup": "open-core",
+      "stars": 5536,
+      "tags": [
+        "ui-library",
+        "freemium",
+        "open-core",
+        "github",
+        "preferred-stack",
+        "reel"
+      ],
+      "description": "Shader & visual effect libraries for AI apps (e.g., image generation dissolve effects); same creator as Transitions.dev (Jakub Antalik).",
+      "caveats": "Reel describes it as 'free' without mentioning that the 3 on-device ML models require paid tiers for commercial use.",
+      "preferredStack": true,
+      "source": "Instagram reel",
+      "reels": [
+        "DhI2acER___"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhI2acER___/"
+      ],
+      "image": "https://design.oryks.org/assets/libraries-dev.webp"
+    },
+    {
+      "id": "hairline",
+      "name": "Hairline",
+      "url": "https://hairline.lucasmarkes.com/",
+      "repo": "https://github.com/lucasmarkes/hairline",
+      "type": "motion-library",
+      "typeLabel": "Motion library",
+      "pricing": "free — open-source MIT TypeScript library",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 5200,
+      "tags": [
+        "motion-library",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Fine-line / precision motion & UI detail TypeScript library.",
+      "caveats": "Created Oct 2026; verify active maintenance before locking production stacks.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/hairline.webp"
+    },
+    {
+      "id": "paper-shaders",
+      "name": "Paper Shaders",
+      "url": "https://shaders.paper.design/",
+      "repo": "https://github.com/paper-design/shaders",
+      "type": "shader-library",
+      "typeLabel": "Shader library",
+      "pricing": "free — 100% free & open-source (@paper-design/shaders & @paper-design/shaders-react v0.0.84; Paper's separate hosted editor at paper.design is freemium)",
+      "tier": "free",
+      "license": "Apache-2.0",
+      "licenseGroup": "permissive",
+      "stars": 4248,
+      "tags": [
+        "shader-library",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Zero-dependency HTML canvas / WebGL shader components for React and vanilla JS (mesh gradients, dot orbits, god rays, liquid metal, noise).",
+      "caveats": "README warns to pin your dependency version because breaking changes ship under 0.0.x versioning. Paper's cloud editor is separate from the OSS npm packages.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhK22nRMFRY"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhK22nRMFRY/"
+      ],
+      "image": "https://design.oryks.org/assets/paper-shaders.webp"
+    },
+    {
+      "id": "tegaki",
+      "name": "Tegaki",
+      "url": "https://tegaki.ink/",
+      "repo": "https://github.com/gkurt/tegaki",
+      "type": "motion-library",
+      "typeLabel": "Motion library",
+      "pricing": "free — open-source MIT TypeScript library",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 3504,
+      "tags": [
+        "motion-library",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "TypeScript handwriting / stroke-animation motion library.",
+      "caveats": "Relatively new repo (created Mar 2026).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/tegaki.webp"
+    },
+    {
+      "id": "pixelcore",
+      "name": "Pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "repo": "https://github.com/xikhar/pixelcore",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "pricing": "free — open-source MIT coding-agent skill",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 3368,
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "AI coding-agent skill for generating pixel-art visuals, sprites, and retro game worlds.",
+      "caveats": "Created Dec 2026; targets coding agents (Claude Code/Codex/Cursor/etc.), not standard ChatGPT chat.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/pixelcore.webp"
+    },
+    {
+      "id": "stack-diagram",
+      "name": "Stack Diagram",
+      "url": "https://stacks.caru.moe/",
+      "repo": "https://github.com/caru-ini/stack-diagram",
+      "type": "tool",
+      "typeLabel": "Tool",
+      "pricing": "free — open-source Python/agent tool",
+      "tier": "free",
+      "license": "MIT (code/docs); SIL OFL 1.1 (fonts)",
+      "licenseGroup": "permissive",
+      "stars": 3364,
+      "tags": [
+        "tool",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Turns a one-sentence architecture description into a clean stack diagram using official tech logos fetched at build time.",
+      "caveats": "Requires Python 3.9+ and network access to fetch logos (not bundled), plus Playwright/Chromium for PNG/draw.io export. Reel prompt omits 'GitHub Actions' even though the shown diagram reuses docs/hero.png which includes it.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNwQCwKPzW"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNwQCwKPzW/"
+      ],
+      "image": "https://design.oryks.org/assets/stack-diagram.webp"
+    },
+    {
+      "id": "evil-charts",
+      "name": "Evil Charts",
+      "url": "https://evilcharts.com/",
+      "repo": "https://github.com/legions-developer/evilcharts",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "free — 100% free & open-source; no paid tier detected",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 3311,
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Animated React chart components built on Recharts, Apache ECharts, shadcn/ui, and Tailwind CSS.",
+      "caveats": "Appears in both DhI2acER___ and DhK22nRMFRY; only chart-focused library in either list that is completely free with no paid tier.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhI2acER___",
+        "DhK22nRMFRY"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhI2acER___/",
+        "https://www.instagram.com/reel/DhK22nRMFRY/"
+      ],
+      "image": "https://design.oryks.org/assets/evil-charts.webp"
+    },
+    {
+      "id": "figma-mcp-server-guide",
+      "name": "Figma MCP Server Guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "repo": "https://github.com/figma/mcp-server-guide",
+      "type": "mcp-server",
+      "typeLabel": "MCP server",
+      "pricing": "free guide — requires a Figma account/plan with Dev Mode / MCP access as applicable",
+      "tier": "free",
+      "license": "None specified (official Figma docs/guide repo)",
+      "licenseGroup": "unclear",
+      "stars": 2649,
+      "tags": [
+        "mcp-server",
+        "free",
+        "unclear",
+        "github",
+        "reel"
+      ],
+      "description": "Official Figma guide for connecting Figma design-to-code via Model Context Protocol (MCP).",
+      "caveats": "No SPDX license listed on GitHub; source reel DerxrOmTkCt was processed from caption only.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DerxrOmTkCt"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DerxrOmTkCt/"
+      ],
+      "image": "https://design.oryks.org/assets/figma-mcp-server-guide.webp"
+    },
+    {
+      "id": "dimensional-drawing",
+      "name": "Dimensional Drawing",
+      "url": "https://github.com/enesozturk/dimensional-drawing",
+      "repo": "https://github.com/enesozturk/dimensional-drawing",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "pricing": "free — open-source MIT coding-agent skill",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 2453,
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "AI coding-agent skill for creating dimensional/isometric technical drawings and illustrations.",
+      "caveats": "Targets coding agents (Claude Code/Codex/etc.), not standard ChatGPT chat. Companion X status link (x.com/enesozturkdev/status/2114035471953326126) blocked automated check.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/dimensional-drawing.webp"
+    },
+    {
+      "id": "glsl-studies",
+      "name": "GLSL Studies",
+      "url": "https://github.com/gokayfem/glsl-studies",
+      "repo": "https://github.com/gokayfem/glsl-studies",
+      "type": "shader-library",
+      "typeLabel": "Shader library",
+      "pricing": "free — open-source MIT shader study collection",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 2260,
+      "tags": [
+        "shader-library",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "1,000 animated GLSL shader studies (653 procedural + 347 Shader Skills showcases) for visual texture and effects.",
+      "caveats": "Created Nov 2026; study/showcase repo rather than a versioned npm UI package.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/glsl-studies.webp"
+    },
+    {
+      "id": "beui",
+      "name": "beUI",
+      "url": "https://beui.dev/",
+      "repo": "https://github.com/starc007/ui-components",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "freemium — Free MIT animated components; Pro (pro.beui.dev) Web Lifetime $179, Web+Mobile Lifetime $249, templates $39–$99",
+      "tier": "freemium",
+      "license": "MIT (free OSS core); Commercial (Pro)",
+      "licenseGroup": "open-core",
+      "stars": 2245,
+      "tags": [
+        "ui-library",
+        "freemium",
+        "open-core",
+        "github",
+        "reel"
+      ],
+      "description": "Creative animated React components (including 3D bookshelf with sound toggle) and companion React Native repo (beui-native).",
+      "caveats": "Pro unlocks 300 blocks, 68 pages, and 89 React Native screens.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhI2acER___"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhI2acER___/"
+      ],
+      "image": "https://design.oryks.org/assets/beui.webp"
+    },
+    {
+      "id": "affectui",
+      "name": "AffectUI",
+      "url": "https://www.affectui.com/",
+      "repo": "https://github.com/flohoeller/affectui",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "freemium — Free $0 (75 open-source items); Individual $249 one-time (320+ items, lifetime updates, unlimited commercial); Team $699 one-time",
+      "tier": "freemium",
+      "license": "MIT (free tier); Commercial license (Pro)",
+      "licenseGroup": "open-core",
+      "stars": 2027,
+      "tags": [
+        "ui-library",
+        "freemium",
+        "open-core",
+        "github",
+        "reel"
+      ],
+      "description": "Single-file, zero-dependency React 19 components built specifically for AI agents (agent trees, tool calls, traces, handoffs, approvals) with shadcn CLI & MCP.",
+      "caveats": "Requires React 19. Only 75 of 320+ items are free/MIT; full Pro library is one-time $249 individual / $699 team.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhK22nRMFRY"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhK22nRMFRY/"
+      ],
+      "image": "https://design.oryks.org/assets/affectui.webp"
+    },
+    {
+      "id": "boardui",
+      "name": "BoardUI",
+      "url": "https://www.boardui.com/",
+      "repo": "https://github.com/BoardUI/boardui",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "freemium — Free MIT starter components; Pro lifetime unlocks 105 React components, 19 chart cards & 20 templates (live price client-rendered; third-party listings quote ~$249 once)",
+      "tier": "freemium",
+      "license": "MIT (free core); Commercial license (Pro)",
+      "licenseGroup": "open-core",
+      "stars": 1668,
+      "tags": [
+        "ui-library",
+        "freemium",
+        "open-core",
+        "github",
+        "reel"
+      ],
+      "description": "React design system for agentic interfaces and data-rich dashboards, including a working AI chat app example.",
+      "caveats": "Exact Pro lifetime price renders dynamically client-side and was not directly readable in curl output.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhI2acER___",
+        "DhK22nRMFRY"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhI2acER___/",
+        "https://www.instagram.com/reel/DhK22nRMFRY/"
+      ],
+      "image": "https://design.oryks.org/assets/boardui.webp"
+    },
+    {
+      "id": "uiarc",
+      "name": "UIArc",
+      "url": "https://uiarc.dev/",
+      "repo": "https://github.com/kuratlielia/uiarc",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "freemium — Free core (125 components, 22 blocks, CLI & MCP); Pro $149/yr or $249 lifetime (regional Slovakia price seen: $109/yr or $189 lifetime); Team $449/yr or $799 once",
+      "tier": "freemium",
+      "license": "MIT (free OSS core); Commercial (Pro)",
+      "licenseGroup": "open-core",
+      "stars": 1597,
+      "tags": [
+        "ui-library",
+        "freemium",
+        "open-core",
+        "github",
+        "reel"
+      ],
+      "description": "Curated React UI and motion component library with CLI and MCP support (145 motion components & 134 blocks in Pro).",
+      "caveats": "Regional pricing varies by country (Slovakia pricing displayed lower than US list price).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhI2acER___"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhI2acER___/"
+      ],
+      "image": "https://design.oryks.org/assets/uiarc.webp"
+    },
+    {
+      "id": "ascii-rest",
+      "name": "ascii.rest",
+      "url": "https://ascii.rest/",
+      "repo": "https://github.com/bas3line/ascii",
+      "type": "creative-coding",
+      "typeLabel": "Creative coding",
+      "pricing": "free — open-source MIT (245 pieces verified in README)",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 1401,
+      "tags": [
+        "creative-coding",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Collection of 245 interactive ASCII art / motion pieces in TypeScript.",
+      "caveats": "Created Oct 2026.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/ascii-rest.webp"
+    },
+    {
+      "id": "spectral-js",
+      "name": "Spectral.js",
+      "url": "https://spectraljs.com/",
+      "repo": "https://github.com/rvanwijnen/spectral.js",
+      "type": "color-library",
+      "typeLabel": "Color library",
+      "pricing": "free — open-source MIT JS color mixing library",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 1335,
+      "tags": [
+        "color-library",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Kubelka-Munk physics-based pigment/color mixing JavaScript library for realistic gradients and palettes.",
+      "caveats": "Mature utility (created Apr 2023).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/spectral-js.webp"
+    },
+    {
+      "id": "cloud-lab",
+      "name": "Cloud Lab",
+      "url": "https://cloud-lab-lovis.vercel.app/",
+      "repo": "https://github.com/lovisdotio/cloud-lab",
+      "type": "creative-coding",
+      "typeLabel": "Creative coding",
+      "pricing": "free — open-source MIT JavaScript experiment",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 969,
+      "tags": [
+        "creative-coding",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Interactive WebGL/JS volumetric cloud & atmosphere simulation demo.",
+      "caveats": "Created Dec 2026; creative demo repo rather than a general-purpose UI library.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/cloud-lab.webp"
+    },
+    {
+      "id": "looseleaf",
+      "name": "Looseleaf",
+      "url": "https://kevintngo.github.io/looseleaf/",
+      "repo": "https://github.com/kevintngo/looseleaf",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "free — open-source MIT (123 components verified in README)",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 858,
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "123 lightweight TypeScript UI components (MIT) hosted on GitHub Pages.",
+      "caveats": "Smaller/newer repo (created Nov 2026, 858 stars).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhNirg5qY40"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhNirg5qY40/"
+      ],
+      "image": "https://design.oryks.org/assets/looseleaf.webp"
+    },
+    {
+      "id": "charles-skills-charles-ux-animation",
+      "name": "Charles Skills (charles-ux-animation)",
+      "url": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-ux-animation",
+      "repo": "https://github.com/LemonFace0309/charles-skills",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "pricing": "free — open-source MIT skill repo (npx skills add LemonFace0309/charles-skills --skill charles-ux-animation)",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 671,
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "42.5 KB UI/UX animation skill covering 20 practical micro-interaction rules (origin-aware popovers, stagger, arcs, odometer rolls, easing curves, tap targets).",
+      "caveats": "Credits Emil Kowalski, Josh Puckett, Raphael Salaja, and Jon Yablonski. Reel omits prefers-reduced-motion (included in full SKILL.md), oversimplifies will-change: transform (MDN warns use sparingly), and states 44px tap target (HIG/WCAG AAA vs mandatory AA 24x24px). Creator's bio site charlesliu.io returned HTTP 503.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgQVS1SR235"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgQVS1SR235/"
+      ],
+      "image": "https://design.oryks.org/assets/charles-skills-charles-ux-animation.webp"
+    },
+    {
+      "id": "apple-design-skill-naplesblue",
+      "name": "apple-design-skill (naplesblue)",
+      "url": "https://github.com/naplesblue/apple-design-skill",
+      "repo": "https://github.com/naplesblue/apple-design-skill",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "pricing": "free — public GitHub repo (license unspecified/custom)",
+      "tier": "free",
+      "license": "NOASSERTION",
+      "licenseGroup": "unclear",
+      "stars": 310,
+      "tags": [
+        "skill",
+        "free",
+        "unclear",
+        "github",
+        "reel"
+      ],
+      "description": "Alternative Apple design skill repo (surfaced during DgTFLQespZg research).",
+      "caveats": "GitHub reports NOASSERTION license; not the repo shown on screen in DgTFLQespZg.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgTFLQespZg"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgTFLQespZg/"
+      ],
+      "image": "https://design.oryks.org/assets/apple-design-skill-naplesblue.webp"
+    },
+    {
+      "id": "bencho",
+      "name": "Bencho",
+      "url": "https://bencho.dev/",
+      "repo": "https://github.com/cabralorenzo/bencho",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "freemium — 44 free interactive React blocks & 30 synthesized sounds (up from 41/24 earlier today and '43 free' in reel); Pro €99/yr + Forever one-time option for full catalog & MCP",
+      "tier": "freemium",
+      "license": "MIT (claimed in README; GitHub reports NOASSERTION)",
+      "licenseGroup": "unclear",
+      "stars": 251,
+      "tags": [
+        "ui-library",
+        "freemium",
+        "unclear",
+        "github",
+        "reel"
+      ],
+      "description": "Interactive micro-interaction React blocks (heat maps, huddles, stacks) paired with synthesized interface sound effects.",
+      "caveats": "GitHub license field reports NOASSERTION despite README stating MIT. Forever one-time price renders dynamically on site.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhI2acER___",
+        "DhK22nRMFRY"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhI2acER___/",
+        "https://www.instagram.com/reel/DhK22nRMFRY/"
+      ],
+      "image": "https://design.oryks.org/assets/bencho.webp"
+    },
+    {
+      "id": "orb-ui-exprmntl-unrelated-voice-orb-library",
+      "name": "orb-ui (exprmntl — unrelated voice orb library)",
+      "url": "https://orb-ui.com/",
+      "repo": "https://github.com/exprmntl/orb-ui",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "free — open-source MIT React voice AI component library",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 105,
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Audio-reactive React voice AI orb components with adapters for Vapi, ElevenLabs, LiveKit, Pipecat, OpenAI Realtime, and Gemini Live.",
+      "caveats": "DISAMBIGUATION ONLY: Distinct, unrelated project from OrbUI (orbui.dev) shown in DhK22nRMFRY. Included here to prevent confusion.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhK22nRMFRY"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhK22nRMFRY/"
+      ],
+      "image": "https://design.oryks.org/assets/orb-ui-exprmntl-unrelated-voice-orb-library.webp"
+    },
+    {
+      "id": "originkit",
+      "name": "OriginKit",
+      "url": "https://www.originkit.dev/",
+      "repo": "https://github.com/vellum-ai/originkit",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "freemium — Free $0 (limited access, 5 AI credits/day, 3 component copies/day, 3 section copies/day); Pro $79/yr (reg $144); Ultimate $99/yr (reg $209, fair-use unlimited); extra credits $5/50 (expire in 30 days)",
+      "tier": "freemium",
+      "license": "Proprietary platform (community/partner MCP plugin vellum-ai/originkit is MIT)",
+      "licenseGroup": "proprietary",
+      "stars": 35,
+      "tags": [
+        "ui-library",
+        "freemium",
+        "proprietary",
+        "github",
+        "reel"
+      ],
+      "description": "Animated web component library (React, Next.js, Vite, Framer) with live visual customization, templates, and MCP support. Note: linked GitHub repo is the MIT Vellum MCP plugin (35 stars, pushed 2026-07-31) indexing ~50 components.",
+      "caveats": "SEO title & social testimonials still claim 'completely FREE' despite strict 3 copies/day free cap and $79–$99/yr paid plans. Stars shown are for vellum-ai/originkit plugin, not OriginKit itself.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhK22nRMFRY"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhK22nRMFRY/"
+      ],
+      "image": "https://design.oryks.org/assets/originkit.webp"
+    },
+    {
+      "id": "beui-native",
+      "name": "beUI Native",
+      "url": "https://beui.dev/",
+      "repo": "https://github.com/starc007/beui-native",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "freemium — Free OSS companion repo; paid mobile screens in beUI Pro ($249 Web+Mobile Lifetime)",
+      "tier": "freemium",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 17,
+      "tags": [
+        "ui-library",
+        "freemium",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Companion React Native animated component library from the creator of beUI (starc007).",
+      "caveats": "Small/early repo (17 stars).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhI2acER___"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhI2acER___/"
+      ],
+      "image": "https://design.oryks.org/assets/beui-native.webp"
+    },
+    {
+      "id": "60fps",
+      "name": "60fps",
+      "url": "https://60fps.design/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "pricing": "freemium — Free to browse public gallery; PRO $15/mo or $150/yr per seat; MCP is a SEPARATE plan at $29/mo or $69/qtr per seat",
+      "tier": "freemium",
+      "license": "Proprietary",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "reference",
+        "freemium",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Screen recordings of UI animations (2,202 shots across 507 apps, 100 app sites, 199 motion bentos, 169 snippets, 67 storyboards).",
+      "caveats": "Primarily iOS apps (not general web UI). MCP access is billed separately from PRO ($29/mo).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhHOqdAOpnu"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhHOqdAOpnu/"
+      ],
+      "image": "https://design.oryks.org/assets/60fps.webp"
+    },
+    {
+      "id": "amoeba",
+      "name": "Amoeba",
+      "url": "https://useamoeba.com/",
+      "repo": null,
+      "type": "tool",
+      "typeLabel": "Tool",
+      "pricing": "free in early access (macOS)",
+      "tier": "free",
+      "license": "Proprietary",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "tool",
+        "free",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Multiplayer AI IDE for macOS (Claude Code / Codex) co-founded by @bendoescareer (creator of DhHOqdAOpnu).",
+      "caveats": "Creator self-promotion shown on closing card of DhHOqdAOpnu.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhHOqdAOpnu"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhHOqdAOpnu/"
+      ],
+      "image": "https://design.oryks.org/assets/amoeba.webp"
+    },
+    {
+      "id": "animations-dev",
+      "name": "Animations.dev",
+      "url": "https://animations.dev/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "pricing": "paid course / free essays (emilkowal.ski blog is free)",
+      "tier": "paid",
+      "license": "Proprietary course/docs",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "reference",
+        "paid",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Emil Kowalski's web animation course & reference cited across apple-design and charles-ux-animation skills.",
+      "caveats": "Referenced as a primary source behind Emil Kowalski's and Charles Liu's animation skills.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgQVS1SR235",
+        "DgTFLQespZg"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgQVS1SR235/",
+        "https://www.instagram.com/reel/DgTFLQespZg/"
+      ],
+      "image": "https://design.oryks.org/assets/animations-dev.webp"
+    },
+    {
+      "id": "apple-human-interface-guidelines-wwdc-2018-803",
+      "name": "Apple Human Interface Guidelines & WWDC 2018 #803",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "pricing": "free to read/watch",
+      "tier": "free",
+      "license": "Apple Developer Documentation",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Official Apple HIG and WWDC 2018 Session 803 ('Designing Fluid Interfaces') behind the apple-design skill.",
+      "caveats": "Official Apple sources; web adaptations require adapting iOS/macOS conventions to CSS/JS and accessibility prefs.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgTFLQespZg"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgTFLQespZg/"
+      ],
+      "image": "https://design.oryks.org/assets/apple-human-interface-guidelines-wwdc-2018-803.webp"
+    },
+    {
+      "id": "awesmos",
+      "name": "Awesmos",
+      "url": "https://awesmos.com/",
+      "repo": null,
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "freemium — 15 verified free components on /components; one-time Pro $69 (reg $119, 150+ comps), Pro+ $129 (reg $199, +42 heroes/40 blocks/30 gradients), All Access $199 (reg $399, +20 templates & MCP), Team $399 (reg $999, 10 seats)",
+      "tier": "freemium",
+      "license": "Proprietary (commercial license on paid tiers)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "ui-library",
+        "freemium",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Animated React landing-page components, hero sections, blocks, gradients, and multi-page templates with source code and AI prompts; same studio as OrbUI (Aashish Kumar).",
+      "caveats": "Closed-source. Launch prices claim limited spots ('10 of 20 taken'). Only 15 components are free; MCP requires All Access ($199 once).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhK22nRMFRY"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhK22nRMFRY/"
+      ],
+      "image": "https://design.oryks.org/assets/awesmos.webp"
+    },
+    {
+      "id": "awwwards",
+      "name": "Awwwards",
+      "url": "https://www.awwwards.com/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "pricing": "free to browse — site submissions cost ~$65/site",
+      "tier": "free",
+      "license": "Proprietary gallery (free to browse)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Curated showcase of high-craft websites judged by 18+ jurors (Design 40%, Usability 30%, Creativity 20%, Content 10%).",
+      "caveats": "Returned HTTP 403 to curl WAF (loads cleanly in browser). High-visual SOTD sites are not always accessibility/conversion baselines.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhHOqdAOpnu"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhHOqdAOpnu/"
+      ],
+      "image": "https://design.oryks.org/assets/awwwards.webp"
+    },
+    {
+      "id": "cosmos",
+      "name": "Cosmos",
+      "url": "https://www.cosmos.so/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "pricing": "freemium — Free unlimited saves/collections (per third-party pricing summaries); optional Premium $8/mo or $72/yr (short handles, collab, bulk ZIP export, grid sizing)",
+      "tier": "freemium",
+      "license": "Proprietary",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "reference",
+        "freemium",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Visual inspiration and mood-board curation platform for brand/aesthetic direction.",
+      "caveats": "Live /pricing page returned an empty SPA shell via curl; pricing figures come from third-party summaries.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhHOqdAOpnu"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhHOqdAOpnu/"
+      ],
+      "image": "https://design.oryks.org/assets/cosmos.webp"
+    },
+    {
+      "id": "eloyb-design-eloy-benoffi-portfolio",
+      "name": "eloyb.design (Eloy Benoffi portfolio)",
+      "url": "https://eloyb.design/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "pricing": "free to view",
+      "tier": "free",
+      "license": "Personal portfolio",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Webflow/GSAP portfolio of Eloy Benoffi (Awwwards HM winner) shown as the opening visual example in DhHOqdAOpnu.",
+      "caveats": "Human-designed portfolio, NOT AI-generated (creator credited in caption).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhHOqdAOpnu"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhHOqdAOpnu/"
+      ],
+      "image": "https://design.oryks.org/assets/eloyb-design-eloy-benoffi-portfolio.webp"
+    },
+    {
+      "id": "horizonx",
+      "name": "HorizonX",
+      "url": "https://horizonx.so/",
+      "repo": null,
+      "type": "asset-library",
+      "typeLabel": "Asset library",
+      "pricing": "paid — Cyber Week Starter $149.90/yr (reg $299.88/yr), Pro $239.90/yr (reg $479.88/yr), Max $599.90/yr (reg $1,199.88/yr); free account includes Figma/MCP connector but downloads use plan limits",
+      "tier": "paid",
+      "license": "Proprietary",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "asset-library",
+        "paid",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Subscription library of UI templates, glass carousels, and shader backgrounds with Figma/MCP connector.",
+      "caveats": "Paid subscription; not an open-source React library.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhI2acER___"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhI2acER___/"
+      ],
+      "image": "https://design.oryks.org/assets/horizonx.webp"
+    },
+    {
+      "id": "hover-dev",
+      "name": "Hover.dev",
+      "url": "https://www.hover.dev/",
+      "repo": null,
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "freemium — Free basic components; Hover Pro $49 one-time forever (reg $149 + local taxes)",
+      "tier": "freemium",
+      "license": "Proprietary (copyrighted; redistribution prohibited without permission)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "ui-library",
+        "freemium",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Prebuilt animated UI components, micro-interactions, and templates for React, Tailwind CSS, and Framer Motion by @tomisloading.",
+      "caveats": "Closed-source (no public GitHub repo). Site footer explicitly prohibits redistributing components without permission.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhK22nRMFRY"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhK22nRMFRY/"
+      ],
+      "image": "https://design.oryks.org/assets/hover-dev.webp"
+    },
+    {
+      "id": "interface-craft",
+      "name": "Interface Craft",
+      "url": "https://www.interfacecraft.dev/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "pricing": "free reference / creator site",
+      "tier": "free",
+      "license": "Proprietary / reference site",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Josh Puckett's interaction design reference credited in charles-ux-animation (arcs, stagger, popLayout, odometer rolls).",
+      "caveats": "Referenced source site credited by charles-skills README.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgQVS1SR235"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgQVS1SR235/"
+      ],
+      "image": "https://design.oryks.org/assets/interface-craft.webp"
+    },
+    {
+      "id": "kobra",
+      "name": "Kobra",
+      "url": "https://kobra.systems/",
+      "repo": null,
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "freemium — Free (11 components, PERSONAL USE ONLY — not commercial); Individual Lifetime $199 (launch, reg $249, 120+ components + MCP + skills); Teams $599/seat",
+      "tier": "freemium",
+      "license": "Proprietary (Free tier is Personal Use Only)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "ui-library",
+        "freemium",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Interactive React UI components featuring click/interaction sound effects, MCP server, and agent skills.",
+      "caveats": "Closed-source (no GitHub repo). Free tier strictly prohibits commercial use.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhI2acER___"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhI2acER___/"
+      ],
+      "image": "https://design.oryks.org/assets/kobra.webp"
+    },
+    {
+      "id": "laws-of-ux",
+      "name": "Laws of UX",
+      "url": "https://lawsofux.com/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "pricing": "free to read",
+      "tier": "free",
+      "license": "Reference site",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Jon Yablonski's collection of UX psychology principles; credited by charles-skills.",
+      "caveats": "Referenced source site credited by charles-skills README.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgQVS1SR235"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgQVS1SR235/"
+      ],
+      "image": "https://design.oryks.org/assets/laws-of-ux.webp"
+    },
+    {
+      "id": "mobbin",
+      "name": "Mobbin",
+      "url": "https://mobbin.com/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "pricing": "freemium — strictly limited Free tier (no flows, animations, or full search); Pro $10/mo billed yearly (flows, animations, Deep Search, AI credits, MCP); Team $16/member/mo yearly",
+      "tier": "freemium",
+      "license": "Proprietary",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "reference",
+        "freemium",
+        "proprietary",
+        "reel"
+      ],
+      "description": "600,000+ real-world mobile and web app screenshots, user flows, and UI patterns.",
+      "caveats": "Most useful features (flows, animations, full search, MCP) require paid Pro/Team plans.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhHOqdAOpnu"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhHOqdAOpnu/"
+      ],
+      "image": "https://design.oryks.org/assets/mobbin.webp"
+    },
+    {
+      "id": "motionsites",
+      "name": "MotionSites",
+      "url": "https://motionsites.ai/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "pricing": "freemium — ~3 free prompt copies; paid $129/3mo, $279/yr, $399 lifetime (plus Studio agent plans)",
+      "tier": "freemium",
+      "license": "Proprietary",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "reference",
+        "freemium",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Catalog of 3D/animated website prompts and templates for AI coding agents.",
+      "caveats": "Not a React component package (prompt/template catalog) despite reel grouping it under 'UI libraries'; no public GitHub repo.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhI2acER___"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhI2acER___/"
+      ],
+      "image": "https://design.oryks.org/assets/motionsites.webp"
+    },
+    {
+      "id": "orbui",
+      "name": "OrbUI",
+      "url": "https://orbui.dev/",
+      "repo": null,
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "freemium — Free $0 (25 components w/ source & prompts — up from 20 in reel; sign-in required); Orb Complete $19 launch / reg $99 once (295 components + Studio; rises every 10 sales); Team $119 / reg $199 once",
+      "tier": "freemium",
+      "license": "Proprietary (commercial license; client work permitted on free & paid)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "ui-library",
+        "freemium",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Motion components built for AI interfaces (chat, streaming text, reasoning, orbs, agent faces, shader backgrounds) with Studio & prompts; same studio as Awesmos (Aashish Kumar / Zcut / Ditther).",
+      "caveats": "Closed-source; sign-in required even to copy free components. Do NOT confuse with unrelated MIT repo exprmntl/orb-ui (voice AI orbs, 105 stars).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhK22nRMFRY"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhK22nRMFRY/"
+      ],
+      "image": "https://design.oryks.org/assets/orbui.webp"
+    },
+    {
+      "id": "refero-styles",
+      "name": "Refero Styles",
+      "url": "https://styles.refero.design/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "pricing": "freemium — Refero Styles (2,000+ pre-extracted DESIGN.md / Tailwind v4 / tokens) free without login; full Refero (145k+ screens, flows, Figma plugin, MCP, Skill): Free (~3% library), Pro $10/mo yearly ($120/yr), Team $12/seat/mo (40% student discount)",
+      "tier": "freemium",
+      "license": "Proprietary platform (free browsing/copying of styles)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "reference",
+        "freemium",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Curated Beta library of 2,000+ pre-extracted website design styles exportable as DESIGN.md, Tailwind v4, CSS variables, and design tokens.",
+      "caveats": "Reel claims it 'turns any site into a design file' — actually a pre-extracted curated library, NOT an arbitrary URL converter. Copying exact tokens/brand styles carries IP/trade-dress risk.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhHOqdAOpnu"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhHOqdAOpnu/"
+      ],
+      "image": "https://design.oryks.org/assets/refero-styles.webp"
+    },
+    {
+      "id": "userinterface-wiki",
+      "name": "UserInterface.wiki",
+      "url": "https://www.userinterface.wiki/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "pricing": "free to read",
+      "tier": "free",
+      "license": "Reference site",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Raphael Salaja's UI engineering wiki adapting Disney's 12 principles of animation; credited by charles-skills.",
+      "caveats": "Referenced source site credited by charles-skills README.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgQVS1SR235"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgQVS1SR235/"
+      ],
+      "image": "https://design.oryks.org/assets/userinterface-wiki.webp"
+    },
+    {
+      "id": "motion-primitives",
+      "name": "Motion-Primitives",
+      "url": "https://motion-primitives.com/docs",
+      "repo": null,
+      "type": "motion-library",
+      "typeLabel": "Motion library",
+      "pricing": "preferred stack (see site for details)",
+      "tier": "unlisted",
+      "license": null,
+      "licenseGroup": "unclear",
+      "stars": null,
+      "tags": [
+        "motion-library",
+        "unlisted",
+        "unclear",
+        "preferred-stack",
+        "reel"
+      ],
+      "description": "Preferred UI & motion primitives library for React/Next.js/Tailwind/shadcn projects (from team memory).",
+      "caveats": "Added from team memory preferred stack; stars/license/pricing not re-checked in this run.",
+      "preferredStack": true,
+      "source": "Instagram reel",
+      "reels": [],
+      "reelUrls": [],
+      "image": "https://design.oryks.org/assets/motion-primitives.webp"
+    },
+    {
+      "id": "cult-ui",
+      "name": "Cult UI",
+      "url": "https://www.cult-ui.com/",
+      "repo": null,
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "preferred stack (see site for details)",
+      "tier": "unlisted",
+      "license": null,
+      "licenseGroup": "unclear",
+      "stars": null,
+      "tags": [
+        "ui-library",
+        "unlisted",
+        "unclear",
+        "preferred-stack",
+        "reel"
+      ],
+      "description": "Preferred React/Next.js/Tailwind/shadcn component library (from team memory).",
+      "caveats": "Added from team memory preferred stack; stars/license/pricing not re-checked in this run.",
+      "preferredStack": true,
+      "source": "Instagram reel",
+      "reels": [],
+      "reelUrls": [],
+      "image": "https://design.oryks.org/assets/cult-ui.webp"
+    },
+    {
+      "id": "animate-ui",
+      "name": "Animate UI",
+      "url": "https://animate-ui.com/",
+      "repo": null,
+      "type": "motion-library",
+      "typeLabel": "Motion library",
+      "pricing": "preferred stack (see site for details)",
+      "tier": "unlisted",
+      "license": null,
+      "licenseGroup": "unclear",
+      "stars": null,
+      "tags": [
+        "motion-library",
+        "unlisted",
+        "unclear",
+        "preferred-stack",
+        "reel"
+      ],
+      "description": "Preferred animated UI primitives library for React/Next.js/Tailwind/shadcn projects (from team memory).",
+      "caveats": "Added from team memory preferred stack; stars/license/pricing not re-checked in this run.",
+      "preferredStack": true,
+      "source": "Instagram reel",
+      "reels": [],
+      "reelUrls": [],
+      "image": "https://design.oryks.org/assets/animate-ui.webp"
+    },
+    {
+      "id": "react-bits",
+      "name": "React Bits",
+      "url": "https://reactbits.dev/",
+      "repo": null,
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "preferred stack (see site for details)",
+      "tier": "unlisted",
+      "license": null,
+      "licenseGroup": "unclear",
+      "stars": null,
+      "tags": [
+        "ui-library",
+        "unlisted",
+        "unclear",
+        "preferred-stack",
+        "reel"
+      ],
+      "description": "Preferred interactive React UI & animation components (from team memory).",
+      "caveats": "Added from team memory preferred stack; stars/license/pricing not re-checked in this run.",
+      "preferredStack": true,
+      "source": "Instagram reel",
+      "reels": [],
+      "reelUrls": [],
+      "image": "https://design.oryks.org/assets/react-bits.webp"
+    },
+    {
+      "id": "dark-design",
+      "name": "Dark",
+      "url": "https://www.dark.design/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "pricing": "free — free to browse; paid sponsorship slots $299–$599 per 30 days",
+      "tier": "free",
+      "license": "Proprietary (Y5K LLC)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Curated gallery of dark-themed websites, with an eye for lighting and gradients (228 site cards).",
+      "caveats": "Homepage carries affiliate and sponsored links. The /submit page sits behind a JS/auth shell.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhIcQdCoMKc"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhIcQdCoMKc/"
+      ],
+      "image": "https://design.oryks.org/assets/dark-design.webp"
+    },
+    {
+      "id": "godly",
+      "name": "Godly",
+      "url": "https://godly.design/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "pricing": "free — free to browse and submit; paid ads $500/mo or $550 one-time",
+      "tier": "free",
+      "license": "Proprietary",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Curated gallery of web, app, UI and hero-section designs with ⌘K search (1,039 URLs: 834 apps, 164 templates, 23 websites).",
+      "caveats": "The classic godly.website now redirects to recent.design, a separate site. Most entries are /app pages. Owner not named.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhIcQdCoMKc"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhIcQdCoMKc/"
+      ],
+      "image": "https://design.oryks.org/assets/godly.webp"
+    },
+    {
+      "id": "minimal-gallery",
+      "name": "Minimal Gallery",
+      "url": "https://minimal.gallery/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "pricing": "free — free to browse and 100% free to submit; sponsorships by quote",
+      "tier": "free",
+      "license": "Proprietary",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Hand-picked minimalist websites focused on typography and whitespace, running since 2013 (3,104+ posts, 212 templates, 107 tools).",
+      "caveats": "Acquired in 2026 by an undisclosed buyer. Older linked sites may have changed or gone offline.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhIcQdCoMKc"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhIcQdCoMKc/"
+      ],
+      "image": "https://design.oryks.org/assets/minimal-gallery.webp"
+    },
+    {
+      "id": "websites-on-display",
+      "name": "Websites on Display",
+      "url": "https://ondisplay.website/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "pricing": "free — free to browse and submit; ad-supported",
+      "tier": "free",
+      "license": "Proprietary",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "reel"
+      ],
+      "description": "Large searchable archive of 5,143 websites, filterable by style, typeface, color, technology (gsap, threejs, lenis) and performance.",
+      "caveats": "The reel pitches it for animations and components, but there are no animation or component tags; use the Technology filters instead. No operator listed.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhIcQdCoMKc"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhIcQdCoMKc/"
+      ],
+      "image": "https://design.oryks.org/assets/websites-on-display.webp"
+    },
+    {
+      "id": "dqnamo-lab",
+      "name": "dqnamo Lab (formerly Kitchen)",
+      "url": "https://www.dqnamo.com/lab",
+      "repo": "https://github.com/dqnamo/website",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "free — copy-paste source",
+      "tier": "free",
+      "license": "No LICENSE file; package.json says ISC with \"private\": true",
+      "licenseGroup": "unclear",
+      "stars": 5,
+      "tags": [
+        "ui-library",
+        "free",
+        "unclear",
+        "github",
+        "reel"
+      ],
+      "description": "Copy-paste React UI lab with 17 experiments. The reel highlights Scramble Text, Receipt Printer, Cassette Audio Player, Hold to Confirm, Magnetic Drop Zone and Dynamic Button, all with reduced-motion support.",
+      "caveats": "Not an npm package or shadcn registry. /kitchen 308-redirects to /lab. Components rely on internal helpers and custom CSS tokens. License is ambiguous: verify commercial reuse rights.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhOZQAsqw8g"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhOZQAsqw8g/"
+      ],
+      "image": "https://design.oryks.org/assets/dqnamo-lab.webp"
+    },
+    {
+      "id": "motion",
+      "name": "Motion",
+      "url": "https://motion.dev/",
+      "repo": "https://github.com/motiondivision/motion",
+      "type": "motion-library",
+      "typeLabel": "Motion library",
+      "pricing": "freemium — free open source; paid Motion+ optional",
+      "tier": "freemium",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 37136,
+      "tags": [
+        "motion-library",
+        "freemium",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "React animation library (motion/react), previously Framer Motion; used across dqnamo Lab.",
+      "caveats": "dqnamo Lab pins ^12.40.0; npm latest is 15.0.3.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhOZQAsqw8g"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhOZQAsqw8g/"
+      ],
+      "image": "https://design.oryks.org/assets/motion.webp"
+    },
+    {
+      "id": "phosphor-icons",
+      "name": "Phosphor Icons",
+      "url": "https://phosphoricons.com/",
+      "repo": "https://github.com/phosphor-icons/react",
+      "type": "icon-library",
+      "typeLabel": "Icon library",
+      "pricing": "free — open source",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 1822,
+      "tags": [
+        "icon-library",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Clean, flexible icon family for React; used by dqnamo Lab components.",
+      "caveats": "React package at v2.1.10; last push January 2026.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhOZQAsqw8g"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhOZQAsqw8g/"
+      ],
+      "image": "https://design.oryks.org/assets/phosphor-icons.webp"
+    },
+    {
+      "id": "cnfast",
+      "name": "cnfast",
+      "url": "https://github.com/aidenybai/cnfast",
+      "repo": "https://github.com/aidenybai/cnfast",
+      "type": "utility",
+      "typeLabel": "Utility",
+      "pricing": "free — open source",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 1172,
+      "tags": [
+        "utility",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Fast drop-in cn classname helper; used by dqnamo Lab.",
+      "caveats": "dqnamo Lab pins ^0.0.8 while npm latest is 0.2.0. Easy to swap for clsx or an existing cn.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhOZQAsqw8g"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhOZQAsqw8g/"
+      ],
+      "image": "https://design.oryks.org/assets/cnfast.webp"
+    },
+    {
+      "id": "watermelon-ui",
+      "name": "Watermelon UI",
+      "url": "https://ui.watermelon.sh",
+      "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "free — open source",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 351,
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Open-source React 19 + Tailwind CSS 4 + Motion component platform and shadcn registry: animated UI, blocks, dashboards and templates, with MCP and llms.txt.",
+      "caveats": "ui.watermelon.sh did not resolve (NXDOMAIN) when checked on 22 Dec 2026, though the GitHub repos are still active; preview is from the GitHub repo. The registry repo is spelled watermellon-registry (108 stars).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgKmsp3xCkv"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgKmsp3xCkv/"
+      ],
+      "image": "https://design.oryks.org/assets/watermelon-ui.webp"
+    },
+    {
+      "id": "kokonutui",
+      "name": "KokonutUI",
+      "url": "https://kokonutui.com/",
+      "repo": "https://github.com/kokonut-labs/kokonutui",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "freemium — 100+ free components; Pro $119 once, Team $374 once (with promo), no refunds",
+      "tier": "freemium",
+      "license": "MIT (free components); commercial license for Pro",
+      "licenseGroup": "open-core",
+      "stars": 2514,
+      "tags": [
+        "ui-library",
+        "freemium",
+        "open-core",
+        "github",
+        "reel"
+      ],
+      "description": "React components built with Tailwind CSS, Motion and shadcn/ui, focused on AI chat and agent UI plus cards, buttons, media and backgrounds; installs via shadcn CLI or MCP.",
+      "caveats": "Pro components (kokonutui.pro/pricing) are paid, commercially licensed and non-refundable.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgKmsp3xCkv"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgKmsp3xCkv/"
+      ],
+      "image": "https://design.oryks.org/assets/kokonutui.webp"
+    },
+    {
+      "id": "apache-echarts",
+      "name": "Apache ECharts",
+      "url": "https://echarts.apache.org/",
+      "repo": "https://github.com/apache/echarts",
+      "type": "dataviz-library",
+      "typeLabel": "Data viz library",
+      "pricing": "free — open source",
+      "tier": "free",
+      "license": "Apache-2.0 (echarts-gl: BSD-3-Clause)",
+      "licenseGroup": "permissive",
+      "stars": 68014,
+      "tags": [
+        "dataviz-library",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Browser charting and data-visualization library on ZRender, rendering to Canvas or SVG (v6.1.0).",
+      "caveats": "3D globes and bar3D need the separate echarts-gl package (2,714 stars), which is not under active development.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgKmsp3xCkv"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgKmsp3xCkv/"
+      ],
+      "image": "https://design.oryks.org/assets/apache-echarts.webp"
+    },
+    {
+      "id": "anime-js",
+      "name": "Anime.js",
+      "url": "https://animejs.com/",
+      "repo": "https://github.com/juliangarnier/anime",
+      "type": "motion-library",
+      "typeLabel": "Motion library",
+      "pricing": "freemium — core and basic editor free; Editor Kit about €99 one-time, or €99/seat/yr for teams",
+      "tier": "freemium",
+      "license": "MIT (core); commercial license for the Editor Kit",
+      "licenseGroup": "open-core",
+      "stars": 76285,
+      "tags": [
+        "motion-library",
+        "freemium",
+        "open-core",
+        "github",
+        "reel"
+      ],
+      "description": "Lightweight JavaScript animation engine (v5.1.0) for CSS, SVG, HTML, WebGL, WebGPU and Canvas2D, with a companion visual editor.",
+      "caveats": "The Editor Kit (animejs.com/animatorkit) is paid and commercially licensed; the core library stays MIT.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgKmsp3xCkv"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgKmsp3xCkv/"
+      ],
+      "image": "https://design.oryks.org/assets/anime-js.webp"
+    },
+    {
+      "id": "charles-skills-charles-design-laws",
+      "name": "Charles Skills (charles-design-laws)",
+      "url": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/drops/charles-design-laws",
+      "repo": "https://github.com/LemonFace0309/charles-skills",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "pricing": "free — open-source MIT skill repo (npx skills add LemonFace0309/charles-skills --skill charles-design-laws)",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 677,
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "github",
+        "reel"
+      ],
+      "description": "Turns 20 UX laws into an 8-step build and review workflow with a severity table (broken, friction, polish); 392 installs on skills.sh.",
+      "caveats": "The reel gates it behind a comment-to-DM funnel, though the repo is public and MIT. No evals/ or helper scripts. Omits 6 laws, which charles-ux-animation covers. Paired skills charles-unslop (CC BY 4.0) and charles-polish (MIT) live in the same repo. charlesliu.io returned HTTP 503 on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgDL0qsR_uD"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgDL0qsR_uD/"
+      ],
+      "image": "https://design.oryks.org/assets/charles-skills-charles-design-laws.webp"
+    },
+    {
+      "id": "base-ui",
+      "name": "Base UI",
+      "url": "https://base-ui.com",
+      "repo": "https://github.com/mui/base-ui",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 11700,
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "github",
+        "scout-research"
+      ],
+      "description": "Unstyled WAI-ARIA React UI primitives from the creators of Radix, Floating UI and MUI.",
+      "caveats": "Install @base-ui/react, not the deprecated @mui/base. States are exposed as data-* attributes. Closed popups unmount unless keepMounted is set. Verified active by Scout research on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "Scout research",
+      "reels": [],
+      "reelUrls": [],
+      "image": "https://design.oryks.org/assets/base-ui.webp"
+    },
+    {
+      "id": "sonner",
+      "name": "Sonner",
+      "url": "https://sonner.emilkowal.ski",
+      "repo": "https://github.com/emilkowalski/sonner",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 13575,
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "github",
+        "scout-research"
+      ],
+      "description": "Opinionated React toast component with smooth stacking and retargetable transitions.",
+      "caveats": "Client-only: mount a single <Toaster /> at the root. React Strict Mode's double effects can duplicate toasts. Pass theme explicitly. Verified active by Scout research on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "Scout research",
+      "reels": [],
+      "reelUrls": [],
+      "image": "https://design.oryks.org/assets/sonner.webp"
+    },
+    {
+      "id": "numberflow",
+      "name": "NumberFlow",
+      "url": "https://number-flow.barvian.me",
+      "repo": "https://github.com/barvian/number-flow",
+      "type": "motion-library",
+      "typeLabel": "Motion library",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 7914,
+      "tags": [
+        "motion-library",
+        "free",
+        "permissive",
+        "github",
+        "scout-research"
+      ],
+      "description": "Zero-dependency animated, rolling number and currency component built on Intl.NumberFormat, for React, Vue, Svelte and plain JS.",
+      "caveats": "Needs modern CSS (linear(), mod()/round(), @property). Set explicit locales for SSR and use tabular-nums. Verified active by Scout research on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "Scout research",
+      "reels": [],
+      "reelUrls": [],
+      "image": "https://design.oryks.org/assets/numberflow.webp"
+    },
+    {
+      "id": "lenis",
+      "name": "Lenis",
+      "url": "https://lenis.dev",
+      "repo": "https://github.com/darkroomengineering/lenis",
+      "type": "motion-library",
+      "typeLabel": "Motion library",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 17961,
+      "tags": [
+        "motion-library",
+        "free",
+        "permissive",
+        "github",
+        "scout-research"
+      ],
+      "description": "Lightweight smooth-scroll engine for editorial and WebGL sites (JS, React, Vue).",
+      "caveats": "With GSAP ScrollTrigger use scrub: true, not scrub: 1. Can feel unnatural on touch devices. Disable it for prefers-reduced-motion. Verified active by Scout research on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "Scout research",
+      "reels": [],
+      "reelUrls": [],
+      "image": "https://design.oryks.org/assets/lenis.webp"
+    },
+    {
+      "id": "autoanimate",
+      "name": "AutoAnimate",
+      "url": "https://auto-animate.formkit.com",
+      "repo": "https://github.com/formkit/auto-animate",
+      "type": "motion-library",
+      "typeLabel": "Motion library",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 14024,
+      "tags": [
+        "motion-library",
+        "free",
+        "permissive",
+        "github",
+        "scout-research"
+      ],
+      "description": "One-line, zero-config enter, exit and reorder animations for DOM lists; respects prefers-reduced-motion.",
+      "caveats": "Animates direct children only and needs stable keys. Breaks on native HTML <table>/<tr> rows. Verified active by Scout research on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "Scout research",
+      "reels": [],
+      "reelUrls": [],
+      "image": "https://design.oryks.org/assets/autoanimate.webp"
+    },
+    {
+      "id": "floating-ui",
+      "name": "Floating UI",
+      "url": "https://floating-ui.com",
+      "repo": "https://github.com/floating-ui/floating-ui",
+      "type": "utility",
+      "typeLabel": "Utility",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 32982,
+      "tags": [
+        "utility",
+        "free",
+        "permissive",
+        "github",
+        "scout-research"
+      ],
+      "description": "Low-level positioning engine (Popper's successor) for tooltips, popovers, dropdowns and menus.",
+      "caveats": "Keep the positioning wrapper separate from the animation wrapper. Use <FloatingPortal> inside transformed or filtered parents. Verified active by Scout research on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "Scout research",
+      "reels": [],
+      "reelUrls": [],
+      "image": "https://design.oryks.org/assets/floating-ui.webp"
+    },
+    {
+      "id": "react-three-fiber",
+      "name": "React Three Fiber",
+      "url": "https://r3f.docs.pmnd.rs",
+      "repo": "https://github.com/pmndrs/react-three-fiber",
+      "type": "webgl-library",
+      "typeLabel": "WebGL library",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 34570,
+      "tags": [
+        "webgl-library",
+        "free",
+        "permissive",
+        "github",
+        "scout-research"
+      ],
+      "description": "Declarative React renderer for Three.js and WebGL scenes.",
+      "caveats": "v9 requires React 19; check drei and postprocessing peer deps. <Canvas> needs 'use client' in RSC/Next.js. Verified active by Scout research on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "Scout research",
+      "reels": [],
+      "reelUrls": [],
+      "image": "https://design.oryks.org/assets/react-three-fiber.webp"
+    },
+    {
+      "id": "cobe",
+      "name": "Cobe",
+      "url": "https://cobe.vercel.app",
+      "repo": "https://github.com/shuding/cobe",
+      "type": "shader-library",
+      "typeLabel": "Shader library",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 6150,
+      "tags": [
+        "shader-library",
+        "free",
+        "permissive",
+        "github",
+        "scout-research"
+      ],
+      "description": "Tiny (~5 kB) WebGL shader globe for JS and React.",
+      "caveats": "Multiply size by devicePixelRatio for Retina. Keep markers under about 15–20. Always call globe.destroy(). Verified active by Scout research on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "Scout research",
+      "reels": [],
+      "reelUrls": [],
+      "image": "https://design.oryks.org/assets/cobe.webp"
+    },
+    {
+      "id": "xyflow",
+      "name": "XYFlow (React Flow)",
+      "url": "https://xyflow.com",
+      "repo": "https://github.com/xyflow/xyflow",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "pricing": "freemium — MIT core is free; optional React Flow Pro subscription (about $169 or $289 per month per search results)",
+      "tier": "freemium",
+      "license": "MIT (core)",
+      "licenseGroup": "permissive",
+      "stars": 39463,
+      "tags": [
+        "ui-library",
+        "freemium",
+        "permissive",
+        "github",
+        "scout-research"
+      ],
+      "description": "The standard node-based UI library for diagrams and workflow canvases (React, Svelte, Vue).",
+      "caveats": "Some advanced templates and examples are Pro-only. Memoize custom nodes and edges for large graphs. Verified active by Scout research on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "Scout research",
+      "reels": [],
+      "reelUrls": [],
+      "image": "https://design.oryks.org/assets/xyflow.webp"
+    },
+    {
+      "id": "observable-plot",
+      "name": "Observable Plot",
+      "url": "https://observablehq.github.io/plot/",
+      "repo": "https://github.com/observablehq/plot",
+      "type": "dataviz-library",
+      "typeLabel": "Data viz library",
+      "pricing": "free — open-source ISC",
+      "tier": "free",
+      "license": "ISC",
+      "licenseGroup": "permissive",
+      "stars": 5470,
+      "tags": [
+        "dataviz-library",
+        "free",
+        "permissive",
+        "github",
+        "scout-research"
+      ],
+      "description": "Concise grammar-of-graphics SVG charting library for editorial and exploratory charts.",
+      "caveats": "Imperative DOM/SVG output: wrap it in useRef + useEffect in React. Best suited to small datasets. Verified active by Scout research on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "Scout research",
+      "reels": [],
+      "reelUrls": [],
+      "image": "https://design.oryks.org/assets/observable-plot.webp"
+    },
+    {
+      "id": "lucide",
+      "name": "Lucide",
+      "url": "https://lucide.dev",
+      "repo": "https://github.com/lucide-icons/lucide",
+      "type": "icon-library",
+      "typeLabel": "Icon library",
+      "pricing": "free — open-source ISC",
+      "tier": "free",
+      "license": "ISC (Feather-derived icons MIT)",
+      "licenseGroup": "permissive",
+      "stars": 26676,
+      "tags": [
+        "icon-library",
+        "free",
+        "permissive",
+        "github",
+        "scout-research"
+      ],
+      "description": "Consistent set of 2,204+ SVG stroke icons; the shadcn/ui default.",
+      "caveats": "Keep the Feather license notice in your bundle. Trademarks still apply to brand logos. Verified active by Scout research on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "Scout research",
+      "reels": [],
+      "reelUrls": [],
+      "image": "https://design.oryks.org/assets/lucide.webp"
+    },
+    {
+      "id": "open-props",
+      "name": "Open Props",
+      "url": "https://open-props.style",
+      "repo": "https://github.com/argyleink/open-props",
+      "type": "utility",
+      "typeLabel": "Utility",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 5634,
+      "tags": [
+        "utility",
+        "free",
+        "permissive",
+        "github",
+        "scout-research"
+      ],
+      "description": "Zero-dependency CSS custom-property design tokens: scales, easings, gradients and transitions.",
+      "caveats": "With Tailwind v4, map tokens into @theme and set an explicit @layer order. Don't mix its normalize blindly with Preflight. Verified active by Scout research on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "Scout research",
+      "reels": [],
+      "reelUrls": [],
+      "image": "https://design.oryks.org/assets/open-props.webp"
+    }
+  ]
+}
