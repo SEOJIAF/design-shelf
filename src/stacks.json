@@ -1,0 +1,81 @@
+[
+  {
+    "id": "landing-page",
+    "title": "Landing page",
+    "task": "A marketing or product landing page that feels crafted, not templated",
+    "items": [
+      { "slug": "shadcn-ui", "role": "Base components", "why": "Accessible buttons, forms and dialogs you own and restyle" },
+      { "slug": "motion", "role": "Animation", "why": "Enter, hover and layout animation in React" },
+      { "slug": "lenis", "role": "Smooth scroll", "why": "Editorial scroll feel; switch it off for reduced motion" },
+      { "slug": "paper-shaders", "role": "Hero background", "why": "Mesh-gradient or shader backdrop without a 3D library" },
+      { "slug": "lucide", "role": "Icons", "why": "Consistent stroke icons that match shadcn/ui" },
+      { "slug": "godly", "role": "Inspiration", "why": "Curated hero and landing references before you design" },
+      { "slug": "taste-skill-leonxlnx-taste-skill", "role": "Agent skill", "why": "Gives the coding agent an art direction and a browser check" }
+    ]
+  },
+  {
+    "id": "dashboard",
+    "title": "Dashboard",
+    "task": "A data-heavy app dashboard with charts, KPIs and tables",
+    "items": [
+      { "slug": "shadcn-ui", "role": "Base components", "why": "Tables, tabs, selects and sheets with good keyboard support" },
+      { "slug": "apache-echarts", "role": "Charts", "why": "Handles large datasets in Canvas or SVG" },
+      { "slug": "evil-charts", "role": "Styled charts", "why": "Animated, shadcn-styled charts for smaller datasets" },
+      { "slug": "numberflow", "role": "KPI numbers", "why": "Animated counters and currency for live values" },
+      { "slug": "sonner", "role": "Notifications", "why": "Toasts for saves, errors and undo" },
+      { "slug": "lucide", "role": "Icons", "why": "One consistent icon set across the app" }
+    ]
+  },
+  {
+    "id": "3d-hero",
+    "title": "3D hero",
+    "task": "A hero section with a real-time 3D or WebGL centrepiece",
+    "items": [
+      { "slug": "react-three-fiber", "role": "3D in React", "why": "Declarative Three.js scenes inside a React page" },
+      { "slug": "three-js", "role": "3D engine", "why": "The engine underneath, for custom shaders and WebGPU" },
+      { "slug": "cobe", "role": "Globe", "why": "A 5 kB WebGL globe when a full scene is overkill" },
+      { "slug": "gsap", "role": "Scroll choreography", "why": "Ties camera and scene changes to scroll" },
+      { "slug": "lenis", "role": "Smooth scroll", "why": "Keeps scroll-linked 3D smooth" },
+      { "slug": "awwwards", "role": "Inspiration", "why": "High-craft 3D and WebGL references" }
+    ]
+  },
+  {
+    "id": "design-system",
+    "title": "Design system",
+    "task": "Your own accessible component library and token set",
+    "items": [
+      { "slug": "base-ui", "role": "Primitives", "why": "Unstyled, accessible behaviour you style yourself" },
+      { "slug": "floating-ui", "role": "Positioning", "why": "Tooltips, popovers and menus that stay on screen" },
+      { "slug": "open-props", "role": "Tokens", "why": "Ready easings, scales and spacing as CSS variables" },
+      { "slug": "shadcn-ui", "role": "Reference implementation", "why": "Patterns and a registry format to copy from" },
+      { "slug": "lucide", "role": "Icons", "why": "A consistent, permissive icon set" },
+      { "slug": "laws-of-ux", "role": "Principles", "why": "UX laws to justify component decisions" }
+    ]
+  },
+  {
+    "id": "ai-app-ui",
+    "title": "AI app UI",
+    "task": "Chat, streaming, reasoning and agent interfaces",
+    "items": [
+      { "slug": "kokonutui", "role": "AI components", "why": "Chat and agent components on a shadcn stack" },
+      { "slug": "affectui", "role": "Agent components", "why": "Single-file agent and tool-call components" },
+      { "slug": "orbui", "role": "Motion for AI", "why": "Streaming text, reasoning and orb states" },
+      { "slug": "shadcn-ui", "role": "Base components", "why": "Inputs, dialogs and menus around the chat" },
+      { "slug": "motion", "role": "Animation", "why": "Message enter and layout animation" },
+      { "slug": "sonner", "role": "Notifications", "why": "Status toasts for runs and errors" }
+    ]
+  },
+  {
+    "id": "agent-design-review",
+    "title": "Agent design review",
+    "task": "Have a coding agent audit and fix the design of an existing UI",
+    "items": [
+      { "slug": "impeccable", "role": "Polish and audit", "why": "Layout, type and colour critique with fixes" },
+      { "slug": "unslop", "role": "De-generify", "why": "Removes AI-looking UI tells" },
+      { "slug": "charles-skills-charles-design-laws", "role": "UX laws review", "why": "Severity-rated review against 20 UX laws" },
+      { "slug": "apple-design-skill-dickwu", "role": "HIG review", "why": "Checks against Apple's Human Interface Guidelines" },
+      { "slug": "playwright-mcp", "role": "Browser checks", "why": "Lets the agent open and screenshot the real page" },
+      { "slug": "taste-skill-leonxlnx-taste-skill", "role": "Art direction", "why": "When the review shows it needs a new direction" }
+    ]
+  }
+]
