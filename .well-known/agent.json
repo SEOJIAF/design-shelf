@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0",
+  "name": "The Design Shelf",
+  "description": "Catalog of 91 checked frontend libraries, components, references and agent design skills, with task-to-stack recommendations, for agents choosing the right tool.",
+  "url": "https://design.oryks.org/",
+  "updated": "2026-12-22",
+  "provider": {
+    "name": "The Design Shelf",
+    "url": "https://design.oryks.org/"
+  },
+  "capabilities": [
+    "catalog",
+    "recommendations",
+    "per-item-markdown",
+    "agent-skill"
+  ],
+  "endpoints": {
+    "catalog": {
+      "url": "https://design.oryks.org/catalog.json",
+      "type": "application/json",
+      "description": "All 91 entries with the fields described in its \"fields\" key"
+    },
+    "recommend": {
+      "url": "https://design.oryks.org/recommend.json",
+      "type": "application/json",
+      "description": "Task-to-stack recipes"
+    },
+    "llms": {
+      "url": "https://design.oryks.org/llms.txt",
+      "type": "text/plain",
+      "description": "llms.txt: how to choose, and every entry in prose"
+    },
+    "skill": {
+      "url": "https://design.oryks.org/SKILL.md",
+      "type": "text/markdown",
+      "description": "Agent skill: name design-shelf",
+      "install": "mkdir -p ~/.claude/skills/design-shelf && curl -fsSL https://design.oryks.org/SKILL.md -o ~/.claude/skills/design-shelf/SKILL.md"
+    },
+    "item": {
+      "urlTemplate": "https://design.oryks.org/items/{slug}.md",
+      "type": "text/markdown",
+      "description": "One markdown card per entry, by slug"
+    }
+  },
+  "tasks": [
+    "landing-page",
+    "dashboard",
+    "3d-hero",
+    "design-system",
+    "ai-app-ui",
+    "agent-design-review"
+  ],
+  "license": "Catalog data free to read and use; each entry keeps its own license"
+}

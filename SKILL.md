@@ -1,111 +1,127 @@
 ---
 name: design-shelf
-description: Use when choosing a UI library, component kit, motion or animation library, icon set, shader, WebGL or 3D library, chart library, design reference site or agent design skill for a frontend task. Looks the job up in The Design Shelf, a checked catalog of 87 entries with pricing, license and caveats, and picks the best fit.
+description: Use when choosing a UI library, component kit, motion or animation library, icon set, shader, WebGL or 3D library, chart library, design tokens, design reference site or agent design skill for a frontend task, or a whole stack for a landing page, dashboard, 3D hero, design system, AI app UI or agent design review. Looks the job up in The Design Shelf, a checked catalog of 91 entries with pricing, license, caveats and when to use each, and picks the best fit.
 ---
 
 # The Design Shelf
 
-A curated catalog of 87 frontend tools at https://design.oryks.org, checked on 2026-12-22. Every entry has its pricing, license and the catch.
+A curated catalog of 91 frontend tools at https://design.oryks.org, checked on 2026-12-22. Every entry has its pricing, license, maturity, install command, when to use it, when not to, and the catch.
 
 ## Rules
 
-1. Before recommending or installing a UI library, component, motion, icon, 3D, chart or design-skill tool, fetch https://design.oryks.org/catalog.json (fallback: https://design.oryks.org/llms.txt). If neither is reachable, use the index below.
-2. Match `type` to the job; do not offer a reference site when the job needs a library.
-3. Respect pricing: prefer `tier` free, then freemium. Suggest paid tools only when the person accepts paying, and quote the price.
-4. Respect licensing: `licenseGroup` permissive is safe for commercial work. Name the license and its catch for open-core, conditions, proprietary or unclear entries before using their code or assets.
-5. Read `caveats` and follow them in the code you write (package name, peer deps, client-only rules, reduced motion, cleanup).
-6. Break ties with `preferredStack` (React, Tailwind, shadcn/ui), then the project's existing stack, then `stars`.
-7. Give one pick and one runner-up, each with its url, pricing, license and the caveat that matters, and say the catalog was checked on 2026-12-22.
-8. Prefer a tool already in the project over adding a new one that does the same job.
+1. Before recommending or installing a UI library, component, motion, icon, 3D, chart, token or design-skill tool, fetch https://design.oryks.org/catalog.json (fallback: https://design.oryks.org/llms.txt). If neither is reachable, use the index below.
+2. For a whole build, check https://design.oryks.org/recommend.json first: `landing-page`, `dashboard`, `3d-hero`, `design-system`, `ai-app-ui`, `agent-design-review`.
+3. Match `type` and `framework` to the job and the project's stack; do not offer a reference site when the job needs a library.
+4. Keep entries whose `use_when` fits and drop those whose `avoid_when` matches; look at `alternatives` before settling.
+5. Respect pricing: prefer `tier` free, then freemium. Suggest paid tools only when the person accepts paying, and quote the price.
+6. Respect licensing: `licenseGroup` permissive is safe for commercial work. Name the license and its catch for open-core, conditions, proprietary or unclear entries before using their code or assets.
+7. Prefer `maturity` established for production work; flag early picks and pin their versions.
+8. Read `caveats` and follow them in the code you write; run `install` as given.
+9. Break ties with `preferredStack` (React, Tailwind, shadcn/ui), then the project's existing stack, then `stars`.
+10. Give one pick and one runner-up, each with its url, pricing, license and the caveat that matters, link its card (https://design.oryks.org/items/<slug>.md), and say the catalog was checked on 2026-12-22.
+11. Prefer a tool already in the project over adding a new one that does the same job.
+
+## Stacks
+
+- **landing-page**: shadcn-ui, motion, lenis, paper-shaders, lucide, godly, taste-skill-leonxlnx-taste-skill
+- **dashboard**: shadcn-ui, apache-echarts, evil-charts, numberflow, sonner, lucide
+- **3d-hero**: react-three-fiber, three-js, cobe, gsap, lenis, awwwards
+- **design-system**: base-ui, floating-ui, open-props, shadcn-ui, lucide, laws-of-ux
+- **ai-app-ui**: kokonutui, affectui, orbui, shadcn-ui, motion, sonner
+- **agent-design-review**: impeccable, unslop, charles-skills-charles-design-laws, apple-design-skill-dickwu, playwright-mcp, taste-skill-leonxlnx-taste-skill
 
 ## Index
 
-| Name | Type | Tier | License | URL |
-| --- | --- | --- | --- | --- |
-| Taste Skill (Leonxlnx/taste-skill) | Agent skill | free | MIT | https://github.com/Leonxlnx/taste-skill |
-| shadcn/ui | UI library | free | MIT | https://ui.shadcn.com/ |
-| Impeccable | Agent skill | free | Apache-2.0 | https://impeccable.style/ |
-| Three.js | WebGL library | free | MIT | https://threejs.org/ |
-| Emil Kowalski Skills (incl. apple-design) | Agent skill | free | MIT | https://aiforui.dev/skills/apple-design |
-| Playwright MCP | MCP server | free | Apache-2.0 | https://github.com/microsoft/playwright-mcp |
-| GSAP | Motion library | free | Proprietary — Webflow Standard 'No Charge' License | https://gsap.com/ |
-| Unslop | Agent skill | free | CC-BY-4.0 | https://heydamir.design/unslop |
-| Anatomy | Agent skill | free | MIT | https://skills.wheresryan.sh/anatomy |
-| MapToPoster | Tool | free | MIT | https://github.com/originalankur/maptoposter |
-| PixelFX | VFX library | free | MIT | https://patch-gg.github.io/pixelfx/ |
-| apple-design-skill (dickwu) | Agent skill | free | MIT | https://github.com/dickwu/apple-design-skill |
-| Liquid Glass UI | UI library | free | MIT | https://liquidglass.onemorethink.dev/ |
-| Transitions.dev | UI library | freemium | Custom / NOASSERTION (tooling MIT; transitions & skills non-redistribution) | https://transitions.dev/ |
-| css-doodle | Creative coding | free | MPL-2.0 (weak file-level copyleft — NOT MIT) | https://css-doodle.com/ |
-| Canvas UI | UI library | free | MIT + Commons Clause v1.0 (source-available, NOT OSI open source) | https://canvasui.dev/ |
-| Libraries.dev | UI library | freemium | MIT (9 UI effect libs); Commercial restriction on 3 ML models | https://libraries.dev/ |
-| Hairline | Motion library | free | MIT | https://hairline.lucasmarkes.com/ |
-| Paper Shaders | Shader library | free | Apache-2.0 | https://shaders.paper.design/ |
-| Tegaki | Motion library | free | MIT | https://tegaki.ink/ |
-| Pixelcore | Agent skill | free | MIT | https://github.com/xikhar/pixelcore |
-| Stack Diagram | Tool | free | MIT (code/docs); SIL OFL 1.1 (fonts) | https://stacks.caru.moe/ |
-| Evil Charts | UI library | free | MIT | https://evilcharts.com/ |
-| Figma MCP Server Guide | MCP server | free | None specified (official Figma docs/guide repo) | https://github.com/figma/mcp-server-guide |
-| Dimensional Drawing | Agent skill | free | MIT | https://github.com/enesozturk/dimensional-drawing |
-| GLSL Studies | Shader library | free | MIT | https://github.com/gokayfem/glsl-studies |
-| beUI | UI library | freemium | MIT (free OSS core); Commercial (Pro) | https://beui.dev/ |
-| AffectUI | UI library | freemium | MIT (free tier); Commercial license (Pro) | https://www.affectui.com/ |
-| BoardUI | UI library | freemium | MIT (free core); Commercial license (Pro) | https://www.boardui.com/ |
-| UIArc | UI library | freemium | MIT (free OSS core); Commercial (Pro) | https://uiarc.dev/ |
-| ascii.rest | Creative coding | free | MIT | https://ascii.rest/ |
-| Spectral.js | Color library | free | MIT | https://spectraljs.com/ |
-| Cloud Lab | Creative coding | free | MIT | https://cloud-lab-lovis.vercel.app/ |
-| Looseleaf | UI library | free | MIT | https://kevintngo.github.io/looseleaf/ |
-| Charles Skills (charles-ux-animation) | Agent skill | free | MIT | https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-ux-animation |
-| apple-design-skill (naplesblue) | Agent skill | free | NOASSERTION | https://github.com/naplesblue/apple-design-skill |
-| Bencho | UI library | freemium | MIT (claimed in README; GitHub reports NOASSERTION) | https://bencho.dev/ |
-| orb-ui (exprmntl — unrelated voice orb library) | UI library | free | MIT | https://orb-ui.com/ |
-| OriginKit | UI library | freemium | Proprietary platform (community/partner MCP plugin vellum-ai/originkit is MIT) | https://www.originkit.dev/ |
-| beUI Native | UI library | freemium | MIT | https://beui.dev/ |
-| 60fps | Reference | freemium | Proprietary | https://60fps.design/ |
-| Amoeba | Tool | free | Proprietary | https://useamoeba.com/ |
-| Animations.dev | Reference | paid | Proprietary course/docs | https://animations.dev/ |
-| Apple Human Interface Guidelines & WWDC 2018 #803 | Reference | free | Apple Developer Documentation | https://developer.apple.com/design/human-interface-guidelines/ |
-| Awesmos | UI library | freemium | Proprietary (commercial license on paid tiers) | https://awesmos.com/ |
-| Awwwards | Reference | free | Proprietary gallery (free to browse) | https://www.awwwards.com/ |
-| Cosmos | Reference | freemium | Proprietary | https://www.cosmos.so/ |
-| eloyb.design (Eloy Benoffi portfolio) | Reference | free | Personal portfolio | https://eloyb.design/ |
-| HorizonX | Asset library | paid | Proprietary | https://horizonx.so/ |
-| Hover.dev | UI library | freemium | Proprietary (copyrighted; redistribution prohibited without permission) | https://www.hover.dev/ |
-| Interface Craft | Reference | free | Proprietary / reference site | https://www.interfacecraft.dev/ |
-| Kobra | UI library | freemium | Proprietary (Free tier is Personal Use Only) | https://kobra.systems/ |
-| Laws of UX | Reference | free | Reference site | https://lawsofux.com/ |
-| Mobbin | Reference | freemium | Proprietary | https://mobbin.com/ |
-| MotionSites | Reference | freemium | Proprietary | https://motionsites.ai/ |
-| OrbUI | UI library | freemium | Proprietary (commercial license; client work permitted on free & paid) | https://orbui.dev/ |
-| Refero Styles | Reference | freemium | Proprietary platform (free browsing/copying of styles) | https://styles.refero.design/ |
-| UserInterface.wiki | Reference | free | Reference site | https://www.userinterface.wiki/ |
-| Motion-Primitives | Motion library | unlisted | unspecified | https://motion-primitives.com/docs |
-| Cult UI | UI library | unlisted | unspecified | https://www.cult-ui.com/ |
-| Animate UI | Motion library | unlisted | unspecified | https://animate-ui.com/ |
-| React Bits | UI library | unlisted | unspecified | https://reactbits.dev/ |
-| Dark | Reference | free | Proprietary (Y5K LLC) | https://www.dark.design/ |
-| Godly | Reference | free | Proprietary | https://godly.design/ |
-| Minimal Gallery | Reference | free | Proprietary | https://minimal.gallery/ |
-| Websites on Display | Reference | free | Proprietary | https://ondisplay.website/ |
-| dqnamo Lab (formerly Kitchen) | UI library | free | No LICENSE file; package.json says ISC with "private": true | https://www.dqnamo.com/lab |
-| Motion | Motion library | freemium | MIT | https://motion.dev/ |
-| Phosphor Icons | Icon library | free | MIT | https://phosphoricons.com/ |
-| cnfast | Utility | free | MIT | https://github.com/aidenybai/cnfast |
-| Watermelon UI | UI library | free | MIT | https://ui.watermelon.sh |
-| KokonutUI | UI library | freemium | MIT (free components); commercial license for Pro | https://kokonutui.com/ |
-| Apache ECharts | Data viz library | free | Apache-2.0 (echarts-gl: BSD-3-Clause) | https://echarts.apache.org/ |
-| Anime.js | Motion library | freemium | MIT (core); commercial license for the Editor Kit | https://animejs.com/ |
-| Charles Skills (charles-design-laws) | Agent skill | free | MIT | https://github.com/LemonFace0309/charles-skills/tree/main/skills/drops/charles-design-laws |
-| Base UI | UI library | free | MIT | https://base-ui.com |
-| Sonner | UI library | free | MIT | https://sonner.emilkowal.ski |
-| NumberFlow | Motion library | free | MIT | https://number-flow.barvian.me |
-| Lenis | Motion library | free | MIT | https://lenis.dev |
-| AutoAnimate | Motion library | free | MIT | https://auto-animate.formkit.com |
-| Floating UI | Utility | free | MIT | https://floating-ui.com |
-| React Three Fiber | WebGL library | free | MIT | https://r3f.docs.pmnd.rs |
-| Cobe | Shader library | free | MIT | https://cobe.vercel.app |
-| XYFlow (React Flow) | UI library | freemium | MIT (core) | https://xyflow.com |
-| Observable Plot | Data viz library | free | ISC | https://observablehq.github.io/plot/ |
-| Lucide | Icon library | free | ISC (Feather-derived icons MIT) | https://lucide.dev |
-| Open Props | Utility | free | MIT | https://open-props.style |
+| Slug | Type | Framework | Tier | License | Maturity |
+| --- | --- | --- | --- | --- | --- |
+| taste-skill-leonxlnx-taste-skill | Agent skill | Agent skill (Claude Code, Codex, Cursor) | free | MIT | established |
+| shadcn-ui | UI library | React, Tailwind CSS | free | MIT | established |
+| impeccable | Agent skill | Agent skill (Claude Code, Codex, Cursor) | free | Apache-2.0 | established |
+| three-js | WebGL library | JavaScript (WebGL, WebGPU) | free | MIT | established |
+| emil-kowalski-skills-incl-apple-design | Agent skill | Agent skill (Claude Code, Codex, Cursor) | free | MIT | established |
+| playwright-mcp | MCP server | MCP server (Node.js) | free | Apache-2.0 | established |
+| gsap | Motion library | JavaScript (any framework) | free | Proprietary — Webflow Standard 'No Charge' License | established |
+| unslop | Agent skill | Agent skill (Claude Code, Codex, Cursor) | free | CC-BY-4.0 | growing |
+| anatomy | Agent skill | Agent skill (Claude Code, Codex, Cursor) | free | MIT | growing |
+| maptoposter | Tool | Python CLI | free | MIT | growing |
+| pixelfx | VFX library | JavaScript (canvas) | free | MIT | growing |
+| apple-design-skill-dickwu | Agent skill | Agent skill (Claude Code, Codex, Cursor) | free | MIT | growing |
+| liquid-glass-ui | UI library | React 19, Tailwind CSS 4, WebGL2 | free | MIT | growing |
+| transitions-dev | UI library | React, CSS | freemium | Custom / NOASSERTION (tooling MIT; transitions & skills non-redistribution) | growing |
+| css-doodle | Creative coding | Web component (CSS) | free | MPL-2.0 (weak file-level copyleft — NOT MIT) | established |
+| canvas-ui | UI library | TypeScript (canvas) | free | MIT + Commons Clause v1.0 (source-available, NOT OSI open source) | growing |
+| libraries-dev | UI library | React (shaders) | freemium | MIT (9 UI effect libs); Commercial restriction on 3 ML models | growing |
+| hairline | Motion library | TypeScript | free | MIT | growing |
+| paper-shaders | Shader library | React, vanilla JS (WebGL) | free | Apache-2.0 | growing |
+| tegaki | Motion library | TypeScript | free | MIT | growing |
+| pixelcore | Agent skill | Agent skill (Claude Code, Codex, Cursor) | free | MIT | growing |
+| stack-diagram | Tool | Web tool | free | MIT (code/docs); SIL OFL 1.1 (fonts) | growing |
+| evil-charts | UI library | React, Tailwind CSS, shadcn/ui | free | MIT | growing |
+| figma-mcp-server-guide | MCP server | MCP server (Figma) | free | None specified (official Figma docs/guide repo) | growing |
+| dimensional-drawing | Agent skill | Agent skill (Claude Code, Codex, Cursor) | free | MIT | early |
+| glsl-studies | Shader library | GLSL | free | MIT | early |
+| beui | UI library | React | freemium | MIT (free OSS core); Commercial (Pro) | early |
+| affectui | UI library | React 19 | freemium | MIT (free tier); Commercial license (Pro) | early |
+| boardui | UI library | React | freemium | MIT (free core); Commercial license (Pro) | early |
+| uiarc | UI library | React | freemium | MIT (free OSS core); Commercial (Pro) | early |
+| ascii-rest | Creative coding | TypeScript | free | MIT | early |
+| spectral-js | Color library | JavaScript | free | MIT | early |
+| cloud-lab | Creative coding | JavaScript (WebGL) | free | MIT | early |
+| looseleaf | UI library | TypeScript | free | MIT | early |
+| charles-skills-charles-ux-animation | Agent skill | Agent skill (Claude Code, Codex, Cursor) | free | MIT | early |
+| apple-design-skill-naplesblue | Agent skill | Agent skill (Claude Code, Codex, Cursor) | free | NOASSERTION | early |
+| bencho | UI library | React | freemium | MIT (claimed in README; GitHub reports NOASSERTION) | early |
+| orb-ui-exprmntl-unrelated-voice-orb-library | UI library | React | free | MIT | early |
+| originkit | UI library | React, Next.js, Vite, Framer | freemium | Proprietary platform (community/partner MCP plugin vellum-ai/originkit is MIT) | early |
+| beui-native | UI library | React Native | freemium | MIT | early |
+| 60fps | Reference | Website (browse only) | freemium | Proprietary | established |
+| amoeba | Tool | macOS app | free | Proprietary | early |
+| animations-dev | Reference | Course (web) | paid | Proprietary course/docs | established |
+| apple-human-interface-guidelines-wwdc-2018-803 | Reference | Reference (Apple docs and video) | free | Apple Developer Documentation | established |
+| awesmos | UI library | React, Tailwind CSS | freemium | Proprietary (commercial license on paid tiers) | growing |
+| awwwards | Reference | Website (browse only) | free | Proprietary gallery (free to browse) | established |
+| cosmos | Reference | Website (browse only) | freemium | Proprietary | growing |
+| eloyb-design-eloy-benoffi-portfolio | Reference | Website (browse only) | free | Personal portfolio | established |
+| horizonx | Asset library | Figma, React templates | paid | Proprietary | growing |
+| hover-dev | UI library | React, Tailwind CSS | freemium | Proprietary (copyrighted; redistribution prohibited without permission) | established |
+| interface-craft | Reference | Website (browse only) | free | Proprietary / reference site | growing |
+| kobra | UI library | React | freemium | Proprietary (Free tier is Personal Use Only) | early |
+| laws-of-ux | Reference | Website (browse only) | free | Reference site | established |
+| mobbin | Reference | Website (browse only) | freemium | Proprietary | established |
+| motionsites | Reference | Website (browse only) | freemium | Proprietary | growing |
+| orbui | UI library | React | freemium | Proprietary (commercial license; client work permitted on free & paid) | early |
+| refero-styles | Reference | Website (browse only) | freemium | Proprietary platform (free browsing/copying of styles) | growing |
+| userinterface-wiki | Reference | Website (browse only) | free | Reference site | growing |
+| motion-primitives | Motion library | React, Next.js, Tailwind CSS, shadcn/ui | unlisted | unspecified | growing |
+| cult-ui | UI library | React, Next.js, Tailwind CSS, shadcn/ui | unlisted | unspecified | growing |
+| animate-ui | Motion library | React, Next.js, Tailwind CSS, shadcn/ui | unlisted | unspecified | growing |
+| react-bits | UI library | React | unlisted | unspecified | established |
+| dark-design | Reference | Website (browse only) | free | Proprietary (Y5K LLC) | growing |
+| godly | Reference | Website (browse only) | free | Proprietary | established |
+| minimal-gallery | Reference | Website (browse only) | free | Proprietary | established |
+| websites-on-display | Reference | Website (browse only) | free | Proprietary | growing |
+| dqnamo-lab | UI library | React | free | No LICENSE file; package.json says ISC with "private": true | early |
+| motion | Motion library | React, JavaScript | freemium | MIT | established |
+| phosphor-icons | Icon library | React (also web, Vue) | free | MIT | established |
+| cnfast | Utility | JavaScript | free | MIT | early |
+| watermelon-ui | UI library | React 19, Tailwind CSS 4, Motion | free | MIT | early |
+| kokonutui | UI library | React, Tailwind CSS, Motion, shadcn/ui | freemium | MIT (free components); commercial license for Pro | growing |
+| apache-echarts | Data viz library | JavaScript (Canvas, SVG) | free | Apache-2.0 (echarts-gl: BSD-3-Clause) | established |
+| anime-js | Motion library | JavaScript (any framework) | freemium | MIT (core); commercial license for the Editor Kit | established |
+| charles-skills-charles-design-laws | Agent skill | Agent skill (Claude Code, Codex, Cursor) | free | MIT | early |
+| base-ui | UI library | React | free | MIT | growing |
+| sonner | UI library | React | free | MIT | established |
+| numberflow | Motion library | React, Vue, Svelte, JavaScript | free | MIT | growing |
+| lenis | Motion library | JavaScript, React, Vue | free | MIT | established |
+| autoanimate | Motion library | JavaScript, React, Vue, Svelte | free | MIT | established |
+| floating-ui | Utility | JavaScript, React, Vue | free | MIT | established |
+| react-three-fiber | WebGL library | React | free | MIT | established |
+| cobe | Shader library | JavaScript, React (WebGL) | free | MIT | growing |
+| xyflow | UI library | React, Svelte | freemium | MIT (core) | established |
+| observable-plot | Data viz library | JavaScript (SVG) | free | ISC | growing |
+| lucide | Icon library | React, Vue, Svelte, JavaScript | free | ISC (Feather-derived icons MIT) | established |
+| open-props | Utility | CSS | free | MIT | growing |
+| jakubkrehel-skills | Agent skill | Agent skill (Claude Code, Codex, Cursor) | free | MIT | growing |
+| interface-design | Agent skill | Agent skill (Claude Code, Codex, Cursor) | free | MIT | growing |
+| ui-skills | Tool | CLI and MCP server (Node.js 22.19+) | free | MIT | growing |
+| ibelick-skills | Agent skill | Agent skill (Claude Code, Codex, Cursor) | free | MIT | growing |

@@ -1,0 +1,41 @@
+# KokonutUI
+
+> React components built with Tailwind CSS, Motion and shadcn/ui, focused on AI chat and agent UI plus cards, buttons, media and backgrounds; installs via shadcn CLI or MCP.
+
+- **Type:** UI library
+- **Framework:** React, Tailwind CSS, Motion, shadcn/ui
+- **Maturity:** growing (actively developed with real adoption; check the changelog)
+- **Pricing:** freemium: freemium — 100+ free components; Pro $119 once, Team $374 once (with promo), no refunds
+- **License:** MIT (free components); commercial license for Pro (open core or partly restricted: check which parts are commercial)
+- **GitHub stars:** 2,514 (as of 2026-12-22)
+- **Website:** https://kokonutui.com/
+- **Repository:** https://github.com/kokonut-labs/kokonutui
+- **Added:** 2026-12-22 · **Source:** Instagram reel (reel DgKmsp3xCkv)
+
+## Install
+
+No package to install: use the website or repository directly.
+
+## Use when
+
+You are building AI chat or agent UI on a shadcn stack.
+
+## Avoid when
+
+You need classic app UI only.
+
+## Caveats
+
+Pro components (kokonutui.pro/pricing) are paid, commercially licensed and non-refundable.
+
+## Alternatives
+
+- [AffectUI](https://design.oryks.org/items/affectui.md): You are building agent or AI chat interfaces and want single-file components.
+- [Cult UI](https://design.oryks.org/items/cult-ui.md): You want distinctive shadcn-compatible components.
+
+## In stacks
+
+- AI app UI (ai-app-ui): AI components
+
+---
+From The Design Shelf (https://design.oryks.org/#item=kokonutui). Full catalog: https://design.oryks.org/catalog.json

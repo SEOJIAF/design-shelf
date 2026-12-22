@@ -1,15 +1,26 @@
 {
   "name": "The Design Shelf",
-  "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, design references and agent design skills, each with pricing, license and caveats.",
+  "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, design references and agent design skills, each with pricing, license, caveats and when to use it.",
   "siteUrl": "https://design.oryks.org",
   "updated": "2026-12-22",
-  "count": 87,
+  "count": 91,
+  "schemaVersion": 2,
   "files": {
     "catalog": "https://design.oryks.org/catalog.json",
+    "recommend": "https://design.oryks.org/recommend.json",
     "llms": "https://design.oryks.org/llms.txt",
-    "skill": "https://design.oryks.org/SKILL.md"
+    "skill": "https://design.oryks.org/SKILL.md",
+    "item": "https://design.oryks.org/items/{slug}.md",
+    "agent": "https://design.oryks.org/.well-known/agent.json"
   },
   "fields": {
+    "slug": "stable id; also the item page (#item=slug) and items/<slug>.md",
+    "framework": "what it runs on or plugs into",
+    "maturity": {
+      "established": "widely used and stable; safe default",
+      "growing": "actively developed with real adoption; check the changelog",
+      "early": "new or small; pin versions and expect change"
+    },
     "tier": "free | freemium | paid | unlisted, from pricing",
     "licenseGroup": {
       "permissive": "MIT, Apache, ISC or BSD: fine for commercial use with the notice kept",
@@ -18,10 +29,15 @@
       "proprietary": "proprietary or reference only: do not copy code or assets",
       "unclear": "no clear license: ask before shipping anything from it"
     },
+    "install": "install command when there is one; null for sites, references and repos without a package",
+    "use_when": "the job it is the right pick for",
+    "avoid_when": "when to pick something else",
+    "alternatives": "slugs of the closest alternatives in this catalog",
     "stars": "GitHub stars as of 2026-12-22; null when there is no public repo",
-    "caveats": "the catch: setup traps, limits, licence or pricing gotchas. Apply them in code",
+    "caveats": "the catch: setup traps, limits, license or pricing gotchas. Apply them in code",
     "preferredStack": "true when it fits the shelf owner's React, Tailwind and shadcn/ui stack",
-    "source": "Instagram reel (reels lists the reel ids) or Scout research"
+    "source": "Instagram reel (reels lists the reel ids) or Scout research",
+    "added": "date the entry joined the shelf"
   },
   "types": {
     "ui-library": "UI library",
@@ -42,21 +58,31 @@
   },
   "items": [
     {
-      "id": "taste-skill-leonxlnx-taste-skill",
+      "slug": "taste-skill-leonxlnx-taste-skill",
       "name": "Taste Skill (Leonxlnx/taste-skill)",
       "url": "https://github.com/Leonxlnx/taste-skill",
       "repo": "https://github.com/Leonxlnx/taste-skill",
       "type": "skill",
       "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, Cursor)",
+      "maturity": "established",
       "pricing": "free — open-source MIT skill repo",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 132014,
+      "install": "npx skills add Leonxlnx/taste-skill",
+      "use_when": "You want an agent to choose a distinctive art direction and check its own output in a browser.",
+      "avoid_when": "You only need small polish fixes on an existing design system.",
+      "alternatives": [
+        "impeccable",
+        "unslop"
+      ],
       "tags": [
         "skill",
         "free",
         "permissive",
+        "established",
         "github",
         "reel"
       ],
@@ -70,24 +96,38 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DerxrOmTkCt/"
       ],
-      "image": "https://design.oryks.org/assets/taste-skill-leonxlnx-taste-skill.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/taste-skill-leonxlnx-taste-skill.webp",
+      "page": "https://design.oryks.org/#item=taste-skill-leonxlnx-taste-skill",
+      "markdown": "https://design.oryks.org/items/taste-skill-leonxlnx-taste-skill.md"
     },
     {
-      "id": "shadcn-ui",
+      "slug": "shadcn-ui",
       "name": "shadcn/ui",
       "url": "https://ui.shadcn.com/",
       "repo": "https://github.com/shadcn-ui/ui",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React, Tailwind CSS",
+      "maturity": "established",
       "pricing": "free — open-source MIT copy-paste React component system",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 131208,
+      "install": "npx shadcn@latest init",
+      "use_when": "You need accessible, editable base components you own in your repo.",
+      "avoid_when": "You cannot use Tailwind, or want a versioned npm dependency instead of copied code.",
+      "alternatives": [
+        "base-ui",
+        "kokonutui",
+        "cult-ui"
+      ],
       "tags": [
         "ui-library",
         "free",
         "permissive",
+        "established",
         "github",
         "reel"
       ],
@@ -101,24 +141,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/shadcn-ui.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/shadcn-ui.webp",
+      "page": "https://design.oryks.org/#item=shadcn-ui",
+      "markdown": "https://design.oryks.org/items/shadcn-ui.md"
     },
     {
-      "id": "impeccable",
+      "slug": "impeccable",
       "name": "Impeccable",
       "url": "https://impeccable.style/",
       "repo": "https://github.com/pbakaus/impeccable",
       "type": "skill",
       "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, Cursor)",
+      "maturity": "established",
       "pricing": "free — open-source Apache-2.0 skill & site",
       "tier": "free",
       "license": "Apache-2.0",
       "licenseGroup": "permissive",
       "stars": 129205,
+      "install": "npx skills add pbakaus/impeccable",
+      "use_when": "You want an agent to polish layout, type and colour or audit a frontend.",
+      "avoid_when": "You need art direction from scratch rather than refinement.",
+      "alternatives": [
+        "taste-skill-leonxlnx-taste-skill",
+        "unslop"
+      ],
       "tags": [
         "skill",
         "free",
         "permissive",
+        "established",
         "github",
         "reel"
       ],
@@ -134,24 +187,37 @@
         "https://www.instagram.com/reel/DerxrOmTkCt/",
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/impeccable.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/impeccable.webp",
+      "page": "https://design.oryks.org/#item=impeccable",
+      "markdown": "https://design.oryks.org/items/impeccable.md"
     },
     {
-      "id": "three-js",
+      "slug": "three-js",
       "name": "Three.js",
       "url": "https://threejs.org/",
       "repo": "https://github.com/mrdoob/three.js",
       "type": "webgl-library",
       "typeLabel": "WebGL library",
+      "framework": "JavaScript (WebGL, WebGPU)",
+      "maturity": "established",
       "pricing": "free — open-source MIT JavaScript 3D library",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 121915,
+      "install": "npm i three",
+      "use_when": "You need full control over a 3D scene, shaders or WebGPU in plain JS.",
+      "avoid_when": "You are in React and want declarative scenes (use React Three Fiber), or only need a simple effect.",
+      "alternatives": [
+        "react-three-fiber",
+        "paper-shaders"
+      ],
       "tags": [
         "webgl-library",
         "free",
         "permissive",
+        "established",
         "github",
         "reel"
       ],
@@ -165,24 +231,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/three-js.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/three-js.webp",
+      "page": "https://design.oryks.org/#item=three-js",
+      "markdown": "https://design.oryks.org/items/three-js.md"
     },
     {
-      "id": "emil-kowalski-skills-incl-apple-design",
+      "slug": "emil-kowalski-skills-incl-apple-design",
       "name": "Emil Kowalski Skills (incl. apple-design)",
       "url": "https://aiforui.dev/skills/apple-design",
       "repo": "https://github.com/emilkowalski/skills",
       "type": "skill",
       "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, Cursor)",
+      "maturity": "established",
       "pricing": "free — open-source MIT skills repo (npx skills@latest add emilkowalski/skills)",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 67157,
+      "install": "npx skills@latest add emilkowalski/skills",
+      "use_when": "You want an agent to build fluid, Apple-like motion and interaction.",
+      "avoid_when": "The job is static content with no interaction to design.",
+      "alternatives": [
+        "charles-skills-charles-ux-animation",
+        "apple-design-skill-dickwu"
+      ],
       "tags": [
         "skill",
         "free",
         "permissive",
+        "established",
         "github",
         "reel"
       ],
@@ -200,24 +279,36 @@
         "https://www.instagram.com/reel/DgQVS1SR235/",
         "https://www.instagram.com/reel/DgTFLQespZg/"
       ],
-      "image": "https://design.oryks.org/assets/emil-kowalski-skills-incl-apple-design.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/emil-kowalski-skills-incl-apple-design.webp",
+      "page": "https://design.oryks.org/#item=emil-kowalski-skills-incl-apple-design",
+      "markdown": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
     },
     {
-      "id": "playwright-mcp",
+      "slug": "playwright-mcp",
       "name": "Playwright MCP",
       "url": "https://github.com/microsoft/playwright-mcp",
       "repo": "https://github.com/microsoft/playwright-mcp",
       "type": "mcp-server",
       "typeLabel": "MCP server",
+      "framework": "MCP server (Node.js)",
+      "maturity": "established",
       "pricing": "free — open-source Apache-2.0 MCP server",
       "tier": "free",
       "license": "Apache-2.0",
       "licenseGroup": "permissive",
       "stars": 41308,
+      "install": "claude mcp add playwright npx @playwright/mcp@latest",
+      "use_when": "Your agent needs to open, click through and screenshot a real browser to verify UI.",
+      "avoid_when": "You only need static code generation with no browser checks.",
+      "alternatives": [
+        "figma-mcp-server-guide"
+      ],
       "tags": [
         "mcp-server",
         "free",
         "permissive",
+        "established",
         "github",
         "reel"
       ],
@@ -231,24 +322,38 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DerxrOmTkCt/"
       ],
-      "image": "https://design.oryks.org/assets/playwright-mcp.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/playwright-mcp.webp",
+      "page": "https://design.oryks.org/#item=playwright-mcp",
+      "markdown": "https://design.oryks.org/items/playwright-mcp.md"
     },
     {
-      "id": "gsap",
+      "slug": "gsap",
       "name": "GSAP",
       "url": "https://gsap.com/",
       "repo": "https://github.com/greensock/GSAP",
       "type": "motion-library",
       "typeLabel": "Motion library",
+      "framework": "JavaScript (any framework)",
+      "maturity": "established",
       "pricing": "free — no charge for personal & commercial sites incl. formerly paid Club GreenSock plugins (cannot build competing visual no-code animation builders)",
       "tier": "free",
       "license": "Proprietary — Webflow Standard 'No Charge' License",
       "licenseGroup": "proprietary",
       "stars": 32701,
+      "install": "npm i gsap",
+      "use_when": "You need timelines, scroll-driven choreography or SVG morphing at production quality.",
+      "avoid_when": "A few hover or enter transitions are enough (CSS or Motion is lighter).",
+      "alternatives": [
+        "motion",
+        "anime-js",
+        "lenis"
+      ],
       "tags": [
         "motion-library",
         "free",
         "proprietary",
+        "established",
         "github",
         "reel"
       ],
@@ -262,24 +367,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/gsap.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/gsap.webp",
+      "page": "https://design.oryks.org/#item=gsap",
+      "markdown": "https://design.oryks.org/items/gsap.md"
     },
     {
-      "id": "unslop",
+      "slug": "unslop",
       "name": "Unslop",
       "url": "https://heydamir.design/unslop",
       "repo": "https://github.com/heydamir/unslop",
       "type": "skill",
       "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, Cursor)",
+      "maturity": "growing",
       "pricing": "free — CC-BY-4.0 (commercial allowed WITH attribution to Damir Sokolovsky / @heydamir); creator also sells paid $199 reviews & 3-day unslops",
       "tier": "free",
       "license": "CC-BY-4.0",
       "licenseGroup": "conditions",
       "stars": 32558,
+      "install": "npx skills add heydamir/unslop",
+      "use_when": "An interface looks AI-generated and needs its generic tells removed.",
+      "avoid_when": "You are starting a new design with no existing UI to audit.",
+      "alternatives": [
+        "impeccable",
+        "taste-skill-leonxlnx-taste-skill"
+      ],
       "tags": [
         "skill",
         "free",
         "conditions",
+        "growing",
         "github",
         "reel"
       ],
@@ -295,24 +413,37 @@
         "https://www.instagram.com/reel/DhNwQCwKPzW/",
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/unslop.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/unslop.webp",
+      "page": "https://design.oryks.org/#item=unslop",
+      "markdown": "https://design.oryks.org/items/unslop.md"
     },
     {
-      "id": "anatomy",
+      "slug": "anatomy",
       "name": "Anatomy",
       "url": "https://skills.wheresryan.sh/anatomy",
       "repo": "https://github.com/wheresryan22/anatomy",
       "type": "skill",
       "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, Cursor)",
+      "maturity": "growing",
       "pricing": "free — open-source MIT coding-agent skill",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 32276,
+      "install": "npx skills add wheresryan22/anatomy",
+      "use_when": "You want an agent to produce structured visual breakdowns or diagrams of a subject.",
+      "avoid_when": "You need production UI components.",
+      "alternatives": [
+        "dimensional-drawing",
+        "stack-diagram"
+      ],
       "tags": [
         "skill",
         "free",
         "permissive",
+        "growing",
         "github",
         "reel"
       ],
@@ -326,24 +457,36 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/anatomy.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/anatomy.webp",
+      "page": "https://design.oryks.org/#item=anatomy",
+      "markdown": "https://design.oryks.org/items/anatomy.md"
     },
     {
-      "id": "maptoposter",
+      "slug": "maptoposter",
       "name": "MapToPoster",
       "url": "https://github.com/originalankur/maptoposter",
       "repo": "https://github.com/originalankur/maptoposter",
       "type": "tool",
       "typeLabel": "Tool",
+      "framework": "Python CLI",
+      "maturity": "growing",
       "pricing": "free — open-source MIT Python tool",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 14411,
+      "install": null,
+      "use_when": "You want printable minimalist map posters from real geographic data.",
+      "avoid_when": "You need an interactive web map.",
+      "alternatives": [
+        "spectral-js"
+      ],
       "tags": [
         "tool",
         "free",
         "permissive",
+        "growing",
         "github",
         "reel"
       ],
@@ -357,24 +500,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/maptoposter.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/maptoposter.webp",
+      "page": "https://design.oryks.org/#item=maptoposter",
+      "markdown": "https://design.oryks.org/items/maptoposter.md"
     },
     {
-      "id": "pixelfx",
+      "slug": "pixelfx",
       "name": "PixelFX",
       "url": "https://patch-gg.github.io/pixelfx/",
       "repo": "https://github.com/patch-gg/pixelfx",
       "type": "vfx-library",
       "typeLabel": "VFX library",
+      "framework": "JavaScript (canvas)",
+      "maturity": "growing",
       "pricing": "free — zero-dependency JS VFX library + optional Claude Code skill",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 13575,
+      "install": null,
+      "use_when": "You need ready pixel-art VFX (fire, explosions, magic) for a game or playful UI.",
+      "avoid_when": "The product has a clean corporate look.",
+      "alternatives": [
+        "pixelcore",
+        "ascii-rest"
+      ],
       "tags": [
         "vfx-library",
         "free",
         "permissive",
+        "growing",
         "github",
         "reel"
       ],
@@ -388,24 +544,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNwQCwKPzW/"
       ],
-      "image": "https://design.oryks.org/assets/pixelfx.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/pixelfx.webp",
+      "page": "https://design.oryks.org/#item=pixelfx",
+      "markdown": "https://design.oryks.org/items/pixelfx.md"
     },
     {
-      "id": "apple-design-skill-dickwu",
+      "slug": "apple-design-skill-dickwu",
       "name": "apple-design-skill (dickwu)",
       "url": "https://github.com/dickwu/apple-design-skill",
       "repo": "https://github.com/dickwu/apple-design-skill",
       "type": "skill",
       "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, Cursor)",
+      "maturity": "growing",
       "pricing": "free — open-source MIT alternative skill",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 9183,
+      "install": "npx skills add dickwu/apple-design-skill",
+      "use_when": "You want an agent to review UI against Apple’s Human Interface Guidelines across platforms.",
+      "avoid_when": "You are not targeting an Apple-like look.",
+      "alternatives": [
+        "emil-kowalski-skills-incl-apple-design",
+        "apple-design-skill-naplesblue"
+      ],
       "tags": [
         "skill",
         "free",
         "permissive",
+        "growing",
         "github",
         "reel"
       ],
@@ -419,24 +588,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DgTFLQespZg/"
       ],
-      "image": "https://design.oryks.org/assets/apple-design-skill-dickwu.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/apple-design-skill-dickwu.webp",
+      "page": "https://design.oryks.org/#item=apple-design-skill-dickwu",
+      "markdown": "https://design.oryks.org/items/apple-design-skill-dickwu.md"
     },
     {
-      "id": "liquid-glass-ui",
+      "slug": "liquid-glass-ui",
       "name": "Liquid Glass UI",
       "url": "https://liquidglass.onemorethink.dev/",
       "repo": "https://github.com/bilalgursen/liquid-glass",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React 19, Tailwind CSS 4, WebGL2",
+      "maturity": "growing",
       "pricing": "free — MIT-licensed registry delivering 38 copy-paste files + AI agent skill (llms.txt)",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 7557,
+      "install": null,
+      "use_when": "You want refractive Liquid Glass controls and dialogs with spring physics.",
+      "avoid_when": "You need low GPU use, broad old-browser support or a stable non-beta dependency.",
+      "alternatives": [
+        "shadcn-ui",
+        "beui"
+      ],
       "tags": [
         "ui-library",
         "free",
         "permissive",
+        "growing",
         "github",
         "reel"
       ],
@@ -452,24 +634,37 @@
         "https://www.instagram.com/reel/DhK69Q-gd1P/",
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/liquid-glass-ui.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/liquid-glass-ui.webp",
+      "page": "https://design.oryks.org/#item=liquid-glass-ui",
+      "markdown": "https://design.oryks.org/items/liquid-glass-ui.md"
     },
     {
-      "id": "transitions-dev",
+      "slug": "transitions-dev",
       "name": "Transitions.dev",
       "url": "https://transitions.dev/",
       "repo": "https://github.com/Jakubantalik/transitions.dev",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React, CSS",
+      "maturity": "growing",
       "pricing": "freemium — Free (100 AI credits/mo, core library, 10 motion fixes/mo); Pro $12/mo (66 transitions, 600 credits/mo); Business $59/mo",
       "tier": "freemium",
       "license": "Custom / NOASSERTION (tooling MIT; transitions & skills non-redistribution)",
       "licenseGroup": "open-core",
       "stars": 7110,
+      "install": null,
+      "use_when": "You want copy-paste UI transitions plus an agent skill to apply them.",
+      "avoid_when": "You need code you may redistribute (custom non-redistribution license).",
+      "alternatives": [
+        "motion-primitives",
+        "animate-ui"
+      ],
       "tags": [
         "ui-library",
         "freemium",
         "open-core",
+        "growing",
         "github",
         "reel"
       ],
@@ -485,24 +680,37 @@
         "https://www.instagram.com/reel/DhI2acER___/",
         "https://www.instagram.com/reel/DhK22nRMFRY/"
       ],
-      "image": "https://design.oryks.org/assets/transitions-dev.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/transitions-dev.webp",
+      "page": "https://design.oryks.org/#item=transitions-dev",
+      "markdown": "https://design.oryks.org/items/transitions-dev.md"
     },
     {
-      "id": "css-doodle",
+      "slug": "css-doodle",
       "name": "css-doodle",
       "url": "https://css-doodle.com/",
       "repo": "https://github.com/css-doodle/css-doodle",
       "type": "creative-coding",
       "typeLabel": "Creative coding",
+      "framework": "Web component (CSS)",
+      "maturity": "established",
       "pricing": "free — open-source MPL-2.0 web component",
       "tier": "free",
       "license": "MPL-2.0 (weak file-level copyleft — NOT MIT)",
       "licenseGroup": "conditions",
       "stars": 6115,
+      "install": "npm i css-doodle",
+      "use_when": "You want generative CSS patterns and textures without canvas code.",
+      "avoid_when": "You need precise, data-driven graphics.",
+      "alternatives": [
+        "ascii-rest",
+        "paper-shaders"
+      ],
       "tags": [
         "creative-coding",
         "free",
         "conditions",
+        "established",
         "github",
         "reel"
       ],
@@ -516,24 +724,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/css-doodle.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/css-doodle.webp",
+      "page": "https://design.oryks.org/#item=css-doodle",
+      "markdown": "https://design.oryks.org/items/css-doodle.md"
     },
     {
-      "id": "canvas-ui",
+      "slug": "canvas-ui",
       "name": "Canvas UI",
       "url": "https://canvasui.dev/",
       "repo": "https://github.com/DavidHDev/canvas-ui",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "TypeScript (canvas)",
+      "maturity": "growing",
       "pricing": "free for personal/commercial apps & SaaS — resale/standalone redistribution prohibited under Commons Clause",
       "tier": "free",
       "license": "MIT + Commons Clause v1.0 (source-available, NOT OSI open source)",
       "licenseGroup": "conditions",
       "stars": 6009,
+      "install": null,
+      "use_when": "You want canvas-driven visual components with rich interaction.",
+      "avoid_when": "You need accessible form controls and plain DOM semantics.",
+      "alternatives": [
+        "react-bits",
+        "beui"
+      ],
       "tags": [
         "ui-library",
         "free",
         "conditions",
+        "growing",
         "github",
         "reel"
       ],
@@ -547,24 +768,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/canvas-ui.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/canvas-ui.webp",
+      "page": "https://design.oryks.org/#item=canvas-ui",
+      "markdown": "https://design.oryks.org/items/canvas-ui.md"
     },
     {
-      "id": "libraries-dev",
+      "slug": "libraries-dev",
       "name": "Libraries.dev",
       "url": "https://libraries.dev/",
       "repo": "https://github.com/Jakubantalik/Libraries.dev",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React (shaders)",
+      "maturity": "growing",
       "pricing": "freemium — 9 UI effect npm packages free/MIT; 3 on-device ML models free for personal/non-commercial only (Pro $9/mo up to 10k MAU, Business $29/mo up to 50k MAU)",
       "tier": "freemium",
       "license": "MIT (9 UI effect libs); Commercial restriction on 3 ML models",
       "licenseGroup": "open-core",
       "stars": 5536,
+      "install": null,
+      "use_when": "You want shader-based effects for AI apps, such as image-generation dissolves.",
+      "avoid_when": "You need general-purpose UI components.",
+      "alternatives": [
+        "paper-shaders",
+        "transitions-dev"
+      ],
       "tags": [
         "ui-library",
         "freemium",
         "open-core",
+        "growing",
         "github",
         "preferred-stack",
         "reel"
@@ -579,24 +813,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhI2acER___/"
       ],
-      "image": "https://design.oryks.org/assets/libraries-dev.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/libraries-dev.webp",
+      "page": "https://design.oryks.org/#item=libraries-dev",
+      "markdown": "https://design.oryks.org/items/libraries-dev.md"
     },
     {
-      "id": "hairline",
+      "slug": "hairline",
       "name": "Hairline",
       "url": "https://hairline.lucasmarkes.com/",
       "repo": "https://github.com/lucasmarkes/hairline",
       "type": "motion-library",
       "typeLabel": "Motion library",
+      "framework": "TypeScript",
+      "maturity": "growing",
       "pricing": "free — open-source MIT TypeScript library",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 5200,
+      "install": null,
+      "use_when": "You want precise fine-line motion and detailing on UI.",
+      "avoid_when": "You need a full animation engine with timelines.",
+      "alternatives": [
+        "tegaki",
+        "motion"
+      ],
       "tags": [
         "motion-library",
         "free",
         "permissive",
+        "growing",
         "github",
         "reel"
       ],
@@ -610,24 +857,38 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/hairline.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/hairline.webp",
+      "page": "https://design.oryks.org/#item=hairline",
+      "markdown": "https://design.oryks.org/items/hairline.md"
     },
     {
-      "id": "paper-shaders",
+      "slug": "paper-shaders",
       "name": "Paper Shaders",
       "url": "https://shaders.paper.design/",
       "repo": "https://github.com/paper-design/shaders",
       "type": "shader-library",
       "typeLabel": "Shader library",
+      "framework": "React, vanilla JS (WebGL)",
+      "maturity": "growing",
       "pricing": "free — 100% free & open-source (@paper-design/shaders & @paper-design/shaders-react v0.0.84; Paper's separate hosted editor at paper.design is freemium)",
       "tier": "free",
       "license": "Apache-2.0",
       "licenseGroup": "permissive",
       "stars": 4248,
+      "install": "npm i @paper-design/shaders-react",
+      "use_when": "You need lightweight shader backgrounds such as mesh gradients without a 3D library.",
+      "avoid_when": "You need a full 3D scene (use Three.js or React Three Fiber).",
+      "alternatives": [
+        "cobe",
+        "glsl-studies",
+        "three-js"
+      ],
       "tags": [
         "shader-library",
         "free",
         "permissive",
+        "growing",
         "github",
         "reel"
       ],
@@ -641,24 +902,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhK22nRMFRY/"
       ],
-      "image": "https://design.oryks.org/assets/paper-shaders.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/paper-shaders.webp",
+      "page": "https://design.oryks.org/#item=paper-shaders",
+      "markdown": "https://design.oryks.org/items/paper-shaders.md"
     },
     {
-      "id": "tegaki",
+      "slug": "tegaki",
       "name": "Tegaki",
       "url": "https://tegaki.ink/",
       "repo": "https://github.com/gkurt/tegaki",
       "type": "motion-library",
       "typeLabel": "Motion library",
+      "framework": "TypeScript",
+      "maturity": "growing",
       "pricing": "free — open-source MIT TypeScript library",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 3504,
+      "install": null,
+      "use_when": "You want handwriting or stroke-drawing animations.",
+      "avoid_when": "You need general UI transitions.",
+      "alternatives": [
+        "hairline",
+        "anime-js"
+      ],
       "tags": [
         "motion-library",
         "free",
         "permissive",
+        "growing",
         "github",
         "reel"
       ],
@@ -672,24 +946,36 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/tegaki.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/tegaki.webp",
+      "page": "https://design.oryks.org/#item=tegaki",
+      "markdown": "https://design.oryks.org/items/tegaki.md"
     },
     {
-      "id": "pixelcore",
+      "slug": "pixelcore",
       "name": "Pixelcore",
       "url": "https://github.com/xikhar/pixelcore",
       "repo": "https://github.com/xikhar/pixelcore",
       "type": "skill",
       "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, Cursor)",
+      "maturity": "growing",
       "pricing": "free — open-source MIT coding-agent skill",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 3368,
+      "install": "npx skills add xikhar/pixelcore",
+      "use_when": "You want an agent to generate pixel-art sprites or retro game worlds.",
+      "avoid_when": "The product needs a clean, modern UI style.",
+      "alternatives": [
+        "pixelfx"
+      ],
       "tags": [
         "skill",
         "free",
         "permissive",
+        "growing",
         "github",
         "reel"
       ],
@@ -703,24 +989,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/pixelcore.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/pixelcore.webp",
+      "page": "https://design.oryks.org/#item=pixelcore",
+      "markdown": "https://design.oryks.org/items/pixelcore.md"
     },
     {
-      "id": "stack-diagram",
+      "slug": "stack-diagram",
       "name": "Stack Diagram",
       "url": "https://stacks.caru.moe/",
       "repo": "https://github.com/caru-ini/stack-diagram",
       "type": "tool",
       "typeLabel": "Tool",
+      "framework": "Web tool",
+      "maturity": "growing",
       "pricing": "free — open-source Python/agent tool",
       "tier": "free",
       "license": "MIT (code/docs); SIL OFL 1.1 (fonts)",
       "licenseGroup": "permissive",
       "stars": 3364,
+      "install": null,
+      "use_when": "You need a quick architecture or stack diagram from one sentence.",
+      "avoid_when": "You need an editable, interactive diagram in your own app (use XYFlow).",
+      "alternatives": [
+        "xyflow",
+        "anatomy"
+      ],
       "tags": [
         "tool",
         "free",
         "permissive",
+        "growing",
         "github",
         "reel"
       ],
@@ -734,24 +1033,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNwQCwKPzW/"
       ],
-      "image": "https://design.oryks.org/assets/stack-diagram.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/stack-diagram.webp",
+      "page": "https://design.oryks.org/#item=stack-diagram",
+      "markdown": "https://design.oryks.org/items/stack-diagram.md"
     },
     {
-      "id": "evil-charts",
+      "slug": "evil-charts",
       "name": "Evil Charts",
       "url": "https://evilcharts.com/",
       "repo": "https://github.com/legions-developer/evilcharts",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React, Tailwind CSS, shadcn/ui",
+      "maturity": "growing",
       "pricing": "free — 100% free & open-source; no paid tier detected",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 3311,
+      "install": null,
+      "use_when": "You want animated, shadcn-styled charts in a React dashboard.",
+      "avoid_when": "You need huge datasets or non-React charts (use Apache ECharts directly).",
+      "alternatives": [
+        "apache-echarts",
+        "observable-plot"
+      ],
       "tags": [
         "ui-library",
         "free",
         "permissive",
+        "growing",
         "github",
         "reel"
       ],
@@ -767,24 +1079,36 @@
         "https://www.instagram.com/reel/DhI2acER___/",
         "https://www.instagram.com/reel/DhK22nRMFRY/"
       ],
-      "image": "https://design.oryks.org/assets/evil-charts.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/evil-charts.webp",
+      "page": "https://design.oryks.org/#item=evil-charts",
+      "markdown": "https://design.oryks.org/items/evil-charts.md"
     },
     {
-      "id": "figma-mcp-server-guide",
+      "slug": "figma-mcp-server-guide",
       "name": "Figma MCP Server Guide",
       "url": "https://github.com/figma/mcp-server-guide",
       "repo": "https://github.com/figma/mcp-server-guide",
       "type": "mcp-server",
       "typeLabel": "MCP server",
+      "framework": "MCP server (Figma)",
+      "maturity": "growing",
       "pricing": "free guide — requires a Figma account/plan with Dev Mode / MCP access as applicable",
       "tier": "free",
       "license": "None specified (official Figma docs/guide repo)",
       "licenseGroup": "unclear",
       "stars": 2649,
+      "install": null,
+      "use_when": "Your agent should read Figma frames and turn them into code.",
+      "avoid_when": "There is no Figma file for the project.",
+      "alternatives": [
+        "playwright-mcp"
+      ],
       "tags": [
         "mcp-server",
         "free",
         "unclear",
+        "growing",
         "github",
         "reel"
       ],
@@ -798,24 +1122,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DerxrOmTkCt/"
       ],
-      "image": "https://design.oryks.org/assets/figma-mcp-server-guide.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/figma-mcp-server-guide.webp",
+      "page": "https://design.oryks.org/#item=figma-mcp-server-guide",
+      "markdown": "https://design.oryks.org/items/figma-mcp-server-guide.md"
     },
     {
-      "id": "dimensional-drawing",
+      "slug": "dimensional-drawing",
       "name": "Dimensional Drawing",
       "url": "https://github.com/enesozturk/dimensional-drawing",
       "repo": "https://github.com/enesozturk/dimensional-drawing",
       "type": "skill",
       "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, Cursor)",
+      "maturity": "early",
       "pricing": "free — open-source MIT coding-agent skill",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 2453,
+      "install": "npx skills add enesozturk/dimensional-drawing",
+      "use_when": "You want an agent to make isometric or dimensional technical illustrations.",
+      "avoid_when": "You need UI components.",
+      "alternatives": [
+        "anatomy",
+        "stack-diagram"
+      ],
       "tags": [
         "skill",
         "free",
         "permissive",
+        "early",
         "github",
         "reel"
       ],
@@ -829,24 +1166,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/dimensional-drawing.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/dimensional-drawing.webp",
+      "page": "https://design.oryks.org/#item=dimensional-drawing",
+      "markdown": "https://design.oryks.org/items/dimensional-drawing.md"
     },
     {
-      "id": "glsl-studies",
+      "slug": "glsl-studies",
       "name": "GLSL Studies",
       "url": "https://github.com/gokayfem/glsl-studies",
       "repo": "https://github.com/gokayfem/glsl-studies",
       "type": "shader-library",
       "typeLabel": "Shader library",
+      "framework": "GLSL",
+      "maturity": "early",
       "pricing": "free — open-source MIT shader study collection",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 2260,
+      "install": null,
+      "use_when": "You want shader references and examples to learn from or adapt.",
+      "avoid_when": "You need a packaged, drop-in component.",
+      "alternatives": [
+        "paper-shaders",
+        "three-js"
+      ],
       "tags": [
         "shader-library",
         "free",
         "permissive",
+        "early",
         "github",
         "reel"
       ],
@@ -860,24 +1210,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/glsl-studies.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/glsl-studies.webp",
+      "page": "https://design.oryks.org/#item=glsl-studies",
+      "markdown": "https://design.oryks.org/items/glsl-studies.md"
     },
     {
-      "id": "beui",
+      "slug": "beui",
       "name": "beUI",
       "url": "https://beui.dev/",
       "repo": "https://github.com/starc007/ui-components",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React",
+      "maturity": "early",
       "pricing": "freemium — Free MIT animated components; Pro (pro.beui.dev) Web Lifetime $179, Web+Mobile Lifetime $249, templates $39–$99",
       "tier": "freemium",
       "license": "MIT (free OSS core); Commercial (Pro)",
       "licenseGroup": "open-core",
       "stars": 2245,
+      "install": null,
+      "use_when": "You want playful, creative animated React components.",
+      "avoid_when": "You need a conservative, enterprise-grade design system.",
+      "alternatives": [
+        "react-bits",
+        "hover-dev"
+      ],
       "tags": [
         "ui-library",
         "freemium",
         "open-core",
+        "early",
         "github",
         "reel"
       ],
@@ -891,24 +1254,38 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhI2acER___/"
       ],
-      "image": "https://design.oryks.org/assets/beui.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/beui.webp",
+      "page": "https://design.oryks.org/#item=beui",
+      "markdown": "https://design.oryks.org/items/beui.md"
     },
     {
-      "id": "affectui",
+      "slug": "affectui",
       "name": "AffectUI",
       "url": "https://www.affectui.com/",
       "repo": "https://github.com/flohoeller/affectui",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React 19",
+      "maturity": "early",
       "pricing": "freemium — Free $0 (75 open-source items); Individual $249 one-time (320+ items, lifetime updates, unlimited commercial); Team $699 one-time",
       "tier": "freemium",
       "license": "MIT (free tier); Commercial license (Pro)",
       "licenseGroup": "open-core",
       "stars": 2027,
+      "install": null,
+      "use_when": "You are building agent or AI chat interfaces and want single-file components.",
+      "avoid_when": "You need a broad general-purpose component library.",
+      "alternatives": [
+        "kokonutui",
+        "orbui",
+        "boardui"
+      ],
       "tags": [
         "ui-library",
         "freemium",
         "open-core",
+        "early",
         "github",
         "reel"
       ],
@@ -922,24 +1299,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhK22nRMFRY/"
       ],
-      "image": "https://design.oryks.org/assets/affectui.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/affectui.webp",
+      "page": "https://design.oryks.org/#item=affectui",
+      "markdown": "https://design.oryks.org/items/affectui.md"
     },
     {
-      "id": "boardui",
+      "slug": "boardui",
       "name": "BoardUI",
       "url": "https://www.boardui.com/",
       "repo": "https://github.com/BoardUI/boardui",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React",
+      "maturity": "early",
       "pricing": "freemium — Free MIT starter components; Pro lifetime unlocks 105 React components, 19 chart cards & 20 templates (live price client-rendered; third-party listings quote ~$249 once)",
       "tier": "freemium",
       "license": "MIT (free core); Commercial license (Pro)",
       "licenseGroup": "open-core",
       "stars": 1668,
+      "install": null,
+      "use_when": "You need a design system for agentic interfaces and data-rich dashboards.",
+      "avoid_when": "You only need a handful of marketing components.",
+      "alternatives": [
+        "affectui",
+        "shadcn-ui"
+      ],
       "tags": [
         "ui-library",
         "freemium",
         "open-core",
+        "early",
         "github",
         "reel"
       ],
@@ -955,24 +1345,37 @@
         "https://www.instagram.com/reel/DhI2acER___/",
         "https://www.instagram.com/reel/DhK22nRMFRY/"
       ],
-      "image": "https://design.oryks.org/assets/boardui.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/boardui.webp",
+      "page": "https://design.oryks.org/#item=boardui",
+      "markdown": "https://design.oryks.org/items/boardui.md"
     },
     {
-      "id": "uiarc",
+      "slug": "uiarc",
       "name": "UIArc",
       "url": "https://uiarc.dev/",
       "repo": "https://github.com/kuratlielia/uiarc",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React",
+      "maturity": "early",
       "pricing": "freemium — Free core (125 components, 22 blocks, CLI & MCP); Pro $149/yr or $249 lifetime (regional Slovakia price seen: $109/yr or $189 lifetime); Team $449/yr or $799 once",
       "tier": "freemium",
       "license": "MIT (free OSS core); Commercial (Pro)",
       "licenseGroup": "open-core",
       "stars": 1597,
+      "install": null,
+      "use_when": "You want curated React motion components with a CLI and MCP install path.",
+      "avoid_when": "You want to avoid newer, less proven libraries.",
+      "alternatives": [
+        "motion-primitives",
+        "animate-ui"
+      ],
       "tags": [
         "ui-library",
         "freemium",
         "open-core",
+        "early",
         "github",
         "reel"
       ],
@@ -986,24 +1389,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhI2acER___/"
       ],
-      "image": "https://design.oryks.org/assets/uiarc.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/uiarc.webp",
+      "page": "https://design.oryks.org/#item=uiarc",
+      "markdown": "https://design.oryks.org/items/uiarc.md"
     },
     {
-      "id": "ascii-rest",
+      "slug": "ascii-rest",
       "name": "ascii.rest",
       "url": "https://ascii.rest/",
       "repo": "https://github.com/bas3line/ascii",
       "type": "creative-coding",
       "typeLabel": "Creative coding",
+      "framework": "TypeScript",
+      "maturity": "early",
       "pricing": "free — open-source MIT (245 pieces verified in README)",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 1401,
+      "install": null,
+      "use_when": "You want ASCII-art motion pieces for a distinctive, playful look.",
+      "avoid_when": "The product needs a polished corporate tone.",
+      "alternatives": [
+        "css-doodle",
+        "pixelfx"
+      ],
       "tags": [
         "creative-coding",
         "free",
         "permissive",
+        "early",
         "github",
         "reel"
       ],
@@ -1017,24 +1433,36 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/ascii-rest.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/ascii-rest.webp",
+      "page": "https://design.oryks.org/#item=ascii-rest",
+      "markdown": "https://design.oryks.org/items/ascii-rest.md"
     },
     {
-      "id": "spectral-js",
+      "slug": "spectral-js",
       "name": "Spectral.js",
       "url": "https://spectraljs.com/",
       "repo": "https://github.com/rvanwijnen/spectral.js",
       "type": "color-library",
       "typeLabel": "Color library",
+      "framework": "JavaScript",
+      "maturity": "early",
       "pricing": "free — open-source MIT JS color mixing library",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 1335,
+      "install": "npm i spectral.js",
+      "use_when": "You want realistic pigment-style colour mixing and gradients.",
+      "avoid_when": "Ordinary CSS gradients are good enough.",
+      "alternatives": [
+        "open-props"
+      ],
       "tags": [
         "color-library",
         "free",
         "permissive",
+        "early",
         "github",
         "reel"
       ],
@@ -1048,24 +1476,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/spectral-js.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/spectral-js.webp",
+      "page": "https://design.oryks.org/#item=spectral-js",
+      "markdown": "https://design.oryks.org/items/spectral-js.md"
     },
     {
-      "id": "cloud-lab",
+      "slug": "cloud-lab",
       "name": "Cloud Lab",
       "url": "https://cloud-lab-lovis.vercel.app/",
       "repo": "https://github.com/lovisdotio/cloud-lab",
       "type": "creative-coding",
       "typeLabel": "Creative coding",
+      "framework": "JavaScript (WebGL)",
+      "maturity": "early",
       "pricing": "free — open-source MIT JavaScript experiment",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 969,
+      "install": null,
+      "use_when": "You want a volumetric cloud or atmosphere effect to learn from or adapt.",
+      "avoid_when": "You need a maintained, packaged component.",
+      "alternatives": [
+        "three-js",
+        "paper-shaders"
+      ],
       "tags": [
         "creative-coding",
         "free",
         "permissive",
+        "early",
         "github",
         "reel"
       ],
@@ -1079,24 +1520,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/cloud-lab.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/cloud-lab.webp",
+      "page": "https://design.oryks.org/#item=cloud-lab",
+      "markdown": "https://design.oryks.org/items/cloud-lab.md"
     },
     {
-      "id": "looseleaf",
+      "slug": "looseleaf",
       "name": "Looseleaf",
       "url": "https://kevintngo.github.io/looseleaf/",
       "repo": "https://github.com/kevintngo/looseleaf",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "TypeScript",
+      "maturity": "early",
       "pricing": "free — open-source MIT (123 components verified in README)",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 858,
+      "install": null,
+      "use_when": "You want small, lightweight MIT UI components.",
+      "avoid_when": "You need a widely adopted, well-documented system.",
+      "alternatives": [
+        "shadcn-ui",
+        "base-ui"
+      ],
       "tags": [
         "ui-library",
         "free",
         "permissive",
+        "early",
         "github",
         "reel"
       ],
@@ -1110,24 +1564,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhNirg5qY40/"
       ],
-      "image": "https://design.oryks.org/assets/looseleaf.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/looseleaf.webp",
+      "page": "https://design.oryks.org/#item=looseleaf",
+      "markdown": "https://design.oryks.org/items/looseleaf.md"
     },
     {
-      "id": "charles-skills-charles-ux-animation",
+      "slug": "charles-skills-charles-ux-animation",
       "name": "Charles Skills (charles-ux-animation)",
       "url": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-ux-animation",
       "repo": "https://github.com/LemonFace0309/charles-skills",
       "type": "skill",
       "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, Cursor)",
+      "maturity": "early",
       "pricing": "free — open-source MIT skill repo (npx skills add LemonFace0309/charles-skills --skill charles-ux-animation)",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 671,
+      "install": "npx skills add LemonFace0309/charles-skills --skill charles-ux-animation",
+      "use_when": "You want an agent to apply concrete micro-interaction rules to UI animation.",
+      "avoid_when": "The job has no motion to design.",
+      "alternatives": [
+        "emil-kowalski-skills-incl-apple-design",
+        "charles-skills-charles-design-laws"
+      ],
       "tags": [
         "skill",
         "free",
         "permissive",
+        "early",
         "github",
         "reel"
       ],
@@ -1141,24 +1608,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DgQVS1SR235/"
       ],
-      "image": "https://design.oryks.org/assets/charles-skills-charles-ux-animation.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/charles-skills-charles-ux-animation.webp",
+      "page": "https://design.oryks.org/#item=charles-skills-charles-ux-animation",
+      "markdown": "https://design.oryks.org/items/charles-skills-charles-ux-animation.md"
     },
     {
-      "id": "apple-design-skill-naplesblue",
+      "slug": "apple-design-skill-naplesblue",
       "name": "apple-design-skill (naplesblue)",
       "url": "https://github.com/naplesblue/apple-design-skill",
       "repo": "https://github.com/naplesblue/apple-design-skill",
       "type": "skill",
       "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, Cursor)",
+      "maturity": "early",
       "pricing": "free — public GitHub repo (license unspecified/custom)",
       "tier": "free",
       "license": "NOASSERTION",
       "licenseGroup": "unclear",
       "stars": 310,
+      "install": "npx skills add naplesblue/apple-design-skill",
+      "use_when": "You want an alternative take on an Apple design skill.",
+      "avoid_when": "You want the better-known option (dickwu or Emil Kowalski).",
+      "alternatives": [
+        "apple-design-skill-dickwu",
+        "emil-kowalski-skills-incl-apple-design"
+      ],
       "tags": [
         "skill",
         "free",
         "unclear",
+        "early",
         "github",
         "reel"
       ],
@@ -1172,24 +1652,36 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DgTFLQespZg/"
       ],
-      "image": "https://design.oryks.org/assets/apple-design-skill-naplesblue.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/apple-design-skill-naplesblue.webp",
+      "page": "https://design.oryks.org/#item=apple-design-skill-naplesblue",
+      "markdown": "https://design.oryks.org/items/apple-design-skill-naplesblue.md"
     },
     {
-      "id": "bencho",
+      "slug": "bencho",
       "name": "Bencho",
       "url": "https://bencho.dev/",
       "repo": "https://github.com/cabralorenzo/bencho",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React",
+      "maturity": "early",
       "pricing": "freemium — 44 free interactive React blocks & 30 synthesized sounds (up from 41/24 earlier today and '43 free' in reel); Pro €99/yr + Forever one-time option for full catalog & MCP",
       "tier": "freemium",
       "license": "MIT (claimed in README; GitHub reports NOASSERTION)",
       "licenseGroup": "unclear",
       "stars": 251,
+      "install": null,
+      "use_when": "You want interactive micro-interaction blocks with sound.",
+      "avoid_when": "You need quiet, sound-free UI.",
+      "alternatives": [
+        "kobra"
+      ],
       "tags": [
         "ui-library",
         "freemium",
         "unclear",
+        "early",
         "github",
         "reel"
       ],
@@ -1205,24 +1697,36 @@
         "https://www.instagram.com/reel/DhI2acER___/",
         "https://www.instagram.com/reel/DhK22nRMFRY/"
       ],
-      "image": "https://design.oryks.org/assets/bencho.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/bencho.webp",
+      "page": "https://design.oryks.org/#item=bencho",
+      "markdown": "https://design.oryks.org/items/bencho.md"
     },
     {
-      "id": "orb-ui-exprmntl-unrelated-voice-orb-library",
+      "slug": "orb-ui-exprmntl-unrelated-voice-orb-library",
       "name": "orb-ui (exprmntl — unrelated voice orb library)",
       "url": "https://orb-ui.com/",
       "repo": "https://github.com/exprmntl/orb-ui",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React",
+      "maturity": "early",
       "pricing": "free — open-source MIT React voice AI component library",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 105,
+      "install": null,
+      "use_when": "You are building a voice AI UI (Vapi, ElevenLabs, LiveKit) and want an audio-reactive orb.",
+      "avoid_when": "You do not have a voice feature.",
+      "alternatives": [
+        "orbui"
+      ],
       "tags": [
         "ui-library",
         "free",
         "permissive",
+        "early",
         "github",
         "reel"
       ],
@@ -1236,24 +1740,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhK22nRMFRY/"
       ],
-      "image": "https://design.oryks.org/assets/orb-ui-exprmntl-unrelated-voice-orb-library.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/orb-ui-exprmntl-unrelated-voice-orb-library.webp",
+      "page": "https://design.oryks.org/#item=orb-ui-exprmntl-unrelated-voice-orb-library",
+      "markdown": "https://design.oryks.org/items/orb-ui-exprmntl-unrelated-voice-orb-library.md"
     },
     {
-      "id": "originkit",
+      "slug": "originkit",
       "name": "OriginKit",
       "url": "https://www.originkit.dev/",
       "repo": "https://github.com/vellum-ai/originkit",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React, Next.js, Vite, Framer",
+      "maturity": "early",
       "pricing": "freemium — Free $0 (limited access, 5 AI credits/day, 3 component copies/day, 3 section copies/day); Pro $79/yr (reg $144); Ultimate $99/yr (reg $209, fair-use unlimited); extra credits $5/50 (expire in 30 days)",
       "tier": "freemium",
       "license": "Proprietary platform (community/partner MCP plugin vellum-ai/originkit is MIT)",
       "licenseGroup": "proprietary",
       "stars": 35,
+      "install": null,
+      "use_when": "You want animated components with live visual customisation.",
+      "avoid_when": "You need a proven, widely used library.",
+      "alternatives": [
+        "react-bits",
+        "animate-ui"
+      ],
       "tags": [
         "ui-library",
         "freemium",
         "proprietary",
+        "early",
         "github",
         "reel"
       ],
@@ -1267,24 +1784,36 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhK22nRMFRY/"
       ],
-      "image": "https://design.oryks.org/assets/originkit.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/originkit.webp",
+      "page": "https://design.oryks.org/#item=originkit",
+      "markdown": "https://design.oryks.org/items/originkit.md"
     },
     {
-      "id": "beui-native",
+      "slug": "beui-native",
       "name": "beUI Native",
       "url": "https://beui.dev/",
       "repo": "https://github.com/starc007/beui-native",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React Native",
+      "maturity": "early",
       "pricing": "freemium — Free OSS companion repo; paid mobile screens in beUI Pro ($249 Web+Mobile Lifetime)",
       "tier": "freemium",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 17,
+      "install": null,
+      "use_when": "You need animated components for a React Native app.",
+      "avoid_when": "You are building for the web.",
+      "alternatives": [
+        "beui"
+      ],
       "tags": [
         "ui-library",
         "freemium",
         "permissive",
+        "early",
         "github",
         "reel"
       ],
@@ -1298,24 +1827,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhI2acER___/"
       ],
-      "image": "https://design.oryks.org/assets/beui-native.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/beui-native.webp",
+      "page": "https://design.oryks.org/#item=beui-native",
+      "markdown": "https://design.oryks.org/items/beui-native.md"
     },
     {
-      "id": "60fps",
+      "slug": "60fps",
       "name": "60fps",
       "url": "https://60fps.design/",
       "repo": null,
       "type": "reference",
       "typeLabel": "Reference",
+      "framework": "Website (browse only)",
+      "maturity": "established",
       "pricing": "freemium — Free to browse public gallery; PRO $15/mo or $150/yr per seat; MCP is a SEPARATE plan at $29/mo or $69/qtr per seat",
       "tier": "freemium",
       "license": "Proprietary",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You need real examples of how apps animate a specific interaction.",
+      "avoid_when": "You need code to install.",
+      "alternatives": [
+        "mobbin",
+        "interface-craft"
+      ],
       "tags": [
         "reference",
         "freemium",
         "proprietary",
+        "established",
         "reel"
       ],
       "description": "Screen recordings of UI animations (2,202 shots across 507 apps, 100 app sites, 199 motion bentos, 169 snippets, 67 storyboards).",
@@ -1328,24 +1870,34 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhHOqdAOpnu/"
       ],
-      "image": "https://design.oryks.org/assets/60fps.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/60fps.webp",
+      "page": "https://design.oryks.org/#item=60fps",
+      "markdown": "https://design.oryks.org/items/60fps.md"
     },
     {
-      "id": "amoeba",
+      "slug": "amoeba",
       "name": "Amoeba",
       "url": "https://useamoeba.com/",
       "repo": null,
       "type": "tool",
       "typeLabel": "Tool",
+      "framework": "macOS app",
+      "maturity": "early",
       "pricing": "free in early access (macOS)",
       "tier": "free",
       "license": "Proprietary",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You want a multiplayer AI IDE on macOS for Claude Code or Codex.",
+      "avoid_when": "You are on Windows or Linux, or need a library.",
+      "alternatives": [],
       "tags": [
         "tool",
         "free",
         "proprietary",
+        "early",
         "reel"
       ],
       "description": "Multiplayer AI IDE for macOS (Claude Code / Codex) co-founded by @bendoescareer (creator of DhHOqdAOpnu).",
@@ -1358,24 +1910,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhHOqdAOpnu/"
       ],
-      "image": "https://design.oryks.org/assets/amoeba.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/amoeba.webp",
+      "page": "https://design.oryks.org/#item=amoeba",
+      "markdown": "https://design.oryks.org/items/amoeba.md"
     },
     {
-      "id": "animations-dev",
+      "slug": "animations-dev",
       "name": "Animations.dev",
       "url": "https://animations.dev/",
       "repo": null,
       "type": "reference",
       "typeLabel": "Reference",
+      "framework": "Course (web)",
+      "maturity": "established",
       "pricing": "paid course / free essays (emilkowal.ski blog is free)",
       "tier": "paid",
       "license": "Proprietary course/docs",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You want to learn web animation craft properly.",
+      "avoid_when": "You need a component to drop in today.",
+      "alternatives": [
+        "userinterface-wiki",
+        "interface-craft"
+      ],
       "tags": [
         "reference",
         "paid",
         "proprietary",
+        "established",
         "reel"
       ],
       "description": "Emil Kowalski's web animation course & reference cited across apple-design and charles-ux-animation skills.",
@@ -1390,24 +1955,37 @@
         "https://www.instagram.com/reel/DgQVS1SR235/",
         "https://www.instagram.com/reel/DgTFLQespZg/"
       ],
-      "image": "https://design.oryks.org/assets/animations-dev.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/animations-dev.webp",
+      "page": "https://design.oryks.org/#item=animations-dev",
+      "markdown": "https://design.oryks.org/items/animations-dev.md"
     },
     {
-      "id": "apple-human-interface-guidelines-wwdc-2018-803",
+      "slug": "apple-human-interface-guidelines-wwdc-2018-803",
       "name": "Apple Human Interface Guidelines & WWDC 2018 #803",
       "url": "https://developer.apple.com/design/human-interface-guidelines/",
       "repo": null,
       "type": "reference",
       "typeLabel": "Reference",
+      "framework": "Reference (Apple docs and video)",
+      "maturity": "established",
       "pricing": "free to read/watch",
       "tier": "free",
       "license": "Apple Developer Documentation",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You need the source principles for fluid, Apple-like interfaces.",
+      "avoid_when": "You need code.",
+      "alternatives": [
+        "emil-kowalski-skills-incl-apple-design",
+        "apple-design-skill-dickwu"
+      ],
       "tags": [
         "reference",
         "free",
         "proprietary",
+        "established",
         "reel"
       ],
       "description": "Official Apple HIG and WWDC 2018 Session 803 ('Designing Fluid Interfaces') behind the apple-design skill.",
@@ -1420,24 +1998,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DgTFLQespZg/"
       ],
-      "image": "https://design.oryks.org/assets/apple-human-interface-guidelines-wwdc-2018-803.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/apple-human-interface-guidelines-wwdc-2018-803.webp",
+      "page": "https://design.oryks.org/#item=apple-human-interface-guidelines-wwdc-2018-803",
+      "markdown": "https://design.oryks.org/items/apple-human-interface-guidelines-wwdc-2018-803.md"
     },
     {
-      "id": "awesmos",
+      "slug": "awesmos",
       "name": "Awesmos",
       "url": "https://awesmos.com/",
       "repo": null,
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React, Tailwind CSS",
+      "maturity": "growing",
       "pricing": "freemium — 15 verified free components on /components; one-time Pro $69 (reg $119, 150+ comps), Pro+ $129 (reg $199, +42 heroes/40 blocks/30 gradients), All Access $199 (reg $399, +20 templates & MCP), Team $399 (reg $999, 10 seats)",
       "tier": "freemium",
       "license": "Proprietary (commercial license on paid tiers)",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You need animated landing-page sections and hero blocks fast.",
+      "avoid_when": "You need app UI such as forms and tables.",
+      "alternatives": [
+        "hover-dev",
+        "react-bits"
+      ],
       "tags": [
         "ui-library",
         "freemium",
         "proprietary",
+        "growing",
         "reel"
       ],
       "description": "Animated React landing-page components, hero sections, blocks, gradients, and multi-page templates with source code and AI prompts; same studio as OrbUI (Aashish Kumar).",
@@ -1450,24 +2041,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhK22nRMFRY/"
       ],
-      "image": "https://design.oryks.org/assets/awesmos.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/awesmos.webp",
+      "page": "https://design.oryks.org/#item=awesmos",
+      "markdown": "https://design.oryks.org/items/awesmos.md"
     },
     {
-      "id": "awwwards",
+      "slug": "awwwards",
       "name": "Awwwards",
       "url": "https://www.awwwards.com/",
       "repo": null,
       "type": "reference",
       "typeLabel": "Reference",
+      "framework": "Website (browse only)",
+      "maturity": "established",
       "pricing": "free to browse — site submissions cost ~$65/site",
       "tier": "free",
       "license": "Proprietary gallery (free to browse)",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You want high-craft website inspiration judged by experts.",
+      "avoid_when": "You need component code.",
+      "alternatives": [
+        "godly",
+        "dark-design"
+      ],
       "tags": [
         "reference",
         "free",
         "proprietary",
+        "established",
         "reel"
       ],
       "description": "Curated showcase of high-craft websites judged by 18+ jurors (Design 40%, Usability 30%, Creativity 20%, Content 10%).",
@@ -1480,24 +2084,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhHOqdAOpnu/"
       ],
-      "image": "https://design.oryks.org/assets/awwwards.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/awwwards.webp",
+      "page": "https://design.oryks.org/#item=awwwards",
+      "markdown": "https://design.oryks.org/items/awwwards.md"
     },
     {
-      "id": "cosmos",
+      "slug": "cosmos",
       "name": "Cosmos",
       "url": "https://www.cosmos.so/",
       "repo": null,
       "type": "reference",
       "typeLabel": "Reference",
+      "framework": "Website (browse only)",
+      "maturity": "growing",
       "pricing": "freemium — Free unlimited saves/collections (per third-party pricing summaries); optional Premium $8/mo or $72/yr (short handles, collab, bulk ZIP export, grid sizing)",
       "tier": "freemium",
       "license": "Proprietary",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You want a mood board for brand or aesthetic direction.",
+      "avoid_when": "You need UI patterns or code.",
+      "alternatives": [
+        "mobbin",
+        "godly"
+      ],
       "tags": [
         "reference",
         "freemium",
         "proprietary",
+        "growing",
         "reel"
       ],
       "description": "Visual inspiration and mood-board curation platform for brand/aesthetic direction.",
@@ -1510,24 +2127,36 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhHOqdAOpnu/"
       ],
-      "image": "https://design.oryks.org/assets/cosmos.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/cosmos.webp",
+      "page": "https://design.oryks.org/#item=cosmos",
+      "markdown": "https://design.oryks.org/items/cosmos.md"
     },
     {
-      "id": "eloyb-design-eloy-benoffi-portfolio",
+      "slug": "eloyb-design-eloy-benoffi-portfolio",
       "name": "eloyb.design (Eloy Benoffi portfolio)",
       "url": "https://eloyb.design/",
       "repo": null,
       "type": "reference",
       "typeLabel": "Reference",
+      "framework": "Website (browse only)",
+      "maturity": "established",
       "pricing": "free to view",
       "tier": "free",
       "license": "Personal portfolio",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You want an example of an award-level GSAP portfolio.",
+      "avoid_when": "You need anything reusable.",
+      "alternatives": [
+        "awwwards"
+      ],
       "tags": [
         "reference",
         "free",
         "proprietary",
+        "established",
         "reel"
       ],
       "description": "Webflow/GSAP portfolio of Eloy Benoffi (Awwwards HM winner) shown as the opening visual example in DhHOqdAOpnu.",
@@ -1540,24 +2169,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhHOqdAOpnu/"
       ],
-      "image": "https://design.oryks.org/assets/eloyb-design-eloy-benoffi-portfolio.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/eloyb-design-eloy-benoffi-portfolio.webp",
+      "page": "https://design.oryks.org/#item=eloyb-design-eloy-benoffi-portfolio",
+      "markdown": "https://design.oryks.org/items/eloyb-design-eloy-benoffi-portfolio.md"
     },
     {
-      "id": "horizonx",
+      "slug": "horizonx",
       "name": "HorizonX",
       "url": "https://horizonx.so/",
       "repo": null,
       "type": "asset-library",
       "typeLabel": "Asset library",
+      "framework": "Figma, React templates",
+      "maturity": "growing",
       "pricing": "paid — Cyber Week Starter $149.90/yr (reg $299.88/yr), Pro $239.90/yr (reg $479.88/yr), Max $599.90/yr (reg $1,199.88/yr); free account includes Figma/MCP connector but downloads use plan limits",
       "tier": "paid",
       "license": "Proprietary",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You want paid glass carousels, shader backgrounds and templates with Figma files.",
+      "avoid_when": "You need free or open-source assets.",
+      "alternatives": [
+        "paper-shaders",
+        "liquid-glass-ui"
+      ],
       "tags": [
         "asset-library",
         "paid",
         "proprietary",
+        "growing",
         "reel"
       ],
       "description": "Subscription library of UI templates, glass carousels, and shader backgrounds with Figma/MCP connector.",
@@ -1570,24 +2212,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhI2acER___/"
       ],
-      "image": "https://design.oryks.org/assets/horizonx.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/horizonx.webp",
+      "page": "https://design.oryks.org/#item=horizonx",
+      "markdown": "https://design.oryks.org/items/horizonx.md"
     },
     {
-      "id": "hover-dev",
+      "slug": "hover-dev",
       "name": "Hover.dev",
       "url": "https://www.hover.dev/",
       "repo": null,
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React, Tailwind CSS",
+      "maturity": "established",
       "pricing": "freemium — Free basic components; Hover Pro $49 one-time forever (reg $149 + local taxes)",
       "tier": "freemium",
       "license": "Proprietary (copyrighted; redistribution prohibited without permission)",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You want polished animated components and micro-interactions for React and Tailwind.",
+      "avoid_when": "You need only free components (some are paid).",
+      "alternatives": [
+        "react-bits",
+        "awesmos"
+      ],
       "tags": [
         "ui-library",
         "freemium",
         "proprietary",
+        "established",
         "reel"
       ],
       "description": "Prebuilt animated UI components, micro-interactions, and templates for React, Tailwind CSS, and Framer Motion by @tomisloading.",
@@ -1600,24 +2255,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhK22nRMFRY/"
       ],
-      "image": "https://design.oryks.org/assets/hover-dev.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/hover-dev.webp",
+      "page": "https://design.oryks.org/#item=hover-dev",
+      "markdown": "https://design.oryks.org/items/hover-dev.md"
     },
     {
-      "id": "interface-craft",
+      "slug": "interface-craft",
       "name": "Interface Craft",
       "url": "https://www.interfacecraft.dev/",
       "repo": null,
       "type": "reference",
       "typeLabel": "Reference",
+      "framework": "Website (browse only)",
+      "maturity": "growing",
       "pricing": "free reference / creator site",
       "tier": "free",
       "license": "Proprietary / reference site",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You want interaction design principles (arcs, stagger) from a practitioner.",
+      "avoid_when": "You need code.",
+      "alternatives": [
+        "animations-dev",
+        "userinterface-wiki"
+      ],
       "tags": [
         "reference",
         "free",
         "proprietary",
+        "growing",
         "reel"
       ],
       "description": "Josh Puckett's interaction design reference credited in charles-ux-animation (arcs, stagger, popLayout, odometer rolls).",
@@ -1630,24 +2298,36 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DgQVS1SR235/"
       ],
-      "image": "https://design.oryks.org/assets/interface-craft.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/interface-craft.webp",
+      "page": "https://design.oryks.org/#item=interface-craft",
+      "markdown": "https://design.oryks.org/items/interface-craft.md"
     },
     {
-      "id": "kobra",
+      "slug": "kobra",
       "name": "Kobra",
       "url": "https://kobra.systems/",
       "repo": null,
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React",
+      "maturity": "early",
       "pricing": "freemium — Free (11 components, PERSONAL USE ONLY — not commercial); Individual Lifetime $199 (launch, reg $249, 120+ components + MCP + skills); Teams $599/seat",
       "tier": "freemium",
       "license": "Proprietary (Free tier is Personal Use Only)",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You want interactive components with click sounds and an MCP install path.",
+      "avoid_when": "You need silent, conventional UI.",
+      "alternatives": [
+        "bencho"
+      ],
       "tags": [
         "ui-library",
         "freemium",
         "proprietary",
+        "early",
         "reel"
       ],
       "description": "Interactive React UI components featuring click/interaction sound effects, MCP server, and agent skills.",
@@ -1660,24 +2340,36 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhI2acER___/"
       ],
-      "image": "https://design.oryks.org/assets/kobra.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/kobra.webp",
+      "page": "https://design.oryks.org/#item=kobra",
+      "markdown": "https://design.oryks.org/items/kobra.md"
     },
     {
-      "id": "laws-of-ux",
+      "slug": "laws-of-ux",
       "name": "Laws of UX",
       "url": "https://lawsofux.com/",
       "repo": null,
       "type": "reference",
       "typeLabel": "Reference",
+      "framework": "Website (browse only)",
+      "maturity": "established",
       "pricing": "free to read",
       "tier": "free",
       "license": "Reference site",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You need UX psychology principles to justify or review a design.",
+      "avoid_when": "You need visual inspiration or code.",
+      "alternatives": [
+        "charles-skills-charles-design-laws"
+      ],
       "tags": [
         "reference",
         "free",
         "proprietary",
+        "established",
         "reel"
       ],
       "description": "Jon Yablonski's collection of UX psychology principles; credited by charles-skills.",
@@ -1690,24 +2382,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DgQVS1SR235/"
       ],
-      "image": "https://design.oryks.org/assets/laws-of-ux.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/laws-of-ux.webp",
+      "page": "https://design.oryks.org/#item=laws-of-ux",
+      "markdown": "https://design.oryks.org/items/laws-of-ux.md"
     },
     {
-      "id": "mobbin",
+      "slug": "mobbin",
       "name": "Mobbin",
       "url": "https://mobbin.com/",
       "repo": null,
       "type": "reference",
       "typeLabel": "Reference",
+      "framework": "Website (browse only)",
+      "maturity": "established",
       "pricing": "freemium — strictly limited Free tier (no flows, animations, or full search); Pro $10/mo billed yearly (flows, animations, Deep Search, AI credits, MCP); Team $16/member/mo yearly",
       "tier": "freemium",
       "license": "Proprietary",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You need real-world mobile and web UI patterns and flows.",
+      "avoid_when": "You need code or free unlimited access.",
+      "alternatives": [
+        "60fps",
+        "refero-styles"
+      ],
       "tags": [
         "reference",
         "freemium",
         "proprietary",
+        "established",
         "reel"
       ],
       "description": "600,000+ real-world mobile and web app screenshots, user flows, and UI patterns.",
@@ -1720,24 +2425,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhHOqdAOpnu/"
       ],
-      "image": "https://design.oryks.org/assets/mobbin.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/mobbin.webp",
+      "page": "https://design.oryks.org/#item=mobbin",
+      "markdown": "https://design.oryks.org/items/mobbin.md"
     },
     {
-      "id": "motionsites",
+      "slug": "motionsites",
       "name": "MotionSites",
       "url": "https://motionsites.ai/",
       "repo": null,
       "type": "reference",
       "typeLabel": "Reference",
+      "framework": "Website (browse only)",
+      "maturity": "growing",
       "pricing": "freemium — ~3 free prompt copies; paid $129/3mo, $279/yr, $399 lifetime (plus Studio agent plans)",
       "tier": "freemium",
       "license": "Proprietary",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You want prompts and templates for 3D or animated sites built by AI agents.",
+      "avoid_when": "You need a maintained library.",
+      "alternatives": [
+        "awesmos",
+        "react-bits"
+      ],
       "tags": [
         "reference",
         "freemium",
         "proprietary",
+        "growing",
         "reel"
       ],
       "description": "Catalog of 3D/animated website prompts and templates for AI coding agents.",
@@ -1750,24 +2468,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhI2acER___/"
       ],
-      "image": "https://design.oryks.org/assets/motionsites.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/motionsites.webp",
+      "page": "https://design.oryks.org/#item=motionsites",
+      "markdown": "https://design.oryks.org/items/motionsites.md"
     },
     {
-      "id": "orbui",
+      "slug": "orbui",
       "name": "OrbUI",
       "url": "https://orbui.dev/",
       "repo": null,
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React",
+      "maturity": "early",
       "pricing": "freemium — Free $0 (25 components w/ source & prompts — up from 20 in reel; sign-in required); Orb Complete $19 launch / reg $99 once (295 components + Studio; rises every 10 sales); Team $119 / reg $199 once",
       "tier": "freemium",
       "license": "Proprietary (commercial license; client work permitted on free & paid)",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You are building AI interfaces with streaming text, reasoning or orb states.",
+      "avoid_when": "You do not have an AI feature.",
+      "alternatives": [
+        "affectui",
+        "kokonutui"
+      ],
       "tags": [
         "ui-library",
         "freemium",
         "proprietary",
+        "early",
         "reel"
       ],
       "description": "Motion components built for AI interfaces (chat, streaming text, reasoning, orbs, agent faces, shader backgrounds) with Studio & prompts; same studio as Awesmos (Aashish Kumar / Zcut / Ditther).",
@@ -1780,24 +2511,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhK22nRMFRY/"
       ],
-      "image": "https://design.oryks.org/assets/orbui.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/orbui.webp",
+      "page": "https://design.oryks.org/#item=orbui",
+      "markdown": "https://design.oryks.org/items/orbui.md"
     },
     {
-      "id": "refero-styles",
+      "slug": "refero-styles",
       "name": "Refero Styles",
       "url": "https://styles.refero.design/",
       "repo": null,
       "type": "reference",
       "typeLabel": "Reference",
+      "framework": "Website (browse only)",
+      "maturity": "growing",
       "pricing": "freemium — Refero Styles (2,000+ pre-extracted DESIGN.md / Tailwind v4 / tokens) free without login; full Refero (145k+ screens, flows, Figma plugin, MCP, Skill): Free (~3% library), Pro $10/mo yearly ($120/yr), Team $12/seat/mo (40% student discount)",
       "tier": "freemium",
       "license": "Proprietary platform (free browsing/copying of styles)",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You want a ready design style to export as DESIGN.md for an agent.",
+      "avoid_when": "You need component code.",
+      "alternatives": [
+        "mobbin",
+        "godly"
+      ],
       "tags": [
         "reference",
         "freemium",
         "proprietary",
+        "growing",
         "reel"
       ],
       "description": "Curated Beta library of 2,000+ pre-extracted website design styles exportable as DESIGN.md, Tailwind v4, CSS variables, and design tokens.",
@@ -1810,24 +2554,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhHOqdAOpnu/"
       ],
-      "image": "https://design.oryks.org/assets/refero-styles.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/refero-styles.webp",
+      "page": "https://design.oryks.org/#item=refero-styles",
+      "markdown": "https://design.oryks.org/items/refero-styles.md"
     },
     {
-      "id": "userinterface-wiki",
+      "slug": "userinterface-wiki",
       "name": "UserInterface.wiki",
       "url": "https://www.userinterface.wiki/",
       "repo": null,
       "type": "reference",
       "typeLabel": "Reference",
+      "framework": "Website (browse only)",
+      "maturity": "growing",
       "pricing": "free to read",
       "tier": "free",
       "license": "Reference site",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You want UI engineering notes on animation principles.",
+      "avoid_when": "You need code to install.",
+      "alternatives": [
+        "animations-dev",
+        "interface-craft"
+      ],
       "tags": [
         "reference",
         "free",
         "proprietary",
+        "growing",
         "reel"
       ],
       "description": "Raphael Salaja's UI engineering wiki adapting Disney's 12 principles of animation; credited by charles-skills.",
@@ -1840,24 +2597,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DgQVS1SR235/"
       ],
-      "image": "https://design.oryks.org/assets/userinterface-wiki.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/userinterface-wiki.webp",
+      "page": "https://design.oryks.org/#item=userinterface-wiki",
+      "markdown": "https://design.oryks.org/items/userinterface-wiki.md"
     },
     {
-      "id": "motion-primitives",
+      "slug": "motion-primitives",
       "name": "Motion-Primitives",
       "url": "https://motion-primitives.com/docs",
       "repo": null,
       "type": "motion-library",
       "typeLabel": "Motion library",
+      "framework": "React, Next.js, Tailwind CSS, shadcn/ui",
+      "maturity": "growing",
       "pricing": "preferred stack (see site for details)",
       "tier": "unlisted",
       "license": null,
       "licenseGroup": "unclear",
       "stars": null,
+      "install": null,
+      "use_when": "You want motion primitives that fit a shadcn and Tailwind stack.",
+      "avoid_when": "You are not using React.",
+      "alternatives": [
+        "animate-ui",
+        "motion"
+      ],
       "tags": [
         "motion-library",
         "unlisted",
         "unclear",
+        "growing",
         "preferred-stack",
         "reel"
       ],
@@ -1867,24 +2637,37 @@
       "source": "Instagram reel",
       "reels": [],
       "reelUrls": [],
-      "image": "https://design.oryks.org/assets/motion-primitives.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/motion-primitives.webp",
+      "page": "https://design.oryks.org/#item=motion-primitives",
+      "markdown": "https://design.oryks.org/items/motion-primitives.md"
     },
     {
-      "id": "cult-ui",
+      "slug": "cult-ui",
       "name": "Cult UI",
       "url": "https://www.cult-ui.com/",
       "repo": null,
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React, Next.js, Tailwind CSS, shadcn/ui",
+      "maturity": "growing",
       "pricing": "preferred stack (see site for details)",
       "tier": "unlisted",
       "license": null,
       "licenseGroup": "unclear",
       "stars": null,
+      "install": null,
+      "use_when": "You want distinctive shadcn-compatible components.",
+      "avoid_when": "You need only the plain shadcn/ui defaults.",
+      "alternatives": [
+        "shadcn-ui",
+        "kokonutui"
+      ],
       "tags": [
         "ui-library",
         "unlisted",
         "unclear",
+        "growing",
         "preferred-stack",
         "reel"
       ],
@@ -1894,24 +2677,37 @@
       "source": "Instagram reel",
       "reels": [],
       "reelUrls": [],
-      "image": "https://design.oryks.org/assets/cult-ui.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/cult-ui.webp",
+      "page": "https://design.oryks.org/#item=cult-ui",
+      "markdown": "https://design.oryks.org/items/cult-ui.md"
     },
     {
-      "id": "animate-ui",
+      "slug": "animate-ui",
       "name": "Animate UI",
       "url": "https://animate-ui.com/",
       "repo": null,
       "type": "motion-library",
       "typeLabel": "Motion library",
+      "framework": "React, Next.js, Tailwind CSS, shadcn/ui",
+      "maturity": "growing",
       "pricing": "preferred stack (see site for details)",
       "tier": "unlisted",
       "license": null,
       "licenseGroup": "unclear",
       "stars": null,
+      "install": null,
+      "use_when": "You want animated versions of common primitives for a shadcn stack.",
+      "avoid_when": "You are not using React.",
+      "alternatives": [
+        "motion-primitives",
+        "react-bits"
+      ],
       "tags": [
         "motion-library",
         "unlisted",
         "unclear",
+        "growing",
         "preferred-stack",
         "reel"
       ],
@@ -1921,24 +2717,37 @@
       "source": "Instagram reel",
       "reels": [],
       "reelUrls": [],
-      "image": "https://design.oryks.org/assets/animate-ui.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/animate-ui.webp",
+      "page": "https://design.oryks.org/#item=animate-ui",
+      "markdown": "https://design.oryks.org/items/animate-ui.md"
     },
     {
-      "id": "react-bits",
+      "slug": "react-bits",
       "name": "React Bits",
       "url": "https://reactbits.dev/",
       "repo": null,
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React",
+      "maturity": "established",
       "pricing": "preferred stack (see site for details)",
       "tier": "unlisted",
       "license": null,
       "licenseGroup": "unclear",
       "stars": null,
+      "install": null,
+      "use_when": "You want eye-catching interactive React components and backgrounds.",
+      "avoid_when": "You need a sober enterprise look.",
+      "alternatives": [
+        "hover-dev",
+        "animate-ui"
+      ],
       "tags": [
         "ui-library",
         "unlisted",
         "unclear",
+        "established",
         "preferred-stack",
         "reel"
       ],
@@ -1948,24 +2757,37 @@
       "source": "Instagram reel",
       "reels": [],
       "reelUrls": [],
-      "image": "https://design.oryks.org/assets/react-bits.webp"
+      "added": "2026-12-21",
+      "image": "https://design.oryks.org/assets/react-bits.webp",
+      "page": "https://design.oryks.org/#item=react-bits",
+      "markdown": "https://design.oryks.org/items/react-bits.md"
     },
     {
-      "id": "dark-design",
+      "slug": "dark-design",
       "name": "Dark",
       "url": "https://www.dark.design/",
       "repo": null,
       "type": "reference",
       "typeLabel": "Reference",
+      "framework": "Website (browse only)",
+      "maturity": "growing",
       "pricing": "free — free to browse; paid sponsorship slots $299–$599 per 30 days",
       "tier": "free",
       "license": "Proprietary (Y5K LLC)",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You want dark-theme references with an eye for light and gradients.",
+      "avoid_when": "The product uses a light theme only.",
+      "alternatives": [
+        "godly",
+        "awwwards"
+      ],
       "tags": [
         "reference",
         "free",
         "proprietary",
+        "growing",
         "reel"
       ],
       "description": "Curated gallery of dark-themed websites, with an eye for lighting and gradients (228 site cards).",
@@ -1978,24 +2800,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhIcQdCoMKc/"
       ],
-      "image": "https://design.oryks.org/assets/dark-design.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/dark-design.webp",
+      "page": "https://design.oryks.org/#item=dark-design",
+      "markdown": "https://design.oryks.org/items/dark-design.md"
     },
     {
-      "id": "godly",
+      "slug": "godly",
       "name": "Godly",
       "url": "https://godly.design/",
       "repo": null,
       "type": "reference",
       "typeLabel": "Reference",
+      "framework": "Website (browse only)",
+      "maturity": "established",
       "pricing": "free — free to browse and submit; paid ads $500/mo or $550 one-time",
       "tier": "free",
       "license": "Proprietary",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You want curated hero and web design inspiration with fast search.",
+      "avoid_when": "You need code.",
+      "alternatives": [
+        "awwwards",
+        "websites-on-display"
+      ],
       "tags": [
         "reference",
         "free",
         "proprietary",
+        "established",
         "reel"
       ],
       "description": "Curated gallery of web, app, UI and hero-section designs with ⌘K search (1,039 URLs: 834 apps, 164 templates, 23 websites).",
@@ -2008,24 +2843,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhIcQdCoMKc/"
       ],
-      "image": "https://design.oryks.org/assets/godly.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/godly.webp",
+      "page": "https://design.oryks.org/#item=godly",
+      "markdown": "https://design.oryks.org/items/godly.md"
     },
     {
-      "id": "minimal-gallery",
+      "slug": "minimal-gallery",
       "name": "Minimal Gallery",
       "url": "https://minimal.gallery/",
       "repo": null,
       "type": "reference",
       "typeLabel": "Reference",
+      "framework": "Website (browse only)",
+      "maturity": "established",
       "pricing": "free — free to browse and 100% free to submit; sponsorships by quote",
       "tier": "free",
       "license": "Proprietary",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You want minimalist references focused on type and whitespace.",
+      "avoid_when": "The brief calls for loud, maximalist design.",
+      "alternatives": [
+        "godly",
+        "websites-on-display"
+      ],
       "tags": [
         "reference",
         "free",
         "proprietary",
+        "established",
         "reel"
       ],
       "description": "Hand-picked minimalist websites focused on typography and whitespace, running since 2013 (3,104+ posts, 212 templates, 107 tools).",
@@ -2038,24 +2886,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhIcQdCoMKc/"
       ],
-      "image": "https://design.oryks.org/assets/minimal-gallery.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/minimal-gallery.webp",
+      "page": "https://design.oryks.org/#item=minimal-gallery",
+      "markdown": "https://design.oryks.org/items/minimal-gallery.md"
     },
     {
-      "id": "websites-on-display",
+      "slug": "websites-on-display",
       "name": "Websites on Display",
       "url": "https://ondisplay.website/",
       "repo": null,
       "type": "reference",
       "typeLabel": "Reference",
+      "framework": "Website (browse only)",
+      "maturity": "growing",
       "pricing": "free — free to browse and submit; ad-supported",
       "tier": "free",
       "license": "Proprietary",
       "licenseGroup": "proprietary",
       "stars": null,
+      "install": null,
+      "use_when": "You want to filter references by style, typeface, colour or technology.",
+      "avoid_when": "You need code.",
+      "alternatives": [
+        "godly",
+        "minimal-gallery"
+      ],
       "tags": [
         "reference",
         "free",
         "proprietary",
+        "growing",
         "reel"
       ],
       "description": "Large searchable archive of 5,143 websites, filterable by style, typeface, color, technology (gsap, threejs, lenis) and performance.",
@@ -2068,24 +2929,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhIcQdCoMKc/"
       ],
-      "image": "https://design.oryks.org/assets/websites-on-display.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/websites-on-display.webp",
+      "page": "https://design.oryks.org/#item=websites-on-display",
+      "markdown": "https://design.oryks.org/items/websites-on-display.md"
     },
     {
-      "id": "dqnamo-lab",
+      "slug": "dqnamo-lab",
       "name": "dqnamo Lab (formerly Kitchen)",
       "url": "https://www.dqnamo.com/lab",
       "repo": "https://github.com/dqnamo/website",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React",
+      "maturity": "early",
       "pricing": "free — copy-paste source",
       "tier": "free",
       "license": "No LICENSE file; package.json says ISC with \"private\": true",
       "licenseGroup": "unclear",
       "stars": 5,
+      "install": null,
+      "use_when": "You want small copy-paste React experiments such as scramble text.",
+      "avoid_when": "You need a maintained component library.",
+      "alternatives": [
+        "react-bits",
+        "beui"
+      ],
       "tags": [
         "ui-library",
         "free",
         "unclear",
+        "early",
         "github",
         "reel"
       ],
@@ -2099,24 +2973,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhOZQAsqw8g/"
       ],
-      "image": "https://design.oryks.org/assets/dqnamo-lab.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/dqnamo-lab.webp",
+      "page": "https://design.oryks.org/#item=dqnamo-lab",
+      "markdown": "https://design.oryks.org/items/dqnamo-lab.md"
     },
     {
-      "id": "motion",
+      "slug": "motion",
       "name": "Motion",
       "url": "https://motion.dev/",
       "repo": "https://github.com/motiondivision/motion",
       "type": "motion-library",
       "typeLabel": "Motion library",
+      "framework": "React, JavaScript",
+      "maturity": "established",
       "pricing": "freemium — free open source; paid Motion+ optional",
       "tier": "freemium",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 37136,
+      "install": "npm i motion",
+      "use_when": "You need the standard React animation library for gestures, layout and exit animations.",
+      "avoid_when": "You need heavy timeline or scroll choreography (GSAP is stronger).",
+      "alternatives": [
+        "gsap",
+        "anime-js"
+      ],
       "tags": [
         "motion-library",
         "freemium",
         "permissive",
+        "established",
         "github",
         "reel"
       ],
@@ -2130,24 +3017,36 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhOZQAsqw8g/"
       ],
-      "image": "https://design.oryks.org/assets/motion.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/motion.webp",
+      "page": "https://design.oryks.org/#item=motion",
+      "markdown": "https://design.oryks.org/items/motion.md"
     },
     {
-      "id": "phosphor-icons",
+      "slug": "phosphor-icons",
       "name": "Phosphor Icons",
       "url": "https://phosphoricons.com/",
       "repo": "https://github.com/phosphor-icons/react",
       "type": "icon-library",
       "typeLabel": "Icon library",
+      "framework": "React (also web, Vue)",
+      "maturity": "established",
       "pricing": "free — open source",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 1822,
+      "install": "npm i @phosphor-icons/react",
+      "use_when": "You want a flexible icon family with several weights.",
+      "avoid_when": "Your stack already uses Lucide via shadcn/ui.",
+      "alternatives": [
+        "lucide"
+      ],
       "tags": [
         "icon-library",
         "free",
         "permissive",
+        "established",
         "github",
         "reel"
       ],
@@ -2161,24 +3060,34 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhOZQAsqw8g/"
       ],
-      "image": "https://design.oryks.org/assets/phosphor-icons.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/phosphor-icons.webp",
+      "page": "https://design.oryks.org/#item=phosphor-icons",
+      "markdown": "https://design.oryks.org/items/phosphor-icons.md"
     },
     {
-      "id": "cnfast",
+      "slug": "cnfast",
       "name": "cnfast",
       "url": "https://github.com/aidenybai/cnfast",
       "repo": "https://github.com/aidenybai/cnfast",
       "type": "utility",
       "typeLabel": "Utility",
+      "framework": "JavaScript",
+      "maturity": "early",
       "pricing": "free — open source",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 1172,
+      "install": "npm i cnfast",
+      "use_when": "You want a faster drop-in cn() classname helper.",
+      "avoid_when": "The standard clsx plus tailwind-merge already works for you.",
+      "alternatives": [],
       "tags": [
         "utility",
         "free",
         "permissive",
+        "early",
         "github",
         "reel"
       ],
@@ -2192,24 +3101,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DhOZQAsqw8g/"
       ],
-      "image": "https://design.oryks.org/assets/cnfast.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/cnfast.webp",
+      "page": "https://design.oryks.org/#item=cnfast",
+      "markdown": "https://design.oryks.org/items/cnfast.md"
     },
     {
-      "id": "watermelon-ui",
+      "slug": "watermelon-ui",
       "name": "Watermelon UI",
       "url": "https://ui.watermelon.sh",
       "repo": "https://github.com/WatermelonCorp/watermelon-platform",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React 19, Tailwind CSS 4, Motion",
+      "maturity": "early",
       "pricing": "free — open source",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 351,
+      "install": null,
+      "use_when": "You want animated shadcn-registry components on a React 19 and Tailwind 4 stack.",
+      "avoid_when": "You need a stable, widely adopted library.",
+      "alternatives": [
+        "kokonutui",
+        "animate-ui"
+      ],
       "tags": [
         "ui-library",
         "free",
         "permissive",
+        "early",
         "github",
         "reel"
       ],
@@ -2223,24 +3145,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DgKmsp3xCkv/"
       ],
-      "image": "https://design.oryks.org/assets/watermelon-ui.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/watermelon-ui.webp",
+      "page": "https://design.oryks.org/#item=watermelon-ui",
+      "markdown": "https://design.oryks.org/items/watermelon-ui.md"
     },
     {
-      "id": "kokonutui",
+      "slug": "kokonutui",
       "name": "KokonutUI",
       "url": "https://kokonutui.com/",
       "repo": "https://github.com/kokonut-labs/kokonutui",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React, Tailwind CSS, Motion, shadcn/ui",
+      "maturity": "growing",
       "pricing": "freemium — 100+ free components; Pro $119 once, Team $374 once (with promo), no refunds",
       "tier": "freemium",
       "license": "MIT (free components); commercial license for Pro",
       "licenseGroup": "open-core",
       "stars": 2514,
+      "install": null,
+      "use_when": "You are building AI chat or agent UI on a shadcn stack.",
+      "avoid_when": "You need classic app UI only.",
+      "alternatives": [
+        "affectui",
+        "cult-ui"
+      ],
       "tags": [
         "ui-library",
         "freemium",
         "open-core",
+        "growing",
         "github",
         "reel"
       ],
@@ -2254,24 +3189,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DgKmsp3xCkv/"
       ],
-      "image": "https://design.oryks.org/assets/kokonutui.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/kokonutui.webp",
+      "page": "https://design.oryks.org/#item=kokonutui",
+      "markdown": "https://design.oryks.org/items/kokonutui.md"
     },
     {
-      "id": "apache-echarts",
+      "slug": "apache-echarts",
       "name": "Apache ECharts",
       "url": "https://echarts.apache.org/",
       "repo": "https://github.com/apache/echarts",
       "type": "dataviz-library",
       "typeLabel": "Data viz library",
+      "framework": "JavaScript (Canvas, SVG)",
+      "maturity": "established",
       "pricing": "free — open source",
       "tier": "free",
       "license": "Apache-2.0 (echarts-gl: BSD-3-Clause)",
       "licenseGroup": "permissive",
       "stars": 68014,
+      "install": "npm i echarts",
+      "use_when": "You need powerful charts that handle large datasets in any framework.",
+      "avoid_when": "A few simple charts in React (Evil Charts or Observable Plot are lighter).",
+      "alternatives": [
+        "observable-plot",
+        "evil-charts"
+      ],
       "tags": [
         "dataviz-library",
         "free",
         "permissive",
+        "established",
         "github",
         "reel"
       ],
@@ -2285,24 +3233,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DgKmsp3xCkv/"
       ],
-      "image": "https://design.oryks.org/assets/apache-echarts.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/apache-echarts.webp",
+      "page": "https://design.oryks.org/#item=apache-echarts",
+      "markdown": "https://design.oryks.org/items/apache-echarts.md"
     },
     {
-      "id": "anime-js",
+      "slug": "anime-js",
       "name": "Anime.js",
       "url": "https://animejs.com/",
       "repo": "https://github.com/juliangarnier/anime",
       "type": "motion-library",
       "typeLabel": "Motion library",
+      "framework": "JavaScript (any framework)",
+      "maturity": "established",
       "pricing": "freemium — core and basic editor free; Editor Kit about €99 one-time, or €99/seat/yr for teams",
       "tier": "freemium",
       "license": "MIT (core); commercial license for the Editor Kit",
       "licenseGroup": "open-core",
       "stars": 76285,
+      "install": "npm i animejs",
+      "use_when": "You want a lightweight engine for CSS, SVG and canvas animation.",
+      "avoid_when": "You are in React and want declarative animation (use Motion).",
+      "alternatives": [
+        "gsap",
+        "motion"
+      ],
       "tags": [
         "motion-library",
         "freemium",
         "open-core",
+        "established",
         "github",
         "reel"
       ],
@@ -2316,24 +3277,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DgKmsp3xCkv/"
       ],
-      "image": "https://design.oryks.org/assets/anime-js.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/anime-js.webp",
+      "page": "https://design.oryks.org/#item=anime-js",
+      "markdown": "https://design.oryks.org/items/anime-js.md"
     },
     {
-      "id": "charles-skills-charles-design-laws",
+      "slug": "charles-skills-charles-design-laws",
       "name": "Charles Skills (charles-design-laws)",
       "url": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/drops/charles-design-laws",
       "repo": "https://github.com/LemonFace0309/charles-skills",
       "type": "skill",
       "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, Cursor)",
+      "maturity": "early",
       "pricing": "free — open-source MIT skill repo (npx skills add LemonFace0309/charles-skills --skill charles-design-laws)",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 677,
+      "install": "npx skills add LemonFace0309/charles-skills --skill charles-design-laws",
+      "use_when": "You want an agent to build and review UI against 20 UX laws.",
+      "avoid_when": "You need visual art direction rather than UX rules.",
+      "alternatives": [
+        "laws-of-ux",
+        "impeccable"
+      ],
       "tags": [
         "skill",
         "free",
         "permissive",
+        "early",
         "github",
         "reel"
       ],
@@ -2347,24 +3321,37 @@
       "reelUrls": [
         "https://www.instagram.com/reel/DgDL0qsR_uD/"
       ],
-      "image": "https://design.oryks.org/assets/charles-skills-charles-design-laws.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/charles-skills-charles-design-laws.webp",
+      "page": "https://design.oryks.org/#item=charles-skills-charles-design-laws",
+      "markdown": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
     },
     {
-      "id": "base-ui",
+      "slug": "base-ui",
       "name": "Base UI",
       "url": "https://base-ui.com",
       "repo": "https://github.com/mui/base-ui",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React",
+      "maturity": "growing",
       "pricing": "free — open-source MIT",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 11700,
+      "install": "npm i @base-ui/react",
+      "use_when": "You need unstyled, accessible primitives you style yourself.",
+      "avoid_when": "You want ready-styled components (use shadcn/ui on top).",
+      "alternatives": [
+        "shadcn-ui",
+        "floating-ui"
+      ],
       "tags": [
         "ui-library",
         "free",
         "permissive",
+        "growing",
         "github",
         "scout-research"
       ],
@@ -2374,24 +3361,36 @@
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
-      "image": "https://design.oryks.org/assets/base-ui.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/base-ui.webp",
+      "page": "https://design.oryks.org/#item=base-ui",
+      "markdown": "https://design.oryks.org/items/base-ui.md"
     },
     {
-      "id": "sonner",
+      "slug": "sonner",
       "name": "Sonner",
       "url": "https://sonner.emilkowal.ski",
       "repo": "https://github.com/emilkowalski/sonner",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React",
+      "maturity": "established",
       "pricing": "free — open-source MIT",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 13575,
+      "install": "npm i sonner",
+      "use_when": "You need toast notifications in React.",
+      "avoid_when": "You are not using React.",
+      "alternatives": [
+        "shadcn-ui"
+      ],
       "tags": [
         "ui-library",
         "free",
         "permissive",
+        "established",
         "github",
         "scout-research"
       ],
@@ -2401,24 +3400,37 @@
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
-      "image": "https://design.oryks.org/assets/sonner.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/sonner.webp",
+      "page": "https://design.oryks.org/#item=sonner",
+      "markdown": "https://design.oryks.org/items/sonner.md"
     },
     {
-      "id": "numberflow",
+      "slug": "numberflow",
       "name": "NumberFlow",
       "url": "https://number-flow.barvian.me",
       "repo": "https://github.com/barvian/number-flow",
       "type": "motion-library",
       "typeLabel": "Motion library",
+      "framework": "React, Vue, Svelte, JavaScript",
+      "maturity": "growing",
       "pricing": "free — open-source MIT",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 7914,
+      "install": "npm i @number-flow/react",
+      "use_when": "You want animated numbers, prices or counters.",
+      "avoid_when": "You must support older browsers without modern CSS.",
+      "alternatives": [
+        "motion",
+        "anime-js"
+      ],
       "tags": [
         "motion-library",
         "free",
         "permissive",
+        "growing",
         "github",
         "scout-research"
       ],
@@ -2428,24 +3440,36 @@
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
-      "image": "https://design.oryks.org/assets/numberflow.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/numberflow.webp",
+      "page": "https://design.oryks.org/#item=numberflow",
+      "markdown": "https://design.oryks.org/items/numberflow.md"
     },
     {
-      "id": "lenis",
+      "slug": "lenis",
       "name": "Lenis",
       "url": "https://lenis.dev",
       "repo": "https://github.com/darkroomengineering/lenis",
       "type": "motion-library",
       "typeLabel": "Motion library",
+      "framework": "JavaScript, React, Vue",
+      "maturity": "established",
       "pricing": "free — open-source MIT",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 17961,
+      "install": "npm i lenis",
+      "use_when": "You want smooth scrolling on editorial or WebGL sites.",
+      "avoid_when": "The site is an app or dashboard where native scrolling is better.",
+      "alternatives": [
+        "gsap"
+      ],
       "tags": [
         "motion-library",
         "free",
         "permissive",
+        "established",
         "github",
         "scout-research"
       ],
@@ -2455,24 +3479,36 @@
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
-      "image": "https://design.oryks.org/assets/lenis.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/lenis.webp",
+      "page": "https://design.oryks.org/#item=lenis",
+      "markdown": "https://design.oryks.org/items/lenis.md"
     },
     {
-      "id": "autoanimate",
+      "slug": "autoanimate",
       "name": "AutoAnimate",
       "url": "https://auto-animate.formkit.com",
       "repo": "https://github.com/formkit/auto-animate",
       "type": "motion-library",
       "typeLabel": "Motion library",
+      "framework": "JavaScript, React, Vue, Svelte",
+      "maturity": "established",
       "pricing": "free — open-source MIT",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 14024,
+      "install": "npm i @formkit/auto-animate",
+      "use_when": "You want list enter, exit and reorder animations with one line.",
+      "avoid_when": "You need control over each animation, or animate table rows.",
+      "alternatives": [
+        "motion"
+      ],
       "tags": [
         "motion-library",
         "free",
         "permissive",
+        "established",
         "github",
         "scout-research"
       ],
@@ -2482,24 +3518,36 @@
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
-      "image": "https://design.oryks.org/assets/autoanimate.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/autoanimate.webp",
+      "page": "https://design.oryks.org/#item=autoanimate",
+      "markdown": "https://design.oryks.org/items/autoanimate.md"
     },
     {
-      "id": "floating-ui",
+      "slug": "floating-ui",
       "name": "Floating UI",
       "url": "https://floating-ui.com",
       "repo": "https://github.com/floating-ui/floating-ui",
       "type": "utility",
       "typeLabel": "Utility",
+      "framework": "JavaScript, React, Vue",
+      "maturity": "established",
       "pricing": "free — open-source MIT",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 32982,
+      "install": "npm i @floating-ui/react",
+      "use_when": "You are building your own tooltips, popovers or menus and need positioning.",
+      "avoid_when": "You already use a component library that positions popups for you.",
+      "alternatives": [
+        "base-ui"
+      ],
       "tags": [
         "utility",
         "free",
         "permissive",
+        "established",
         "github",
         "scout-research"
       ],
@@ -2509,24 +3557,37 @@
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
-      "image": "https://design.oryks.org/assets/floating-ui.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/floating-ui.webp",
+      "page": "https://design.oryks.org/#item=floating-ui",
+      "markdown": "https://design.oryks.org/items/floating-ui.md"
     },
     {
-      "id": "react-three-fiber",
+      "slug": "react-three-fiber",
       "name": "React Three Fiber",
       "url": "https://r3f.docs.pmnd.rs",
       "repo": "https://github.com/pmndrs/react-three-fiber",
       "type": "webgl-library",
       "typeLabel": "WebGL library",
+      "framework": "React",
+      "maturity": "established",
       "pricing": "free — open-source MIT",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 34570,
+      "install": "npm i three @react-three/fiber",
+      "use_when": "You need 3D scenes inside a React app.",
+      "avoid_when": "You are not using React (use Three.js directly).",
+      "alternatives": [
+        "three-js",
+        "cobe"
+      ],
       "tags": [
         "webgl-library",
         "free",
         "permissive",
+        "established",
         "github",
         "scout-research"
       ],
@@ -2536,24 +3597,37 @@
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
-      "image": "https://design.oryks.org/assets/react-three-fiber.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/react-three-fiber.webp",
+      "page": "https://design.oryks.org/#item=react-three-fiber",
+      "markdown": "https://design.oryks.org/items/react-three-fiber.md"
     },
     {
-      "id": "cobe",
+      "slug": "cobe",
       "name": "Cobe",
       "url": "https://cobe.vercel.app",
       "repo": "https://github.com/shuding/cobe",
       "type": "shader-library",
       "typeLabel": "Shader library",
+      "framework": "JavaScript, React (WebGL)",
+      "maturity": "growing",
       "pricing": "free — open-source MIT",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 6150,
+      "install": "npm i cobe",
+      "use_when": "You want a light rotating globe for a hero section.",
+      "avoid_when": "You need a full map or many data points.",
+      "alternatives": [
+        "react-three-fiber",
+        "paper-shaders"
+      ],
       "tags": [
         "shader-library",
         "free",
         "permissive",
+        "growing",
         "github",
         "scout-research"
       ],
@@ -2563,24 +3637,36 @@
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
-      "image": "https://design.oryks.org/assets/cobe.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/cobe.webp",
+      "page": "https://design.oryks.org/#item=cobe",
+      "markdown": "https://design.oryks.org/items/cobe.md"
     },
     {
-      "id": "xyflow",
+      "slug": "xyflow",
       "name": "XYFlow (React Flow)",
       "url": "https://xyflow.com",
       "repo": "https://github.com/xyflow/xyflow",
       "type": "ui-library",
       "typeLabel": "UI library",
+      "framework": "React, Svelte",
+      "maturity": "established",
       "pricing": "freemium — MIT core is free; optional React Flow Pro subscription (about $169 or $289 per month per search results)",
       "tier": "freemium",
       "license": "MIT (core)",
       "licenseGroup": "permissive",
       "stars": 39463,
+      "install": "npm i @xyflow/react",
+      "use_when": "You need node-based editors, diagrams or workflow canvases.",
+      "avoid_when": "You need a static diagram (Stack Diagram is quicker).",
+      "alternatives": [
+        "stack-diagram"
+      ],
       "tags": [
         "ui-library",
         "freemium",
         "permissive",
+        "established",
         "github",
         "scout-research"
       ],
@@ -2590,24 +3676,37 @@
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
-      "image": "https://design.oryks.org/assets/xyflow.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/xyflow.webp",
+      "page": "https://design.oryks.org/#item=xyflow",
+      "markdown": "https://design.oryks.org/items/xyflow.md"
     },
     {
-      "id": "observable-plot",
+      "slug": "observable-plot",
       "name": "Observable Plot",
       "url": "https://observablehq.github.io/plot/",
       "repo": "https://github.com/observablehq/plot",
       "type": "dataviz-library",
       "typeLabel": "Data viz library",
+      "framework": "JavaScript (SVG)",
+      "maturity": "growing",
       "pricing": "free — open-source ISC",
       "tier": "free",
       "license": "ISC",
       "licenseGroup": "permissive",
       "stars": 5470,
+      "install": "npm i @observablehq/plot",
+      "use_when": "You want concise editorial or exploratory charts.",
+      "avoid_when": "You need large datasets or rich interactivity (use Apache ECharts).",
+      "alternatives": [
+        "apache-echarts",
+        "evil-charts"
+      ],
       "tags": [
         "dataviz-library",
         "free",
         "permissive",
+        "growing",
         "github",
         "scout-research"
       ],
@@ -2617,24 +3716,36 @@
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
-      "image": "https://design.oryks.org/assets/observable-plot.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/observable-plot.webp",
+      "page": "https://design.oryks.org/#item=observable-plot",
+      "markdown": "https://design.oryks.org/items/observable-plot.md"
     },
     {
-      "id": "lucide",
+      "slug": "lucide",
       "name": "Lucide",
       "url": "https://lucide.dev",
       "repo": "https://github.com/lucide-icons/lucide",
       "type": "icon-library",
       "typeLabel": "Icon library",
+      "framework": "React, Vue, Svelte, JavaScript",
+      "maturity": "established",
       "pricing": "free — open-source ISC",
       "tier": "free",
       "license": "ISC (Feather-derived icons MIT)",
       "licenseGroup": "permissive",
       "stars": 26676,
+      "install": "npm i lucide-react",
+      "use_when": "You need a consistent stroke icon set, especially with shadcn/ui.",
+      "avoid_when": "You need filled or multi-weight icons (use Phosphor).",
+      "alternatives": [
+        "phosphor-icons"
+      ],
       "tags": [
         "icon-library",
         "free",
         "permissive",
+        "established",
         "github",
         "scout-research"
       ],
@@ -2644,24 +3755,36 @@
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
-      "image": "https://design.oryks.org/assets/lucide.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/lucide.webp",
+      "page": "https://design.oryks.org/#item=lucide",
+      "markdown": "https://design.oryks.org/items/lucide.md"
     },
     {
-      "id": "open-props",
+      "slug": "open-props",
       "name": "Open Props",
       "url": "https://open-props.style",
       "repo": "https://github.com/argyleink/open-props",
       "type": "utility",
       "typeLabel": "Utility",
+      "framework": "CSS",
+      "maturity": "growing",
       "pricing": "free — open-source MIT",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 5634,
+      "install": "npm i open-props",
+      "use_when": "You want ready design tokens (easings, scales, gradients) as CSS variables.",
+      "avoid_when": "You already have a complete design-token system.",
+      "alternatives": [
+        "spectral-js"
+      ],
       "tags": [
         "utility",
         "free",
         "permissive",
+        "growing",
         "github",
         "scout-research"
       ],
@@ -2671,7 +3794,170 @@
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
-      "image": "https://design.oryks.org/assets/open-props.webp"
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/open-props.webp",
+      "page": "https://design.oryks.org/#item=open-props",
+      "markdown": "https://design.oryks.org/items/open-props.md"
+    },
+    {
+      "slug": "jakubkrehel-skills",
+      "name": "Jakub Krehel Skills (jakubkrehel/skills)",
+      "url": "https://github.com/jakubkrehel/skills",
+      "repo": "https://github.com/jakubkrehel/skills",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, Cursor)",
+      "maturity": "growing",
+      "pricing": "free — 17 open-source MIT skills; 2 extra subscriber-only skills at Interfaces ($11.99/month or $79.99/year)",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 14447,
+      "install": "npx skills add jakubkrehel/skills",
+      "use_when": "You want deep, domain-split UI polish, PR or viewport audits, or Figma-to-code with an agent.",
+      "avoid_when": "You need one tiny rule, or have no browser or Figma MCP available.",
+      "alternatives": [
+        "ibelick-skills",
+        "impeccable"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "growing",
+        "github",
+        "scout-research"
+      ],
+      "description": "17 modular UI and craft skills split by domain: better-interface, better-ui, better-motion, better-typography, better-colors, better-accessibility, better-layout, better-writing, build-design, interface-review, viewport-audit, state-machine, break, variant and more. Companion site: interfaces.dev/skills.",
+      "caveats": "build-design needs a Figma MCP server for Figma links. viewport-audit, break and variant need a running app and browser. 2 extra skills are paid. Last commit 19 Dec 2026. Verified active by Scout research on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "Scout research",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/jakubkrehel-skills.webp",
+      "page": "https://design.oryks.org/#item=jakubkrehel-skills",
+      "markdown": "https://design.oryks.org/items/jakubkrehel-skills.md"
+    },
+    {
+      "slug": "interface-design",
+      "name": "Interface Design",
+      "url": "https://interface-design.dev/",
+      "repo": "https://github.com/Dammyjay93/interface-design",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, Cursor)",
+      "maturity": "growing",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 6202,
+      "install": "npx skills add https://github.com/dammyjay93/interface-design --skill interface-design",
+      "use_when": "You are building dashboards, admin panels or SaaS tools and want consistent tokens across sessions.",
+      "avoid_when": "You are designing landing, marketing or brand pages.",
+      "alternatives": [
+        "impeccable",
+        "jakubkrehel-skills"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "growing",
+        "github",
+        "scout-research"
+      ],
+      "description": "Craft and visual-hierarchy skill that keeps a persistent .interface-design/system.md memory across sessions, for dashboards and product UI.",
+      "caveats": "About 6 months since the last commit (20 Jun 2026). The website copy is older than the repo SKILL.md. Slash commands (/design-review, /design-deslop) only install through the Claude Code plugin flow. Verified active by Scout research on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "Scout research",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/interface-design.webp",
+      "page": "https://design.oryks.org/#item=interface-design",
+      "markdown": "https://design.oryks.org/items/interface-design.md"
+    },
+    {
+      "slug": "ui-skills",
+      "name": "UI Skills (registry, CLI and MCP)",
+      "url": "https://www.ui-skills.com/",
+      "repo": "https://github.com/ibelick/ui-skills",
+      "type": "tool",
+      "typeLabel": "Tool",
+      "framework": "CLI and MCP server (Node.js 22.19+)",
+      "maturity": "growing",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 12551,
+      "install": "npx ui-skills start",
+      "use_when": "You want to discover and fetch just the smallest relevant skill through a CLI or MCP.",
+      "avoid_when": "You expect npx skills add ibelick/ui-skills to install skills directly (use ibelick/skills).",
+      "alternatives": [
+        "ibelick-skills",
+        "jakubkrehel-skills"
+      ],
+      "tags": [
+        "tool",
+        "free",
+        "permissive",
+        "growing",
+        "github",
+        "scout-research"
+      ],
+      "description": "Open registry, CLI and MCP server (https://www.ui-skills.com/mcp) indexing 906 design-engineering skills from 112 repos plus 18 DESIGN.md patterns.",
+      "caveats": "This repo has 0 SKILL.md files; the actual skills moved to ibelick/skills. Requires Node.js 22.19.0 or newer. Third-party skills in the registry vary in quality. Verified active by Scout research on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "Scout research",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/ui-skills.webp",
+      "page": "https://design.oryks.org/#item=ui-skills",
+      "markdown": "https://design.oryks.org/items/ui-skills.md"
+    },
+    {
+      "slug": "ibelick-skills",
+      "name": "ibelick Skills (ibelick/skills)",
+      "url": "https://github.com/ibelick/skills",
+      "repo": "https://github.com/ibelick/skills",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, Cursor)",
+      "maturity": "growing",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 3713,
+      "install": "npx skills add ibelick/skills",
+      "use_when": "You want baseline UI, accessibility or motion-performance fixes, taste extraction, or a DESIGN.md.",
+      "avoid_when": "You want the full 906-skill catalog (use UI Skills).",
+      "alternatives": [
+        "ui-skills",
+        "jakubkrehel-skills"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "growing",
+        "github",
+        "scout-research"
+      ],
+      "description": "16 design-engineering skills by Julien Thibeaut: baseline-ui, fixing-motion-performance, fixing-accessibility, fixing-metadata, extract-taste, refine-taste, create-design-md, find-references, device-frames, improve-ui and more.",
+      "caveats": "refine-taste needs extract-taste installed too. Last commit 21 Dec 2026. Verified active by Scout research on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "Scout research",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/ibelick-skills.webp",
+      "page": "https://design.oryks.org/#item=ibelick-skills",
+      "markdown": "https://design.oryks.org/items/ibelick-skills.md"
     }
   ]
 }
