@@ -1,4 +1,4 @@
-import { ArrowUpRight, Bookmark, Check, ChevronLeft, ChevronRight, Code, Copy, FileText, Link2, PlayCircle, Telescope, TriangleAlert, X } from 'lucide-react'
+import { ArrowUpRight, Bookmark, Download, Check, ChevronLeft, ChevronRight, Code, Copy, FileText, Link2, PlayCircle, Telescope, TriangleAlert, X } from 'lucide-react'
 import { useRef, type ReactNode, type RefObject } from 'react'
 import { Sheet, SheetClose, SheetContent, SheetDescription, SheetTitle } from '@/components/ui/sheet'
 import { bySlug, LICENSE_SHORT, MATURITY_LABEL, reelId, stars, TIER_LABEL, TYPE_LABEL, type Item } from '@/lib/catalog'
@@ -19,6 +19,7 @@ type Props = {
 const round = 'grid size-9 cursor-pointer place-items-center rounded-full glass-chip outline-none focus-visible:ring-2 focus-visible:ring-ring active:scale-92 disabled:cursor-default disabled:opacity-40 transition-transform'
 const quiet = 'grid size-12 shrink-0 cursor-pointer place-items-center rounded-full border border-border bg-card/70 text-foreground/75 outline-none transition-[background-color,scale] hover:bg-foreground/6 hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring active:scale-94 motion-reduce:active:scale-100 [&_svg]:size-[18px]'
 const host = (u: string) => {
+  if (/^\.?\//.test(u)) return u.replace(/^\.\//, '')
   try {
     const h = new URL(u)
     return h.hostname.replace(/^www\./, '') + (h.hostname === 'github.com' ? h.pathname.replace(/\/$/, '') : '')
@@ -43,6 +44,11 @@ export function Detail({ item, list, saved, onToggle, onMove, onClose, onCopy, r
   const go = (step: number) => at >= 0 && list[at + step] && onMove(list[at + step].id)
   const url = item ? item.site_url || item.repo_url! : ''
   const toRepo = item ? !item.site_url : false
+  // A local download (a user-uploaded skill ZIP) is saved, not visited.
+  const isFile = !!item?.site_url && /\.zip$/i.test(item.site_url) && !/^https?:/i.test(item.site_url)
+  const fileName = isFile ? url.split('/').pop()! : ''
+  const absUrl = (u: string) => (typeof location !== 'undefined' ? new URL(u, location.href).href : u)
+  const fileProps = isFile ? { download: fileName } : { target: '_blank', rel: 'noreferrer' }
   const link = 'flex min-h-11 items-center gap-3 rounded-xl px-3 -mx-3 text-sm outline-none hover:bg-foreground/5 focus-visible:ring-2 focus-visible:ring-ring'
   const isSaved = item ? saved.has(item.id) : false
   const body = useRef<HTMLDivElement>(null)
@@ -83,9 +89,8 @@ export function Detail({ item, list, saved, onToggle, onMove, onClose, onCopy, r
               <div className="px-4 pt-2">
                 <a
                   href={url}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label={`Open ${host(url)} in a new tab`}
+                  {...fileProps}
+                  aria-label={isFile ? `Download ${fileName}` : `Open ${host(url)} in a new tab`}
                   className="group/site block overflow-hidden rounded-[1.4rem] border border-border bg-card shadow-[0_18px_40px_-18px_rgb(0_0_0/0.35)] outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 >
                   <div className="flex h-9 items-center gap-2 border-b border-border bg-muted/60 px-3">
@@ -102,7 +107,7 @@ export function Detail({ item, list, saved, onToggle, onMove, onClose, onCopy, r
                   <div className="relative overflow-hidden">
                     <img src={`./${item.image}`} alt={`Preview of ${item.name}`} width={640} height={336} className="aspect-[40/21] w-full object-cover transition-transform duration-500 ease-out group-hover/site:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover/site:scale-100" />
                     <span aria-hidden className="glass-chip absolute right-3 bottom-3 flex h-8 items-center gap-1 rounded-full pr-2.5 pl-3 text-[13px] font-medium shadow-sm transition-[opacity,translate] duration-300 motion-reduce:transition-none sm:translate-y-1 sm:opacity-0 sm:group-hover/site:translate-y-0 sm:group-hover/site:opacity-100 sm:group-focus-visible/site:translate-y-0 sm:group-focus-visible/site:opacity-100">
-                      {toRepo ? 'Open repo' : 'Open site'} <ArrowUpRight className="size-3.5" />
+                      {isFile ? 'Download ZIP' : toRepo ? 'Open repo' : 'Open site'} {isFile ? <Download className="size-3.5" /> : <ArrowUpRight className="size-3.5" />}
                     </span>
                   </div>
                 </a>
@@ -226,7 +231,7 @@ export function Detail({ item, list, saved, onToggle, onMove, onClose, onCopy, r
                     <li className="-mx-3 flex min-h-11 items-center gap-3 px-3 text-sm">
                       <Telescope className="size-4 shrink-0 text-muted-foreground" />
                       <span className="shrink-0">Source</span>
-                      <span className="ml-auto truncate text-xs text-muted-foreground">Scout research</span>
+                      <span className="ml-auto truncate text-xs text-muted-foreground">{isFile ? 'User-uploaded ZIP' : item.source === 'User link' ? 'User link · verified by Scout' : 'Scout research'}</span>
                     </li>
                   )}
                   <li>
@@ -244,12 +249,15 @@ export function Detail({ item, list, saved, onToggle, onMove, onClose, onCopy, r
             <div className="flex shrink-0 items-center gap-2 border-t border-border p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:p-4">
               <a
                 href={url}
-                target="_blank"
-                rel="noreferrer"
+                {...fileProps}
                 className="group/cta flex h-12 min-w-0 flex-1 items-center justify-center gap-2 rounded-full bg-brand px-5 text-[15px] font-semibold text-brand-foreground shadow-[0_8px_24px_-10px_var(--brand)] outline-none transition-[filter,scale] hover:brightness-110 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 active:scale-[0.98] motion-reduce:active:scale-100"
               >
-                <span className="truncate">{toRepo ? 'Open on GitHub' : <>Visit<span className="max-sm:hidden"> {host(url)}</span><span className="sm:hidden"> site</span></>}</span>
-                <ArrowUpRight className="size-[18px] shrink-0 transition-transform group-hover/cta:translate-x-0.5 group-hover/cta:-translate-y-0.5 motion-reduce:transition-none" />
+                <span className="truncate">{isFile ? 'Download skill ZIP' : toRepo ? 'Open on GitHub' : <>Visit<span className="max-sm:hidden"> {host(url)}</span><span className="sm:hidden"> site</span></>}</span>
+                {isFile ? (
+                  <Download className="size-[18px] shrink-0 transition-transform group-hover/cta:translate-y-0.5 motion-reduce:transition-none" />
+                ) : (
+                  <ArrowUpRight className="size-[18px] shrink-0 transition-transform group-hover/cta:translate-x-0.5 group-hover/cta:-translate-y-0.5 motion-reduce:transition-none" />
+                )}
               </a>
               <button type="button" className={`${quiet} ${isSaved ? 'border-transparent !bg-brand/12 !text-brand' : ''}`} aria-pressed={isSaved} aria-label={isSaved ? 'Bookmarked' : 'Bookmark'} title={isSaved ? 'Remove from shortlist (B)' : 'Add to shortlist (B)'} onClick={() => onToggle(item.id)}>
                 <Bookmark fill={isSaved ? 'currentColor' : 'none'} />
@@ -257,7 +265,7 @@ export function Detail({ item, list, saved, onToggle, onMove, onClose, onCopy, r
               <button type="button" className={quiet} aria-label="Copy link" title="Copy a link to this item on Design Shelf" onClick={() => onCopy(itemLink(item.id), 'Link to this item copied')}>
                 <Link2 />
               </button>
-              <button type="button" className={`${quiet} max-[360px]:hidden`} aria-label="Copy website URL" title="Copy website URL" onClick={() => onCopy(url, 'URL copied')}>
+              <button type="button" className={`${quiet} max-[360px]:hidden`} aria-label={isFile ? 'Copy download URL' : 'Copy website URL'} title={isFile ? 'Copy download URL' : 'Copy website URL'} onClick={() => onCopy(isFile ? absUrl(url) : url, 'URL copied')}>
                 <Copy />
               </button>
             </div>

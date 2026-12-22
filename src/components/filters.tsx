@@ -1,6 +1,6 @@
 import { Check } from 'lucide-react'
 import { Switch } from '@/components/liquid-glass/controls/Switch'
-import { allReels, items, SCOUT, scoutCount, LICENSE_LABEL, matches, TIER_LABEL, TYPE_LABEL, type Filters, type Item } from '@/lib/catalog'
+import { allReels, items, SCOUT, scoutCount, USER_LINK, userLinkCount, LICENSE_LABEL, matches, TIER_LABEL, TYPE_LABEL, type Filters, type Item } from '@/lib/catalog'
 
 type Facet = 'type' | 'tier' | 'license' | 'reel'
 
@@ -39,7 +39,7 @@ export function FilterPanel({ filters, onChange, terms, saved, dark }: Props) {
                 <span className="grid size-4 shrink-0 place-items-center rounded-[5px] border border-input bg-card transition-colors group-hover:border-muted-foreground peer-checked:border-brand peer-checked:bg-brand peer-focus-visible:ring-2 peer-focus-visible:ring-ring peer-focus-visible:ring-offset-2 peer-focus-visible:ring-offset-background">
                   {on && <Check className="size-3 text-brand-foreground" strokeWidth={3} />}
                 </span>
-                <span className={`min-w-0 flex-1 truncate ${mono && label !== 'Scout research' ? 'font-mono text-xs' : ''}`}>{label}</span>
+                <span className={`min-w-0 flex-1 truncate ${mono && label !== SCOUT && label !== USER_LINK ? 'font-mono text-xs' : ''}`}>{label}</span>
                 <span className="text-xs text-muted-foreground tabular-nums">{n}</span>
               </label>
             )
@@ -66,7 +66,7 @@ export function FilterPanel({ filters, onChange, terms, saved, dark }: Props) {
       {group('Type', 'type', present(TYPE_LABEL, (k) => items.some((i) => i.type === k)).sort((a, b) => count(items, 'type', b[0]) - count(items, 'type', a[0])))}
       {group('Pricing', 'tier', present(TIER_LABEL, (k) => items.some((i) => i.tier === k)))}
       {group('License', 'license', present(LICENSE_LABEL, (k) => items.some((i) => i.licenseGroup === k)))}
-      {group('Source', 'reel', [...allReels.map(([id]) => [id, id] as [string, string]), ...(scoutCount ? [[SCOUT, SCOUT] as [string, string]] : [])], true)}
+      {group('Source', 'reel', [...allReels.map(([id]) => [id, id] as [string, string]), ...(scoutCount ? [[SCOUT, SCOUT] as [string, string]] : []), ...(userLinkCount ? [[USER_LINK, USER_LINK] as [string, string]] : [])], true)}
     </div>
   )
 }

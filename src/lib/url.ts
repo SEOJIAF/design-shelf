@@ -1,9 +1,10 @@
 // The page's state in its address, so a filtered view, a stack, an item or a shortlist can be shared.
 // Query: ?q=&type=&pricing=&license=&source=&stack=   Hash: #item=slug | #shortlist=a,b | #compare=a,b
-import { NO_FILTERS, SCOUT, type Filters } from './catalog'
+import { NO_FILTERS, SCOUT, USER_LINK, type Filters } from './catalog'
 
 export const SITE = 'https://design.oryks.org'
 const SCOUT_PARAM = 'scout'
+const USER_PARAM = 'user'
 const list = (v: string | null) => (v ? v.split(',').map((x) => x.trim()).filter(Boolean) : [])
 
 export function readQuery(search = location.search) {
@@ -13,7 +14,7 @@ export function readQuery(search = location.search) {
     type: list(p.get('type')),
     tier: list(p.get('pricing')),
     license: list(p.get('license')),
-    reel: list(p.get('source')).map((s) => (s === SCOUT_PARAM ? SCOUT : s)),
+    reel: list(p.get('source')).map((s) => (s === SCOUT_PARAM ? SCOUT : s === USER_PARAM ? USER_LINK : s)),
   }
   return { q: p.get('q') ?? '', filters, stack: p.get('stack') }
 }
@@ -24,7 +25,7 @@ export function writeQuery(q: string, f: Filters, stack: string | null) {
   if (f.type.length) p.set('type', f.type.join(','))
   if (f.tier.length) p.set('pricing', f.tier.join(','))
   if (f.license.length) p.set('license', f.license.join(','))
-  if (f.reel.length) p.set('source', f.reel.map((r) => (r === SCOUT ? SCOUT_PARAM : r)).join(','))
+  if (f.reel.length) p.set('source', f.reel.map((r) => (r === SCOUT ? SCOUT_PARAM : r === USER_LINK ? USER_PARAM : r)).join(','))
   if (stack) p.set('stack', stack)
   const qs = p.toString().replace(/%2C/g, ',')
   const next = `${location.pathname}${qs ? `?${qs}` : ''}${location.hash}`

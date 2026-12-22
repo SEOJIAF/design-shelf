@@ -44,6 +44,7 @@ const MATURITY: Record<string, string> = {
   established: 'widely used and stable; safe default',
   growing: 'actively developed with real adoption; check the changelog',
   early: 'new or small; pin versions and expect change',
+  experimental: 'days old, no releases or license yet; study it, do not depend on it',
 }
 
 export function agentFiles(dataPath: string, stacksPath: string) {
@@ -57,11 +58,11 @@ export function agentFiles(dataPath: string, stacksPath: string) {
     const licenseGroup = licenseOf(it.license)
     const reels = it.source_reel_urls.map(reelId)
     const source = it.source ?? (reels.length ? 'Instagram reel' : 'Scout research')
-    const tags = [it.type, tier, licenseGroup, it.maturity, ...(it.repo_url?.includes('github.com') ? ['github'] : []), ...(it.preferred_stack ? ['preferred-stack'] : []), source === 'Scout research' ? 'scout-research' : 'reel']
+    const tags = [it.type, tier, licenseGroup, it.maturity, ...(it.repo_url?.includes('github.com') ? ['github'] : []), ...(it.preferred_stack ? ['preferred-stack'] : []), source === 'Scout research' ? 'scout-research' : source === 'User link' ? 'user-link' : 'reel']
     return {
       slug: it.slug,
       name: it.name,
-      url: it.site_url ?? it.repo_url,
+      url: (it.site_url ?? it.repo_url)?.replace(/^\.\//, `${SITE}/`) ?? null,
       repo: it.repo_url,
       type: it.type,
       typeLabel: TYPE_LABEL[it.type] ?? it.type,
@@ -128,7 +129,7 @@ export function agentFiles(dataPath: string, stacksPath: string) {
       stars: `GitHub stars as of ${updated}; null when there is no public repo`,
       caveats: 'the catch: setup traps, limits, license or pricing gotchas. Apply them in code',
       preferredStack: "true when it fits the shelf owner's React, Tailwind and shadcn/ui stack",
-      source: 'Instagram reel (reels lists the reel ids) or Scout research',
+      source: 'Instagram reel (reels lists the reel ids), Scout research, or User link (submitted by the owner, verified by Scout)',
       added: 'date the entry joined the shelf',
     },
     types: Object.fromEntries(types.map((t) => [t, TYPE_LABEL[t] ?? t])),
@@ -164,7 +165,7 @@ export function agentFiles(dataPath: string, stacksPath: string) {
 - **Maturity:** ${e.maturity} (${MATURITY[e.maturity]})
 - **Pricing:** ${e.tier}: ${e.pricing}
 - **License:** ${e.license ?? 'not specified'} (${LICENSE_NOTE[e.licenseGroup]})
-${e.stars != null ? `- **GitHub stars:** ${e.stars.toLocaleString('en-US')} (as of ${updated})\n` : ''}- **Website:** ${e.url}
+${e.stars != null ? `- **GitHub stars:** ${e.stars.toLocaleString('en-US')} (as of ${updated})\n` : ''}- **${/\.zip$/i.test(e.url ?? '') ? 'Download' : 'Website'}:** ${e.url}
 ${e.repo ? `- **Repository:** ${e.repo}\n` : ''}- **Added:** ${e.added} · **Source:** ${e.source}${e.reels.length ? ` (reel ${e.reels.join(', ')})` : ''}
 
 ## Install
@@ -198,7 +199,7 @@ From The Design Shelf (${SITE}/#item=${e.slug}). Full catalog: ${files.catalog}
 3. Keep entries whose \`use_when\` fits the job; drop ones whose \`avoid_when\` matches it. Check \`alternatives\` before settling.
 4. Respect pricing: prefer \`tier: "free"\`, then \`"freemium"\`; only suggest \`"paid"\` when the person accepts paying, and quote the price from \`pricing\`.
 5. Respect licensing: \`licenseGroup: "permissive"\` is safe for commercial work. Flag \`open-core\`, \`conditions\`, \`proprietary\` and \`unclear\` before using code or assets from them.
-6. Prefer \`maturity: "established"\` for production; flag \`"early"\` picks and pin their versions.
+6. Prefer \`maturity: "established"\` for production; flag \`"early"\` picks and pin their versions; treat \`"experimental"\` as study-only.
 7. Read \`caveats\` and apply them in the code you write; use \`install\` verbatim when present.
 8. Break ties with \`preferredStack\` (React, Tailwind, shadcn/ui), then the project's existing stack, then \`stars\`.
 9. Recommend one pick and one runner-up, each with its url, pricing, license and the caveat that matters. Link the item page (\`items/<slug>.md\`) and say the data was checked on ${updated}.`
@@ -244,7 +245,7 @@ A curated catalog of ${count} frontend tools at ${SITE}, checked on ${updated}. 
 4. Keep entries whose \`use_when\` fits and drop those whose \`avoid_when\` matches; look at \`alternatives\` before settling.
 5. Respect pricing: prefer \`tier\` free, then freemium. Suggest paid tools only when the person accepts paying, and quote the price.
 6. Respect licensing: \`licenseGroup\` permissive is safe for commercial work. Name the license and its catch for open-core, conditions, proprietary or unclear entries before using their code or assets.
-7. Prefer \`maturity\` established for production work; flag early picks and pin their versions.
+7. Prefer \`maturity\` established for production work; flag early picks and pin their versions; treat experimental entries as study-only.
 8. Read \`caveats\` and follow them in the code you write; run \`install\` as given.
 9. Break ties with \`preferredStack\` (React, Tailwind, shadcn/ui), then the project's existing stack, then \`stars\`.
 10. Give one pick and one runner-up, each with its url, pricing, license and the caveat that matters, link its card (${SITE}/items/<slug>.md), and say the catalog was checked on ${updated}.

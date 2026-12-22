@@ -13,7 +13,7 @@ import { GlassToaster, toast } from '@/components/liquid-glass/glass-toast'
 import { Grid, TableView } from '@/components/results'
 import { Button } from '@/components/ui/button'
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet'
-import { allReels, bySlug, checkedOn, SCOUT, scoutCount, stacks, compare, items, LICENSE_SHORT, matches, NO_FILTERS, SORTS, TIER_LABEL, toMarkdown, TYPE_LABEL, type Filters, type SortKey } from '@/lib/catalog'
+import { allReels, bySlug, checkedOn, SCOUT, scoutCount, USER_LINK, userLinkCount, stacks, compare, items, LICENSE_SHORT, matches, NO_FILTERS, SORTS, TIER_LABEL, toMarkdown, TYPE_LABEL, type Filters, type SortKey } from '@/lib/catalog'
 import { copyText, useMedia, useStored } from '@/lib/hooks'
 import { pageUrl, readHash, readQuery, shortlistLink, writeHash, writeQuery } from '@/lib/url'
 
@@ -155,7 +155,7 @@ export default function App() {
     ...filters.type.map((v) => ['type', v, TYPE_LABEL[v]] as const),
     ...filters.tier.map((v) => ['tier', v, TIER_LABEL[v as keyof typeof TIER_LABEL]] as const),
     ...filters.license.map((v) => ['license', v, LICENSE_SHORT[v as keyof typeof LICENSE_SHORT]] as const),
-    ...filters.reel.map((v) => ['reel', v, v === SCOUT ? SCOUT : `Reel ${v}`] as const),
+    ...filters.reel.map((v) => ['reel', v, v === SCOUT || v === USER_LINK ? v : `Reel ${v}`] as const),
     ...(filters.saved ? [['saved', '', 'Bookmarked'] as const] : []),
     ...(filters.preferred ? [['preferred', '', 'Preferred stack'] as const] : []),
     ...(filters.repo ? [['repo', '', 'Has GitHub repo'] as const] : []),
@@ -194,7 +194,7 @@ export default function App() {
       <header className="mx-auto max-w-[96rem] px-4 pt-44 sm:px-6 sm:pt-64">
         <h1 className="text-4xl leading-none font-semibold tracking-[-0.035em] sm:text-6xl">Design Shelf</h1>
         <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-muted-foreground text-pretty sm:text-base">
-          {items.length} UI libraries, agent skills, tools and references from {allReels.length} saved reels{scoutCount ? ' and Scout research' : ''}, with the catch for each one. Checked {checkedOn}
+          {items.length} UI libraries, agent skills, tools and references from {allReels.length} saved reels{scoutCount ? `${userLinkCount ? ',' : ' and'} Scout research` : ''}{userLinkCount ? ` and ${userLinkCount === 1 ? 'a user link' : 'user links'}` : ''}, with the catch for each one. Checked {checkedOn}
         </p>
         {agentTip && <AgentSkillPill onOpen={() => setAgentOpen(true)} onDismiss={() => setAgentTip(false)} />}
         <StacksRow active={stack?.id ?? null} onPick={pickStack} />

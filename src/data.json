@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-22T08:30:00+01:00",
-  "note": "Complete deduplicated catalog of ALL repos, skills, UI libraries, shader/VFX/motion libraries, MCP servers, tools, and reference sites across ALL 13 saved reels plus 16 entries from Scout research in main.reels (including DhNirg5qY40 and DhK22nRMFRY). Note: exprmntl/orb-ui, dickwu/apple-design-skill, and naplesblue/apple-design-skill are included as verified disambiguation/alternative entries flagged during research.",
+  "note": "Complete deduplicated catalog of ALL repos, skills, UI libraries, shader/VFX/motion libraries, MCP servers, tools, and reference sites across ALL 13 saved reels plus 16 entries from Scout research plus 2 user submissions (Open UI link, Atlas Stripe Motion uploaded skill ZIP) in main.reels (including DhNirg5qY40 and DhK22nRMFRY). Note: exprmntl/orb-ui, dickwu/apple-design-skill, and naplesblue/apple-design-skill are included as verified disambiguation/alternative entries flagged during research.",
   "saved_reels_included": [
     "https://www.instagram.com/reel/DhK22nRMFRY/",
     "https://www.instagram.com/reel/DhNirg5qY40/",
@@ -17,7 +17,7 @@
     "https://www.instagram.com/reel/DgDL0qsR_uD/"
   ],
   "pending_reels_not_yet_in_db": [],
-  "total_items": 91,
+  "total_items": 93,
   "items": [
     {
       "name": "Taste Skill (Leonxlnx/taste-skill)",
@@ -2513,6 +2513,60 @@
       "alternatives": [
         "ui-skills",
         "jakubkrehel-skills"
+      ],
+      "added": "2026-12-22"
+    },
+    {
+      "name": "Open UI",
+      "type": "reference",
+      "repo_url": "https://github.com/21ar/open-ui",
+      "site_url": "https://openui.ar9999.chatgpt.site/",
+      "license": "None (no LICENSE file; all rights reserved by default)",
+      "pricing": "free — public GitHub repo and site, no license file",
+      "stars": 1036,
+      "description": "AI-ready reference archive of 2,711 UI interaction recordings from 500+ apps (shots, motion, 169 SwiftUI snippets, 99 app sites, 67 storyboards) with MP4 clips and DESIGN.md guides (AI.md + guides/index.json).",
+      "caveats": "No license. Contains third-party commercial app recordings and icons (ChatGPT, Instagram, Spotify, Apple, Linear, etc.). tools/README.md says a corner mark was painted out without naming the original source. Hosted on openui.ar9999.chatgpt.site, which is likely temporary. A full clone is huge (~19,604 objects, 2160px MP4s), so use a sparse checkout. Keyframes use a 96×96 grid and a few IDs are missing. Repo created 21 Dec 2026, 6 commits, 0 releases; verified by Scout research on 22 Dec 2026.",
+      "source_reel_urls": [],
+      "preferred_stack": false,
+      "image": "assets/open-ui.webp",
+      "source": "User link",
+      "slug": "open-ui",
+      "framework": "Agnostic (SwiftUI snippets)",
+      "maturity": "experimental",
+      "use_when": "Studying mobile/app micro-interactions (onboarding, carousels, sheet morphs, drag gestures) or giving AI agents visual motion context via AI.md.",
+      "avoid_when": "Looking for React/Tailwind components, an npm package, or MIT/Apache assets safe to redistribute commercially.",
+      "install": "git clone --depth 1 --filter=blob:none --sparse https://github.com/21ar/open-ui.git",
+      "alternatives": [
+        "mobbin",
+        "60fps",
+        "refero-styles"
+      ],
+      "added": "2026-12-22"
+    },
+    {
+      "name": "Atlas Stripe Motion",
+      "type": "skill",
+      "repo_url": null,
+      "site_url": "./downloads/atlas-stripe-motion.zip",
+      "license": "Proprietary / Unclear (bundled Three.js r187 MIT; Inter SIL OFL 1.1)",
+      "pricing": "free — user-uploaded skill ZIP (no paywall)",
+      "stars": null,
+      "description": "Editable 12.5s animated product-launch commercial skill (Afterhours concert ticket example) with Three.js WebGL2 motion, kinetic type, simulated checkout, sellout sweep, 125 BPM audio, offline HTML builder, and MP4 renderer.",
+      "caveats": "User-uploaded ZIP with no separate license for the Atlas animation/score (keep three-license.txt and inter-license.txt when redistributing); Stripe wordmark belongs to Stripe and is illustrative only; ticket sales/checkout are simulated; MP4 export requires Node 22.13+, Chrome/Chromium WebGL2, and FFmpeg.",
+      "source_reel_urls": [],
+      "preferred_stack": false,
+      "image": "assets/atlas-stripe-motion.webp",
+      "source": "User link",
+      "slug": "atlas-stripe-motion",
+      "framework": "Agent skill (Three.js, Python 3, Puppeteer/FFmpeg)",
+      "maturity": "early",
+      "use_when": "Building or remixing a short 12.5s animated product launch video, kinetic typography film, or animated checkout/sellout sequence with offline HTML and MP4 export.",
+      "avoid_when": "Looking for React UI components, real payment processing, or MIT-licensed commercial brand assets (Stripe wordmark is illustrative only).",
+      "install": "unzip atlas-stripe-motion.zip && python3 atlas-stripe-motion/scripts/build.py --out film.html",
+      "alternatives": [
+        "charles-skills-charles-ux-animation",
+        "gsap",
+        "motionsites"
       ],
       "added": "2026-12-22"
     }

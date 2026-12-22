@@ -32,10 +32,11 @@ export const LICENSE_SHORT: Record<LicenseGroup, string> = {
 }
 
 export const SCOUT = 'Scout research'
+export const USER_LINK = 'User link'
 export const reelId = (url: string) => url.replace(/\/+$/, '').split('/').pop()!
 
 export const items: Item[] = raw.items.map((it) => {
-  const reels = it.source_reel_urls.length ? it.source_reel_urls.map(reelId) : [SCOUT]
+  const reels = it.source_reel_urls.length ? it.source_reel_urls.map(reelId) : [it.source === USER_LINK ? USER_LINK : SCOUT]
   return {
     ...it,
     id: it.image.replace(/^assets\/|\.webp$/g, ''),
@@ -50,8 +51,9 @@ export const items: Item[] = raw.items.map((it) => {
 export const bySlug = new Map(items.map((i) => [i.id, i]))
 export type Stack = Omit<(typeof stackData)[number], 'items'> & { items: (Item & { role: string; why: string })[] }
 export const stacks: Stack[] = stackData.map((s) => ({ ...s, items: s.items.map((x) => ({ ...bySlug.get(x.slug)!, role: x.role, why: x.why })) }))
-export const MATURITY_LABEL: Record<string, string> = { established: 'Established', growing: 'Growing', early: 'Early' }
+export const MATURITY_LABEL: Record<string, string> = { established: 'Established', growing: 'Growing', early: 'Early', experimental: 'Experimental' }
 export const scoutCount = items.filter((i) => i.reels.includes(SCOUT)).length
+export const userLinkCount = items.filter((i) => i.reels.includes(USER_LINK)).length
 export const allReels = [...new Map(items.flatMap((i) => i.source_reel_urls.map((u) => [reelId(u), u] as const))).entries()]
 export const checkedOn = new Date(raw.generated_at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
 
@@ -102,7 +104,8 @@ export function matches(i: Item, f: Filters, terms: string[], saved: Set<string>
 export const toMarkdown = (list: Item[]) =>
   `# Design shortlist\n\n${list
     .map((i) => {
-      const url = i.site_url || i.repo_url
+      const raw = i.site_url || i.repo_url || ''
+      const url = /^\.?\//.test(raw) && typeof location !== 'undefined' ? new URL(raw, location.href).href : raw
       return `- [${i.name.replace(/[[\]]/g, '')}](${url}) · ${TYPE_LABEL[i.type]} · ${TIER_LABEL[i.tier]} · ${i.license ?? 'license unspecified'}${i.stars ? ` · ★ ${stars(i.stars)}` : ''}\n  ${i.description}${i.caveats ? `\n  - Gotcha: ${i.caveats}` : ''}`
     })
     .join('\n')}\n`
