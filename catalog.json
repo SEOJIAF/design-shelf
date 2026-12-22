@@ -3,7 +3,7 @@
   "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, design references and agent design skills, each with pricing, license, caveats and when to use it.",
   "siteUrl": "https://design.oryks.org",
   "updated": "2026-12-22",
-  "count": 91,
+  "count": 93,
   "schemaVersion": 2,
   "files": {
     "catalog": "https://design.oryks.org/catalog.json",
@@ -19,7 +19,8 @@
     "maturity": {
       "established": "widely used and stable; safe default",
       "growing": "actively developed with real adoption; check the changelog",
-      "early": "new or small; pin versions and expect change"
+      "early": "new or small; pin versions and expect change",
+      "experimental": "days old, no releases or license yet; study it, do not depend on it"
     },
     "tier": "free | freemium | paid | unlisted, from pricing",
     "licenseGroup": {
@@ -36,7 +37,7 @@
     "stars": "GitHub stars as of 2026-12-22; null when there is no public repo",
     "caveats": "the catch: setup traps, limits, license or pricing gotchas. Apply them in code",
     "preferredStack": "true when it fits the shelf owner's React, Tailwind and shadcn/ui stack",
-    "source": "Instagram reel (reels lists the reel ids) or Scout research",
+    "source": "Instagram reel (reels lists the reel ids), Scout research, or User link (submitted by the owner, verified by Scout)",
     "added": "date the entry joined the shelf"
   },
   "types": {
@@ -3958,6 +3959,87 @@
       "image": "https://design.oryks.org/assets/ibelick-skills.webp",
       "page": "https://design.oryks.org/#item=ibelick-skills",
       "markdown": "https://design.oryks.org/items/ibelick-skills.md"
+    },
+    {
+      "slug": "open-ui",
+      "name": "Open UI",
+      "url": "https://openui.ar9999.chatgpt.site/",
+      "repo": "https://github.com/21ar/open-ui",
+      "type": "reference",
+      "typeLabel": "Reference",
+      "framework": "Agnostic (SwiftUI snippets)",
+      "maturity": "experimental",
+      "pricing": "free — public GitHub repo and site, no license file",
+      "tier": "free",
+      "license": "None (no LICENSE file; all rights reserved by default)",
+      "licenseGroup": "unclear",
+      "stars": 1036,
+      "install": "git clone --depth 1 --filter=blob:none --sparse https://github.com/21ar/open-ui.git",
+      "use_when": "Studying mobile/app micro-interactions (onboarding, carousels, sheet morphs, drag gestures) or giving AI agents visual motion context via AI.md.",
+      "avoid_when": "Looking for React/Tailwind components, an npm package, or MIT/Apache assets safe to redistribute commercially.",
+      "alternatives": [
+        "mobbin",
+        "60fps",
+        "refero-styles"
+      ],
+      "tags": [
+        "reference",
+        "free",
+        "unclear",
+        "experimental",
+        "github",
+        "user-link"
+      ],
+      "description": "AI-ready reference archive of 2,711 UI interaction recordings from 500+ apps (shots, motion, 169 SwiftUI snippets, 99 app sites, 67 storyboards) with MP4 clips and DESIGN.md guides (AI.md + guides/index.json).",
+      "caveats": "No license. Contains third-party commercial app recordings and icons (ChatGPT, Instagram, Spotify, Apple, Linear, etc.). tools/README.md says a corner mark was painted out without naming the original source. Hosted on openui.ar9999.chatgpt.site, which is likely temporary. A full clone is huge (~19,604 objects, 2160px MP4s), so use a sparse checkout. Keyframes use a 96×96 grid and a few IDs are missing. Repo created 21 Dec 2026, 6 commits, 0 releases; verified by Scout research on 22 Dec 2026.",
+      "preferredStack": false,
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/open-ui.webp",
+      "page": "https://design.oryks.org/#item=open-ui",
+      "markdown": "https://design.oryks.org/items/open-ui.md"
+    },
+    {
+      "slug": "atlas-stripe-motion",
+      "name": "Atlas Stripe Motion",
+      "url": "https://design.oryks.org/downloads/atlas-stripe-motion.zip",
+      "repo": null,
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skill (Three.js, Python 3, Puppeteer/FFmpeg)",
+      "maturity": "early",
+      "pricing": "free — user-uploaded skill ZIP (no paywall)",
+      "tier": "free",
+      "license": "Proprietary / Unclear (bundled Three.js r187 MIT; Inter SIL OFL 1.1)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": "unzip atlas-stripe-motion.zip && python3 atlas-stripe-motion/scripts/build.py --out film.html",
+      "use_when": "Building or remixing a short 12.5s animated product launch video, kinetic typography film, or animated checkout/sellout sequence with offline HTML and MP4 export.",
+      "avoid_when": "Looking for React UI components, real payment processing, or MIT-licensed commercial brand assets (Stripe wordmark is illustrative only).",
+      "alternatives": [
+        "charles-skills-charles-ux-animation",
+        "gsap",
+        "motionsites"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "proprietary",
+        "early",
+        "user-link"
+      ],
+      "description": "Editable 12.5s animated product-launch commercial skill (Afterhours concert ticket example) with Three.js WebGL2 motion, kinetic type, simulated checkout, sellout sweep, 125 BPM audio, offline HTML builder, and MP4 renderer.",
+      "caveats": "User-uploaded ZIP with no separate license for the Atlas animation/score (keep three-license.txt and inter-license.txt when redistributing); Stripe wordmark belongs to Stripe and is illustrative only; ticket sales/checkout are simulated; MP4 export requires Node 22.13+, Chrome/Chromium WebGL2, and FFmpeg.",
+      "preferredStack": false,
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-22",
+      "image": "https://design.oryks.org/assets/atlas-stripe-motion.webp",
+      "page": "https://design.oryks.org/#item=atlas-stripe-motion",
+      "markdown": "https://design.oryks.org/items/atlas-stripe-motion.md"
     }
   ]
 }

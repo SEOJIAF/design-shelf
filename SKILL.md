@@ -1,11 +1,11 @@
 ---
 name: design-shelf
-description: Use when choosing a UI library, component kit, motion or animation library, icon set, shader, WebGL or 3D library, chart library, design tokens, design reference site or agent design skill for a frontend task, or a whole stack for a landing page, dashboard, 3D hero, design system, AI app UI or agent design review. Looks the job up in The Design Shelf, a checked catalog of 91 entries with pricing, license, caveats and when to use each, and picks the best fit.
+description: Use when choosing a UI library, component kit, motion or animation library, icon set, shader, WebGL or 3D library, chart library, design tokens, design reference site or agent design skill for a frontend task, or a whole stack for a landing page, dashboard, 3D hero, design system, AI app UI or agent design review. Looks the job up in The Design Shelf, a checked catalog of 93 entries with pricing, license, caveats and when to use each, and picks the best fit.
 ---
 
 # The Design Shelf
 
-A curated catalog of 91 frontend tools at https://design.oryks.org, checked on 2026-12-22. Every entry has its pricing, license, maturity, install command, when to use it, when not to, and the catch.
+A curated catalog of 93 frontend tools at https://design.oryks.org, checked on 2026-12-22. Every entry has its pricing, license, maturity, install command, when to use it, when not to, and the catch.
 
 ## Rules
 
@@ -15,7 +15,7 @@ A curated catalog of 91 frontend tools at https://design.oryks.org, checked on 2
 4. Keep entries whose `use_when` fits and drop those whose `avoid_when` matches; look at `alternatives` before settling.
 5. Respect pricing: prefer `tier` free, then freemium. Suggest paid tools only when the person accepts paying, and quote the price.
 6. Respect licensing: `licenseGroup` permissive is safe for commercial work. Name the license and its catch for open-core, conditions, proprietary or unclear entries before using their code or assets.
-7. Prefer `maturity` established for production work; flag early picks and pin their versions.
+7. Prefer `maturity` established for production work; flag early picks and pin their versions; treat experimental entries as study-only.
 8. Read `caveats` and follow them in the code you write; run `install` as given.
 9. Break ties with `preferredStack` (React, Tailwind, shadcn/ui), then the project's existing stack, then `stars`.
 10. Give one pick and one runner-up, each with its url, pricing, license and the caveat that matters, link its card (https://design.oryks.org/items/<slug>.md), and say the catalog was checked on 2026-12-22.
@@ -125,3 +125,5 @@ A curated catalog of 91 frontend tools at https://design.oryks.org, checked on 2
 | interface-design | Agent skill | Agent skill (Claude Code, Codex, Cursor) | free | MIT | growing |
 | ui-skills | Tool | CLI and MCP server (Node.js 22.19+) | free | MIT | growing |
 | ibelick-skills | Agent skill | Agent skill (Claude Code, Codex, Cursor) | free | MIT | growing |
+| open-ui | Reference | Agnostic (SwiftUI snippets) | free | None (no LICENSE file; all rights reserved by default) | experimental |
+| atlas-stripe-motion | Agent skill | Agent skill (Three.js, Python 3, Puppeteer/FFmpeg) | free | Proprietary / Unclear (bundled Three.js r187 MIT; Inter SIL OFL 1.1) | early |
