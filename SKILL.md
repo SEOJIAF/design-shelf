@@ -1,11 +1,11 @@
 ---
 name: design-shelf
-description: Use when choosing a UI library, component kit, motion or animation library, icon set, shader, WebGL or 3D library, chart library, design tokens, design reference site or agent design skill for a frontend task, or a whole stack for a landing page, dashboard, 3D hero, design system, AI app UI or agent design review. Looks the job up in The Design Shelf, a checked catalog of 99 entries with pricing, license, caveats and when to use each, and picks the best fit.
+description: Use when choosing a UI library, component kit, motion or animation library, icon set, shader, WebGL or 3D library, chart library, design tokens, design reference site or agent design skill for a frontend task, or a whole stack for a landing page, dashboard, 3D hero, design system, AI app UI or agent design review. Looks the job up in The Design Shelf, a checked catalog of 114 entries with pricing, license, caveats and when to use each, and picks the best fit.
 ---
 
 # The Design Shelf
 
-A curated catalog of 99 frontend tools at https://design.oryks.org, checked on 2026-12-22. Every entry has its pricing, license, maturity, install command, when to use it, when not to, and the catch.
+A curated catalog of 114 frontend tools at https://design.oryks.org, checked on 2026-12-23. Every entry has its pricing, license, maturity, install command, when to use it, when not to, and the catch.
 
 ## Rules
 
@@ -18,7 +18,7 @@ A curated catalog of 99 frontend tools at https://design.oryks.org, checked on 2
 7. Prefer `maturity` established for production work; flag early picks and pin their versions; treat experimental entries as study-only.
 8. Read `caveats` and follow them in the code you write; run `install` as given.
 9. Break ties with `preferredStack` (React, Tailwind, shadcn/ui), then the project's existing stack, then `stars`.
-10. Give one pick and one runner-up, each with its url, pricing, license and the caveat that matters, link its card (https://design.oryks.org/items/<slug>.md), and say the catalog was checked on 2026-12-22.
+10. Give one pick and one runner-up, each with its url, pricing, license and the caveat that matters, link its card (https://design.oryks.org/items/<slug>.md), and say the catalog was checked on 2026-12-23.
 11. Prefer a tool already in the project over adding a new one that does the same job.
 
 ## Stacks
@@ -133,3 +133,18 @@ A curated catalog of 99 frontend tools at https://design.oryks.org, checked on 2
 | uberdesigner | UI library | Vite + React, HTML/CSS, AI prompts, 26 Figma files | freemium | Proprietary (commercial use on active Pro only; no AI training) | growing |
 | uberdesigner-skills | MCP server | HTTP MCP / Agent skill (Claude Code, Cursor, Codex, Gemini CLI) | free | Apache-2.0 (repo/skills; pulled templates proprietary) | early |
 | uberdesigner-studio | Agent skill | Agent skill (Claude Code, Node.js) | free | AGPL-3.0 | early |
+| htwkr | Reference | Single-file HTML, Three.js, GSAP, GLSL | free | Proprietary | established |
+| twomuch-studio | Reference | Next.js, React Three Fiber, Three.js | free | Proprietary | established |
+| odama-studio | Reference | Next.js, GSAP, Lenis, WebGL | free | Proprietary | established |
+| noomo-labs | Reference | Nuxt / Vue, Three.js, GSAP | free | Proprietary | established |
+| shopify-editions-winter26 | Reference | Custom Shopify stack, Lenis, WebGL | free | Proprietary | established |
+| studio-loop | Reference | Next.js, GSAP, Lenis | free | Proprietary | growing |
+| guillaume-colombel | Reference | Nuxt / Vue, Three.js, GSAP, WebGL | free | Proprietary | growing |
+| studio-k95 | Reference | Nuxt / Vue, Three.js, Lenis, WebGL | free | Proprietary | established |
+| getlayers-ai | UI library | HTML prompts, Next.js 16 (Full Stack) | freemium | Proprietary (commercial license; no resale/scraping) | established |
+| getlayers-plugin | MCP server | Remote HTTP MCP (Claude Code, Cursor, Codex) | freemium | None | early |
+| getlayers-tools | Tool | Browser generators → AI prompts | free | Proprietary (commercial license; no resale/scraping) | growing |
+| spring-text-engine | Motion library | React >=17, TypeScript, @react-spring/web | free | MIT (declared in package.json/npm; no root LICENSE file) | early |
+| next16-claude-starter | Agent skill | Next.js 16, React 19, Tailwind v4, Claude Code | free | Unlicense | growing |
+| ai-design-vault | Agent skill | Agent skill / Obsidian vault (Claude Code, Cursor, AGENTS.md) | free | Unlicense | early |
+| getlayers-figma-plugin | Tool | Figma | freemium | Proprietary (commercial license; no resale) | growing |

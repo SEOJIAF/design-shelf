@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open-source MIT shader study collection
 - **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 2,260 (as of 2026-12-22)
+- **GitHub stars:** 2,260 (as of 2026-12-23)
 - **Website:** https://github.com/gokayfem/glsl-studies
 - **Repository:** https://github.com/gokayfem/glsl-studies
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhNirg5qY40)

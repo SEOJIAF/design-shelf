@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open source
 - **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 1,822 (as of 2026-12-22)
+- **GitHub stars:** 1,822 (as of 2026-12-23)
 - **Website:** https://phosphoricons.com/
 - **Repository:** https://github.com/phosphor-icons/react
 - **Added:** 2026-12-22 · **Source:** Instagram reel (reel DhOZQAsqw8g)

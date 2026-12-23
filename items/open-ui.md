@@ -7,7 +7,7 @@
 - **Maturity:** experimental (days old, no releases or license yet; study it, do not depend on it)
 - **Pricing:** free: free — public GitHub repo and site, no license file
 - **License:** None (no LICENSE file; all rights reserved by default) (no clear license: ask before shipping anything from it)
-- **GitHub stars:** 1,036 (as of 2026-12-22)
+- **GitHub stars:** 1,036 (as of 2026-12-23)
 - **Website:** https://openui.ar9999.chatgpt.site/
 - **Repository:** https://github.com/21ar/open-ui
 - **Added:** 2026-12-22 · **Source:** User link

@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open-source MIT (123 components verified in README)
 - **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 858 (as of 2026-12-22)
+- **GitHub stars:** 858 (as of 2026-12-23)
 - **Website:** https://kevintngo.github.io/looseleaf/
 - **Repository:** https://github.com/kevintngo/looseleaf
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhNirg5qY40)

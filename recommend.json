@@ -2,7 +2,7 @@
   "name": "The Design Shelf: recommended stacks",
   "description": "Static task-to-stack recipes. Pick the task closest to the job, then read each item in catalog.json for install, license and caveats.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "tasks": [
     {
       "task": "landing-page",

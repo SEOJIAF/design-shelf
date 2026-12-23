@@ -2,8 +2,8 @@
   "name": "The Design Shelf",
   "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, design references and agent design skills, each with pricing, license, caveats and when to use it.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-22",
-  "count": 99,
+  "updated": "2026-12-23",
+  "count": 114,
   "schemaVersion": 2,
   "files": {
     "catalog": "https://design.oryks.org/catalog.json",
@@ -34,7 +34,7 @@
     "use_when": "the job it is the right pick for",
     "avoid_when": "when to pick something else",
     "alternatives": "slugs of the closest alternatives in this catalog",
-    "stars": "GitHub stars as of 2026-12-22; null when there is no public repo",
+    "stars": "GitHub stars as of 2026-12-23; null when there is no public repo",
     "caveats": "the catch: setup traps, limits, license or pricing gotchas. Apply them in code",
     "preferredStack": "true when it fits the shelf owner's React, Tailwind and shadcn/ui stack",
     "source": "Instagram reel (reels lists the reel ids), Scout research, or User link (submitted by the owner, verified by Scout)",
@@ -42,12 +42,12 @@
   },
   "types": {
     "ui-library": "UI library",
-    "skill": "Agent skill",
     "reference": "Reference",
+    "skill": "Agent skill",
     "motion-library": "Motion library",
     "tool": "Tool",
-    "shader-library": "Shader library",
     "mcp-server": "MCP server",
+    "shader-library": "Shader library",
     "creative-coding": "Creative coding",
     "utility": "Utility",
     "dataviz-library": "Data viz library",
@@ -4326,6 +4326,658 @@
       "image": "https://design.oryks.org/assets/uberdesigner-studio.webp",
       "page": "https://design.oryks.org/#item=uberdesigner-studio",
       "markdown": "https://design.oryks.org/items/uberdesigner-studio.md"
+    },
+    {
+      "slug": "htwkr",
+      "name": "HTWKR",
+      "url": "https://howtotalktowhitekidsaboutracism.com",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "framework": "Single-file HTML, Three.js, GSAP, GLSL",
+      "maturity": "established",
+      "pricing": "free to browse",
+      "tier": "free",
+      "license": "Proprietary",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": null,
+      "use_when": "You want reference for a narrative, page-turning 2.5D storytelling experience.",
+      "avoid_when": "You need reusable code or a lightweight pattern to copy.",
+      "alternatives": [
+        "noomo-labs",
+        "shopify-editions-winter26"
+      ],
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "established",
+        "reel"
+      ],
+      "description": "Interactive 2.5D digital flip-book guide by Hello Monday/DEPT® helping white families discuss bias and equity with kids.",
+      "caveats": "Monolithic 1.15 MB inline HTML. Archived 2021 campaign.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgXC7sHOYju"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgXC7sHOYju/"
+      ],
+      "added": "2026-12-23",
+      "image": "https://design.oryks.org/assets/htwkr.webp",
+      "page": "https://design.oryks.org/#item=htwkr",
+      "markdown": "https://design.oryks.org/items/htwkr.md"
+    },
+    {
+      "slug": "twomuch-studio",
+      "name": "TWOMUCH.STUDIO",
+      "url": "https://www.twomuch.studio/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "framework": "Next.js, React Three Fiber, Three.js",
+      "maturity": "established",
+      "pricing": "free to browse",
+      "tier": "free",
+      "license": "Proprietary",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": null,
+      "use_when": "You want inspiration for a playful studio portfolio built around 3D object collages.",
+      "avoid_when": "You need a calm, content-first or low-GPU layout.",
+      "alternatives": [
+        "studio-loop",
+        "odama-studio"
+      ],
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "established",
+        "reel"
+      ],
+      "description": "Playful London/Vancouver design studio portfolio with floating 3D object collages.",
+      "caveats": "Shop says \"Coming soon\". A client site won Awwwards SOTD.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgXC7sHOYju"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgXC7sHOYju/"
+      ],
+      "added": "2026-12-23",
+      "image": "https://design.oryks.org/assets/twomuch-studio.webp",
+      "page": "https://design.oryks.org/#item=twomuch-studio",
+      "markdown": "https://design.oryks.org/items/twomuch-studio.md"
+    },
+    {
+      "slug": "odama-studio",
+      "name": "Odama Studio",
+      "url": "https://www.odama.io/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "framework": "Next.js, GSAP, Lenis, WebGL",
+      "maturity": "established",
+      "pricing": "free to browse",
+      "tier": "free",
+      "license": "Proprietary",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": null,
+      "use_when": "You want ideas for letting visitors pick how heavy or quick the experience is (Full/Quick/Machine modes).",
+      "avoid_when": "You need a lightweight reference for low-end devices.",
+      "alternatives": [
+        "twomuch-studio",
+        "studio-k95"
+      ],
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "established",
+        "reel"
+      ],
+      "description": "Indonesian UI/UX agency portfolio with retro 3D console hero and Full/Quick/Machine UX mode switcher.",
+      "caveats": "Heavy WebGL by default.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgXC7sHOYju"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgXC7sHOYju/"
+      ],
+      "added": "2026-12-23",
+      "image": "https://design.oryks.org/assets/odama-studio.webp",
+      "page": "https://design.oryks.org/#item=odama-studio",
+      "markdown": "https://design.oryks.org/items/odama-studio.md"
+    },
+    {
+      "slug": "noomo-labs",
+      "name": "Noomo Labs",
+      "url": "https://labs.noomoagency.com",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "framework": "Nuxt / Vue, Three.js, GSAP",
+      "maturity": "established",
+      "pricing": "free to browse",
+      "tier": "free",
+      "license": "Proprietary",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": null,
+      "use_when": "You want reference for refractive glass materials and showcase-style WebGL experiments.",
+      "avoid_when": "You need production UI patterns or accessible components.",
+      "alternatives": [
+        "guillaume-colombel",
+        "htwkr"
+      ],
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "established",
+        "reel"
+      ],
+      "description": "Interactive WebGL & 3D experiment showcase with refractive glass jellyfish (Awwwards SOTD 2024).",
+      "caveats": "GPU-heavy on low-end mobile.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgXC7sHOYju"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgXC7sHOYju/"
+      ],
+      "added": "2026-12-23",
+      "image": "https://design.oryks.org/assets/noomo-labs.webp",
+      "page": "https://design.oryks.org/#item=noomo-labs",
+      "markdown": "https://design.oryks.org/items/noomo-labs.md"
+    },
+    {
+      "slug": "shopify-editions-winter26",
+      "name": "Shopify Editions | Winter '26",
+      "url": "https://www.shopify.com/editions/winter2026",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "framework": "Custom Shopify stack, Lenis, WebGL",
+      "maturity": "established",
+      "pricing": "free to browse",
+      "tier": "free",
+      "license": "Proprietary",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": null,
+      "use_when": "You are designing a large product-release or changelog microsite with a strong theme.",
+      "avoid_when": "You need a small marketing page or reusable components.",
+      "alternatives": [
+        "noomo-labs",
+        "htwkr"
+      ],
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "established",
+        "reel"
+      ],
+      "description": "Flagship Renaissance-themed release microsite with 150+ AI/commerce updates (Awwwards Site of the Month Feb 2026).",
+      "caveats": "Newer Spring and Fall '26 editions exist.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgXC7sHOYju"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgXC7sHOYju/"
+      ],
+      "added": "2026-12-23",
+      "image": "https://design.oryks.org/assets/shopify-editions-winter26.webp",
+      "page": "https://design.oryks.org/#item=shopify-editions-winter26",
+      "markdown": "https://design.oryks.org/items/shopify-editions-winter26.md"
+    },
+    {
+      "slug": "studio-loop",
+      "name": "Studio Loop",
+      "url": "https://www.studioloop.com.br/",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "framework": "Next.js, GSAP, Lenis",
+      "maturity": "growing",
+      "pricing": "free to browse",
+      "tier": "free",
+      "license": "Proprietary",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": null,
+      "use_when": "You want collage-style motion ideas mixing 3D, video and art for a portfolio.",
+      "avoid_when": "You need structured case-study layouts or reusable code.",
+      "alternatives": [
+        "twomuch-studio",
+        "studio-k95"
+      ],
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "growing",
+        "reel"
+      ],
+      "description": "Brazilian creative studio portfolio blending 3D, video, motion, and floating collage art.",
+      "caveats": "Minimal meta description. Showcase only.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgXC7sHOYju"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgXC7sHOYju/"
+      ],
+      "added": "2026-12-23",
+      "image": "https://design.oryks.org/assets/studio-loop.webp",
+      "page": "https://design.oryks.org/#item=studio-loop",
+      "markdown": "https://design.oryks.org/items/studio-loop.md"
+    },
+    {
+      "slug": "guillaume-colombel",
+      "name": "Guillaume Colombel",
+      "url": "https://guillaumecolombel.fr",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "framework": "Nuxt / Vue, Three.js, GSAP, WebGL",
+      "maturity": "growing",
+      "pricing": "free to browse",
+      "tier": "free",
+      "license": "Proprietary",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": null,
+      "use_when": "You want reference for a creative-developer portfolio with polished WebGL transitions.",
+      "avoid_when": "You need code you can reuse.",
+      "alternatives": [
+        "noomo-labs",
+        "odama-studio"
+      ],
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "growing",
+        "reel"
+      ],
+      "description": "Paris freelance creative developer's 2026 portfolio featuring 01 CLARTÉ (Awwwards SOTD Oct 2026).",
+      "caveats": "Closed source. 01 CLARTÉ lives inside his site.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgXC7sHOYju"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgXC7sHOYju/"
+      ],
+      "added": "2026-12-23",
+      "image": "https://design.oryks.org/assets/guillaume-colombel.webp",
+      "page": "https://design.oryks.org/#item=guillaume-colombel",
+      "markdown": "https://design.oryks.org/items/guillaume-colombel.md"
+    },
+    {
+      "slug": "studio-k95",
+      "name": "Studio K95",
+      "url": "https://k95.it",
+      "repo": null,
+      "type": "reference",
+      "typeLabel": "Reference",
+      "framework": "Nuxt / Vue, Three.js, Lenis, WebGL",
+      "maturity": "established",
+      "pricing": "free to browse",
+      "tier": "free",
+      "license": "Proprietary",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": null,
+      "use_when": "You want ideas for a spatial 3D work grid with a bold single-colour brand.",
+      "avoid_when": "You need a flat, conventional project list.",
+      "alternatives": [
+        "studio-loop",
+        "twomuch-studio"
+      ],
+      "tags": [
+        "reference",
+        "free",
+        "proprietary",
+        "established",
+        "reel"
+      ],
+      "description": "Italian brand/digital studio portfolio with royal-blue 3D spatial work grid.",
+      "caveats": "Opens in Italian by default (IT / EN toggle).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DgXC7sHOYju"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgXC7sHOYju/"
+      ],
+      "added": "2026-12-23",
+      "image": "https://design.oryks.org/assets/studio-k95.webp",
+      "page": "https://design.oryks.org/#item=studio-k95",
+      "markdown": "https://design.oryks.org/items/studio-k95.md"
+    },
+    {
+      "slug": "getlayers-ai",
+      "name": "GetLayers AI",
+      "url": "https://www.getlayers.ai/",
+      "repo": null,
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "HTML prompts, Next.js 16 (Full Stack)",
+      "maturity": "established",
+      "pricing": "freemium — free curated layers; Unlimited $99/yr or $139 life; Unlimited Plus $149/yr or $199 life; Full Stack Lifetime $249",
+      "tier": "freemium",
+      "license": "Proprietary (commercial license; no resale/scraping)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": null,
+      "use_when": "You want ready-made premium sections, 3D scenes and backgrounds to hand to an AI agent as prompts.",
+      "avoid_when": "You need open-source code you can redistribute, or a free component library.",
+      "alternatives": [
+        "getlayers-tools",
+        "react-bits",
+        "shadcn-ui"
+      ],
+      "tags": [
+        "ui-library",
+        "freemium",
+        "proprietary",
+        "established",
+        "reel"
+      ],
+      "description": "Commercial library of web templates, 3D WebGL scenes, motion sections, video backgrounds, and gradients as AI prompts (plus Next.js source on Full Stack).",
+      "caveats": "None of the reel's 11 named micro-interactions have dedicated pages. Studio credits expire in 3 months and are non-refundable. Annual Full Stack plan discontinued.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhLe7ZJpwJT"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhLe7ZJpwJT/"
+      ],
+      "added": "2026-12-23",
+      "image": "https://design.oryks.org/assets/getlayers-ai.webp",
+      "page": "https://design.oryks.org/#item=getlayers-ai",
+      "markdown": "https://design.oryks.org/items/getlayers-ai.md"
+    },
+    {
+      "slug": "getlayers-plugin",
+      "name": "GetLayers MCP & Plugin",
+      "url": "https://www.getlayers.ai/mcp",
+      "repo": "https://github.com/textura-agency/getlayers-plugin",
+      "type": "mcp-server",
+      "typeLabel": "MCP server",
+      "framework": "Remote HTTP MCP (Claude Code, Cursor, Codex)",
+      "maturity": "early",
+      "pricing": "freemium — free plugin repo; remote MCP requires Full Stack Lifetime ($249)",
+      "tier": "freemium",
+      "license": "None",
+      "licenseGroup": "unclear",
+      "stars": 4,
+      "install": "/plugin marketplace add textura-agency/getlayers-plugin",
+      "use_when": "You own GetLayers Full Stack and want your agent to pull its assets directly.",
+      "avoid_when": "You do not have a paid GetLayers plan.",
+      "alternatives": [
+        "figma-mcp-server-guide",
+        "playwright-mcp"
+      ],
+      "tags": [
+        "mcp-server",
+        "freemium",
+        "unclear",
+        "early",
+        "github",
+        "reel"
+      ],
+      "description": "Official Claude Code plugin and remote HTTP MCP server connecting agents to GetLayers assets, tools, Figma matches, and Studio generators.",
+      "caveats": "Manifest and SKILL.md shell only (no local source). Needs OAuth login on a paid plan (401 when signed out).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhLe7ZJpwJT"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhLe7ZJpwJT/"
+      ],
+      "added": "2026-12-23",
+      "image": "https://design.oryks.org/assets/getlayers-plugin.webp",
+      "page": "https://design.oryks.org/#item=getlayers-plugin",
+      "markdown": "https://design.oryks.org/items/getlayers-plugin.md"
+    },
+    {
+      "slug": "getlayers-tools",
+      "name": "GetLayers AI Design Tools",
+      "url": "https://www.getlayers.ai/tools",
+      "repo": null,
+      "type": "tool",
+      "typeLabel": "Tool",
+      "framework": "Browser generators → AI prompts",
+      "maturity": "growing",
+      "pricing": "free",
+      "tier": "free",
+      "license": "Proprietary (commercial license; no resale/scraping)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": null,
+      "use_when": "You want to tune a cursor, shader, dither or text effect visually and hand the result to an agent.",
+      "avoid_when": "You need drop-in component code.",
+      "alternatives": [
+        "getlayers-ai",
+        "paper-shaders",
+        "spring-text-engine"
+      ],
+      "tags": [
+        "tool",
+        "free",
+        "proprietary",
+        "growing",
+        "reel"
+      ],
+      "description": "Suite of 32 free browser-based visual/motion generators (custom cursors, spring text, shaders, ASCII, dither) exporting copyable AI prompts.",
+      "caveats": "Exports prompts, not React or CSS code. /docs still says 13 tools while /tools has 32.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhLe7ZJpwJT"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhLe7ZJpwJT/"
+      ],
+      "added": "2026-12-23",
+      "image": "https://design.oryks.org/assets/getlayers-tools.webp",
+      "page": "https://design.oryks.org/#item=getlayers-tools",
+      "markdown": "https://design.oryks.org/items/getlayers-tools.md"
+    },
+    {
+      "slug": "spring-text-engine",
+      "name": "spring-text-engine",
+      "url": "https://textengine.textura.agency",
+      "repo": "https://github.com/textura-agency/spring-text-engine",
+      "type": "motion-library",
+      "typeLabel": "Motion library",
+      "framework": "React >=17, TypeScript, @react-spring/web",
+      "maturity": "early",
+      "pricing": "free",
+      "tier": "free",
+      "license": "MIT (declared in package.json/npm; no root LICENSE file)",
+      "licenseGroup": "permissive",
+      "stars": 11,
+      "install": "npm install spring-text-engine @react-spring/web",
+      "use_when": "You want spring-driven, scroll-aware letter, word or line text reveals in React.",
+      "avoid_when": "You are not on React, or already use GSAP SplitText or Motion for text.",
+      "alternatives": [
+        "motion",
+        "gsap",
+        "tegaki"
+      ],
+      "tags": [
+        "motion-library",
+        "free",
+        "permissive",
+        "early",
+        "github",
+        "reel"
+      ],
+      "description": "Scroll-aware React component splitting text and inline SVGs into letter/word/line slots driven by @react-spring/web springs.",
+      "caveats": "No standalone LICENSE file. Last pushed Apr 2026 (about 8 months quiet).",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhLe7ZJpwJT"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhLe7ZJpwJT/"
+      ],
+      "added": "2026-12-23",
+      "image": "https://design.oryks.org/assets/spring-text-engine.webp",
+      "page": "https://design.oryks.org/#item=spring-text-engine",
+      "markdown": "https://design.oryks.org/items/spring-text-engine.md"
+    },
+    {
+      "slug": "next16-claude-starter",
+      "name": "next16-claude-starter",
+      "url": "https://github.com/textura-agency/next16-claude-starter",
+      "repo": "https://github.com/textura-agency/next16-claude-starter",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Next.js 16, React 19, Tailwind v4, Claude Code",
+      "maturity": "growing",
+      "pricing": "free",
+      "tier": "free",
+      "license": "Unlicense",
+      "licenseGroup": "unclear",
+      "stars": 165,
+      "install": "git clone https://github.com/textura-agency/next16-claude-starter.git my-project",
+      "use_when": "You start a new Next.js 16 site with Claude Code and want motion, QA and design rules wired from day one.",
+      "avoid_when": "You have a small token budget or an existing app you do not want to restructure.",
+      "alternatives": [
+        "ai-design-vault",
+        "taste-skill-leonxlnx-taste-skill"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "unclear",
+        "growing",
+        "github",
+        "reel"
+      ],
+      "description": "AI-first Next.js 16 + React 19 starter pre-wired with @react-spring/web, spring-text-engine, Lenis, QA probes, Obsidian vault, and Claude Code hooks.",
+      "caveats": "README warns it is token-intensive (recommends Claude Max 5× minimum). Requires Node >=20.19.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhLe7ZJpwJT"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhLe7ZJpwJT/"
+      ],
+      "added": "2026-12-23",
+      "image": "https://design.oryks.org/assets/next16-claude-starter.webp",
+      "page": "https://design.oryks.org/#item=next16-claude-starter",
+      "markdown": "https://design.oryks.org/items/next16-claude-starter.md"
+    },
+    {
+      "slug": "ai-design-vault",
+      "name": "ai-design-vault",
+      "url": "https://github.com/textura-agency/ai-design-vault",
+      "repo": "https://github.com/textura-agency/ai-design-vault",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skill / Obsidian vault (Claude Code, Cursor, AGENTS.md)",
+      "maturity": "early",
+      "pricing": "free",
+      "tier": "free",
+      "license": "Unlicense",
+      "licenseGroup": "unclear",
+      "stars": 48,
+      "install": "git clone https://github.com/textura-agency/ai-design-vault",
+      "use_when": "You want agents to follow one shared design-token and spring-motion system across a project.",
+      "avoid_when": "Your project relies on CSS keyframes or GSAP timelines.",
+      "alternatives": [
+        "next16-claude-starter",
+        "impeccable"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "unclear",
+        "early",
+        "github",
+        "reel"
+      ],
+      "description": "Framework-agnostic Obsidian vault, .claude/ rules, 13 skills, 4 subagents, and /adapt command enforcing spring-only motion and three-tier design tokens.",
+      "caveats": "Single initial commit (Aug 2026). Strict \"one spring library, no keyframes\" rules may clash with existing setups.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhLe7ZJpwJT"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhLe7ZJpwJT/"
+      ],
+      "added": "2026-12-23",
+      "image": "https://design.oryks.org/assets/ai-design-vault.webp",
+      "page": "https://design.oryks.org/#item=ai-design-vault",
+      "markdown": "https://design.oryks.org/items/ai-design-vault.md"
+    },
+    {
+      "slug": "getlayers-figma-plugin",
+      "name": "GetLayers Figma Plugin",
+      "url": "https://www.figma.com/community/plugin/1684880097020437616",
+      "repo": null,
+      "type": "tool",
+      "typeLabel": "Tool",
+      "framework": "Figma",
+      "maturity": "growing",
+      "pricing": "freemium — free plugin; premium imports need Unlimited Plus ($149/yr / $199 life) or Full Stack ($249)",
+      "tier": "freemium",
+      "license": "Proprietary (commercial license; no resale)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": null,
+      "use_when": "You design in Figma and want GetLayers gradients, 3D scenes and templates on the canvas.",
+      "avoid_when": "You do not work in Figma or do not plan to pay for premium imports.",
+      "alternatives": [
+        "getlayers-ai",
+        "figma-mcp-server-guide"
+      ],
+      "tags": [
+        "tool",
+        "freemium",
+        "proprietary",
+        "growing",
+        "reel"
+      ],
+      "description": "Figma plugin importing GetLayers templates, live-tuned gradients, 3D scenes, and backgrounds into Figma.",
+      "caveats": "The full Figma-to-code flow pairs with the paid GetLayers MCP plus Figma MCP.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DhLe7ZJpwJT"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhLe7ZJpwJT/"
+      ],
+      "added": "2026-12-23",
+      "image": "https://design.oryks.org/assets/getlayers-figma-plugin.webp",
+      "page": "https://design.oryks.org/#item=getlayers-figma-plugin",
+      "markdown": "https://design.oryks.org/items/getlayers-figma-plugin.md"
     }
   ]
 }

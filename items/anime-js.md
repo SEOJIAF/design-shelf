@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** freemium: freemium — core and basic editor free; Editor Kit about €99 one-time, or €99/seat/yr for teams
 - **License:** MIT (core); commercial license for the Editor Kit (open core or partly restricted: check which parts are commercial)
-- **GitHub stars:** 76,306 (as of 2026-12-22)
+- **GitHub stars:** 76,306 (as of 2026-12-23)
 - **Website:** https://animejs.com/
 - **Repository:** https://github.com/juliangarnier/anime
 - **Added:** 2026-12-22 · **Source:** Instagram reel (reel DgKmsp3xCkv, Df0mrzht2q1)

@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** freemium: freemium — 9 UI effect npm packages free/MIT; 3 on-device ML models free for personal/non-commercial only (Pro $9/mo up to 10k MAU, Business $29/mo up to 50k MAU)
 - **License:** MIT (9 UI effect libs); Commercial restriction on 3 ML models (open core or partly restricted: check which parts are commercial)
-- **GitHub stars:** 5,536 (as of 2026-12-22)
+- **GitHub stars:** 5,536 (as of 2026-12-23)
 - **Website:** https://libraries.dev/
 - **Repository:** https://github.com/Jakubantalik/Libraries.dev
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhI2acER___)

@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** freemium: freemium — 100+ free components; Pro $119 once, Team $374 once (with promo), no refunds
 - **License:** MIT (free components); commercial license for Pro (open core or partly restricted: check which parts are commercial)
-- **GitHub stars:** 2,516 (as of 2026-12-22)
+- **GitHub stars:** 2,516 (as of 2026-12-23)
 - **Website:** https://kokonutui.com/
 - **Repository:** https://github.com/kokonut-labs/kokonutui
 - **Added:** 2026-12-22 · **Source:** Instagram reel (reel DgKmsp3xCkv, Df0mrzht2q1)

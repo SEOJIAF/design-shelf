@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open source
 - **License:** Apache-2.0 (echarts-gl: BSD-3-Clause) (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 68,014 (as of 2026-12-22)
+- **GitHub stars:** 68,014 (as of 2026-12-23)
 - **Website:** https://echarts.apache.org/
 - **Repository:** https://github.com/apache/echarts
 - **Added:** 2026-12-22 · **Source:** Instagram reel (reel DgKmsp3xCkv)

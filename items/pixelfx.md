@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — zero-dependency JS VFX library + optional Claude Code skill
 - **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 13,575 (as of 2026-12-22)
+- **GitHub stars:** 13,575 (as of 2026-12-23)
 - **Website:** https://patch-gg.github.io/pixelfx/
 - **Repository:** https://github.com/patch-gg/pixelfx
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhNwQCwKPzW)

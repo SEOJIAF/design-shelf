@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
 - **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 32,982 (as of 2026-12-22)
+- **GitHub stars:** 32,982 (as of 2026-12-23)
 - **Website:** https://floating-ui.com
 - **Repository:** https://github.com/floating-ui/floating-ui
 - **Added:** 2026-12-22 · **Source:** Scout research

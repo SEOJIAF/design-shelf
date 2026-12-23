@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open source
 - **License:** AGPL-3.0 (open with conditions (MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first)
-- **GitHub stars:** 181 (as of 2026-12-22)
+- **GitHub stars:** 181 (as of 2026-12-23)
 - **Website:** https://uberdesigner.ai/skill
 - **Repository:** https://github.com/bogdan239/uberdesigner-studio
 - **Added:** 2026-12-22 · **Source:** Instagram reel (reel DhQpVdHR1M9)

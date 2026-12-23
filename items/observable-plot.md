@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source ISC
 - **License:** ISC (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 5,470 (as of 2026-12-22)
+- **GitHub stars:** 5,470 (as of 2026-12-23)
 - **Website:** https://observablehq.github.io/plot/
 - **Repository:** https://github.com/observablehq/plot
 - **Added:** 2026-12-22 · **Source:** Scout research

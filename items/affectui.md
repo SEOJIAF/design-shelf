@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** freemium: freemium — Free $0 (75 open-source items); Individual $249 one-time (320+ items, lifetime updates, unlimited commercial); Team $699 one-time
 - **License:** MIT (free tier); Commercial license (Pro) (open core or partly restricted: check which parts are commercial)
-- **GitHub stars:** 2,027 (as of 2026-12-22)
+- **GitHub stars:** 2,027 (as of 2026-12-23)
 - **Website:** https://www.affectui.com/
 - **Repository:** https://github.com/flohoeller/affectui
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhK22nRMFRY)

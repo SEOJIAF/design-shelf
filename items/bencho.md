@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** freemium: freemium — 44 free interactive React blocks & 30 synthesized sounds (up from 41/24 earlier today and '43 free' in reel); Pro €99/yr + Forever one-time option for full catalog & MCP
 - **License:** MIT (claimed in README; GitHub reports NOASSERTION) (no clear license: ask before shipping anything from it)
-- **GitHub stars:** 251 (as of 2026-12-22)
+- **GitHub stars:** 251 (as of 2026-12-23)
 - **Website:** https://bencho.dev/
 - **Repository:** https://github.com/cabralorenzo/bencho
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhI2acER___, DhK22nRMFRY)

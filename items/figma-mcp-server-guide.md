@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free guide — requires a Figma account/plan with Dev Mode / MCP access as applicable
 - **License:** None specified (official Figma docs/guide repo) (no clear license: ask before shipping anything from it)
-- **GitHub stars:** 2,649 (as of 2026-12-22)
+- **GitHub stars:** 2,649 (as of 2026-12-23)
 - **Website:** https://github.com/figma/mcp-server-guide
 - **Repository:** https://github.com/figma/mcp-server-guide
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DerxrOmTkCt)

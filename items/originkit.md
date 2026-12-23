@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** freemium: freemium — Free $0 (limited access, 5 AI credits/day, 3 component copies/day, 3 section copies/day); Pro $79/yr (reg $144); Ultimate $99/yr (reg $209, fair-use unlimited); extra credits $5/50 (expire in 30 days)
 - **License:** Proprietary platform (community/partner MCP plugin vellum-ai/originkit is MIT) (proprietary or reference only: do not copy code or assets)
-- **GitHub stars:** 35 (as of 2026-12-22)
+- **GitHub stars:** 35 (as of 2026-12-23)
 - **Website:** https://www.originkit.dev/
 - **Repository:** https://github.com/vellum-ai/originkit
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhK22nRMFRY)

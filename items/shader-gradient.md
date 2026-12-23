@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open source
 - **License:** MIT (claimed in README/npm; no root LICENSE file) (no clear license: ask before shipping anything from it)
-- **GitHub stars:** 3,426 (as of 2026-12-22)
+- **GitHub stars:** 3,426 (as of 2026-12-23)
 - **Website:** https://shadergradient.co
 - **Repository:** https://github.com/ruucm/shadergradient
 - **Added:** 2026-12-22 · **Source:** Instagram reel (reel DffEWqKhKWo)

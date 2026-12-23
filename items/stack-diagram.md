@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source Python/agent tool
 - **License:** MIT (code/docs); SIL OFL 1.1 (fonts) (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 3,364 (as of 2026-12-22)
+- **GitHub stars:** 3,364 (as of 2026-12-23)
 - **Website:** https://stacks.caru.moe/
 - **Repository:** https://github.com/caru-ini/stack-diagram
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhNwQCwKPzW)
