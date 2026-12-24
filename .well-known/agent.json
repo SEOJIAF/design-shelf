@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "name": "The Design Shelf",
-  "description": "Catalog of 124 checked frontend libraries, components, references and agent design skills, with task-to-stack recommendations, for agents choosing the right tool.",
+  "description": "Catalog of 136 checked frontend libraries, components, references and agent design skills, with task-to-stack recommendations, for agents choosing the right tool.",
   "url": "https://design.oryks.org/",
   "updated": "2026-12-24",
   "provider": {
@@ -18,7 +18,7 @@
     "catalog": {
       "url": "https://design.oryks.org/catalog.json",
       "type": "application/json",
-      "description": "All 124 entries with the fields described in its \"fields\" key"
+      "description": "All 136 entries with the fields described in its \"fields\" key"
     },
     "recommend": {
       "url": "https://design.oryks.org/recommend.json",
