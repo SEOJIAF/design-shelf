@@ -6,7 +6,7 @@
 - **Framework:** React
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** unlisted: preferred stack (see site for details)
-- **License:** not specified (no clear license: ask before shipping anything from it)
+- **License:** MIT + Commons Clause (open with conditions (MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first)
 - **Website:** https://reactbits.dev/
 - **Added:** 2026-12-21 · **Source:** Instagram reel
 
@@ -24,7 +24,7 @@ You need a sober enterprise look.
 
 ## Caveats
 
-Added from team memory preferred stack; stars/license/pricing not re-checked in this run.
+MIT + Commons Clause: free to use in commercial apps, sites and products, but you may not sell, sublicense or redistribute the components themselves, alone, bundled or ported. Stars and pricing not re-checked.
 
 ## Alternatives
 

@@ -20,6 +20,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "Component code is copied into your repo; underlying primitives (Radix UI / Base UI) are separate dependencies.",
           "markdown": "https://design.oryks.org/items/shadcn-ui.md"
         },
@@ -33,6 +34,7 @@
           "tier": "freemium",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "dqnamo Lab pins ^12.40.0; npm latest is 15.0.3.",
           "markdown": "https://design.oryks.org/items/motion.md"
         },
@@ -46,6 +48,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "With GSAP ScrollTrigger use scrub: true, not scrub: 1. Can feel unnatural on touch devices. Disable it for prefers-reduced-motion. Verified active by Scout research on 22 Dec 2026.",
           "markdown": "https://design.oryks.org/items/lenis.md"
         },
@@ -59,6 +62,7 @@
           "tier": "free",
           "license": "Apache-2.0",
           "licenseGroup": "permissive",
+          "maturity": "growing",
           "caveats": "README warns to pin your dependency version because breaking changes ship under 0.0.x versioning. Paper's cloud editor is separate from the OSS npm packages.",
           "markdown": "https://design.oryks.org/items/paper-shaders.md"
         },
@@ -72,6 +76,7 @@
           "tier": "free",
           "license": "ISC (Feather-derived icons MIT)",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "Keep the Feather license notice in your bundle. Trademarks still apply to brand logos. Verified active by Scout research on 22 Dec 2026.",
           "markdown": "https://design.oryks.org/items/lucide.md"
         },
@@ -85,6 +90,7 @@
           "tier": "free",
           "license": "Proprietary",
           "licenseGroup": "proprietary",
+          "maturity": "established",
           "caveats": "The classic godly.website now redirects to recent.design, a separate site. Most entries are /app pages. Owner not named.",
           "markdown": "https://design.oryks.org/items/godly.md"
         },
@@ -98,6 +104,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "In DerxrOmTkCt (caption only), mapping 'Taste' to Leonxlnx/taste-skill was inferred by name and description match.",
           "markdown": "https://design.oryks.org/items/taste-skill-leonxlnx-taste-skill.md"
         }
@@ -119,6 +126,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "Component code is copied into your repo; underlying primitives (Radix UI / Base UI) are separate dependencies.",
           "markdown": "https://design.oryks.org/items/shadcn-ui.md"
         },
@@ -132,6 +140,7 @@
           "tier": "free",
           "license": "Apache-2.0 (echarts-gl: BSD-3-Clause)",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "3D globes and bar3D need the separate echarts-gl package (2,714 stars), which is not under active development.",
           "markdown": "https://design.oryks.org/items/apache-echarts.md"
         },
@@ -145,6 +154,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "growing",
           "caveats": "Appears in both DhI2acER___ and DhK22nRMFRY; only chart-focused library in either list that is completely free with no paid tier.",
           "markdown": "https://design.oryks.org/items/evil-charts.md"
         },
@@ -158,6 +168,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "growing",
           "caveats": "Needs modern CSS (linear(), mod()/round(), @property). Set explicit locales for SSR and use tabular-nums. Verified active by Scout research on 22 Dec 2026.",
           "markdown": "https://design.oryks.org/items/numberflow.md"
         },
@@ -171,6 +182,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "Client-only: mount a single <Toaster /> at the root. React Strict Mode's double effects can duplicate toasts. Pass theme explicitly. Verified active by Scout research on 22 Dec 2026.",
           "markdown": "https://design.oryks.org/items/sonner.md"
         },
@@ -184,6 +196,7 @@
           "tier": "free",
           "license": "ISC (Feather-derived icons MIT)",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "Keep the Feather license notice in your bundle. Trademarks still apply to brand logos. Verified active by Scout research on 22 Dec 2026.",
           "markdown": "https://design.oryks.org/items/lucide.md"
         }
@@ -205,6 +218,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "v9 requires React 19; check drei and postprocessing peer deps. <Canvas> needs 'use client' in RSC/Next.js. Verified active by Scout research on 22 Dec 2026.",
           "markdown": "https://design.oryks.org/items/react-three-fiber.md"
         },
@@ -218,6 +232,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "High bundle size/GPU footprint if unoptimized; steep learning curve compared to drop-in components.",
           "markdown": "https://design.oryks.org/items/three-js.md"
         },
@@ -231,6 +246,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "growing",
           "caveats": "Multiply size by devicePixelRatio for Retina. Keep markers under about 15–20. Always call globe.destroy(). Verified active by Scout research on 22 Dec 2026.",
           "markdown": "https://design.oryks.org/items/cobe.md"
         },
@@ -244,6 +260,7 @@
           "tier": "free",
           "license": "Proprietary — Webflow Standard 'No Charge' License",
           "licenseGroup": "proprietary",
+          "maturity": "established",
           "caveats": "NOT OSI open source — governed by Webflow's Standard 'No Charge' License (prohibits competing visual no-code animation builders).",
           "markdown": "https://design.oryks.org/items/gsap.md"
         },
@@ -257,6 +274,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "With GSAP ScrollTrigger use scrub: true, not scrub: 1. Can feel unnatural on touch devices. Disable it for prefers-reduced-motion. Verified active by Scout research on 22 Dec 2026.",
           "markdown": "https://design.oryks.org/items/lenis.md"
         },
@@ -270,6 +288,7 @@
           "tier": "free",
           "license": "Proprietary gallery (free to browse)",
           "licenseGroup": "proprietary",
+          "maturity": "established",
           "caveats": "Returned HTTP 403 to curl WAF (loads cleanly in browser). High-visual SOTD sites are not always accessibility/conversion baselines.",
           "markdown": "https://design.oryks.org/items/awwwards.md"
         }
@@ -291,6 +310,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "growing",
           "caveats": "Install @base-ui/react, not the deprecated @mui/base. States are exposed as data-* attributes. Closed popups unmount unless keepMounted is set. Verified active by Scout research on 22 Dec 2026.",
           "markdown": "https://design.oryks.org/items/base-ui.md"
         },
@@ -304,6 +324,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "Keep the positioning wrapper separate from the animation wrapper. Use <FloatingPortal> inside transformed or filtered parents. Verified active by Scout research on 22 Dec 2026.",
           "markdown": "https://design.oryks.org/items/floating-ui.md"
         },
@@ -317,6 +338,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "growing",
           "caveats": "With Tailwind v4, map tokens into @theme and set an explicit @layer order. Don't mix its normalize blindly with Preflight. Verified active by Scout research on 22 Dec 2026.",
           "markdown": "https://design.oryks.org/items/open-props.md"
         },
@@ -330,6 +352,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "Component code is copied into your repo; underlying primitives (Radix UI / Base UI) are separate dependencies.",
           "markdown": "https://design.oryks.org/items/shadcn-ui.md"
         },
@@ -343,6 +366,7 @@
           "tier": "free",
           "license": "ISC (Feather-derived icons MIT)",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "Keep the Feather license notice in your bundle. Trademarks still apply to brand logos. Verified active by Scout research on 22 Dec 2026.",
           "markdown": "https://design.oryks.org/items/lucide.md"
         },
@@ -356,6 +380,7 @@
           "tier": "free",
           "license": "Reference site",
           "licenseGroup": "proprietary",
+          "maturity": "established",
           "caveats": "Referenced source site credited by charles-skills README.",
           "markdown": "https://design.oryks.org/items/laws-of-ux.md"
         }
@@ -377,6 +402,7 @@
           "tier": "freemium",
           "license": "MIT (free components); commercial license for Pro",
           "licenseGroup": "open-core",
+          "maturity": "growing",
           "caveats": "Pro components (kokonutui.pro/pricing) are paid, commercially licensed and non-refundable.",
           "markdown": "https://design.oryks.org/items/kokonutui.md"
         },
@@ -390,6 +416,7 @@
           "tier": "freemium",
           "license": "MIT (free tier); Commercial license (Pro)",
           "licenseGroup": "open-core",
+          "maturity": "early",
           "caveats": "Requires React 19. Only 75 of 320+ items are free/MIT; full Pro library is one-time $249 individual / $699 team.",
           "markdown": "https://design.oryks.org/items/affectui.md"
         },
@@ -403,6 +430,7 @@
           "tier": "freemium",
           "license": "Proprietary (commercial license; client work permitted on free & paid)",
           "licenseGroup": "proprietary",
+          "maturity": "early",
           "caveats": "Closed-source; sign-in required even to copy free components. Do NOT confuse with unrelated MIT repo exprmntl/orb-ui (voice AI orbs, 105 stars).",
           "markdown": "https://design.oryks.org/items/orbui.md"
         },
@@ -416,6 +444,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "Component code is copied into your repo; underlying primitives (Radix UI / Base UI) are separate dependencies.",
           "markdown": "https://design.oryks.org/items/shadcn-ui.md"
         },
@@ -429,6 +458,7 @@
           "tier": "freemium",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "dqnamo Lab pins ^12.40.0; npm latest is 15.0.3.",
           "markdown": "https://design.oryks.org/items/motion.md"
         },
@@ -442,6 +472,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "Client-only: mount a single <Toaster /> at the root. React Strict Mode's double effects can duplicate toasts. Pass theme explicitly. Verified active by Scout research on 22 Dec 2026.",
           "markdown": "https://design.oryks.org/items/sonner.md"
         }
@@ -463,6 +494,7 @@
           "tier": "free",
           "license": "Apache-2.0",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "Source reel DerxrOmTkCt was processed from caption only (video not fetched).",
           "markdown": "https://design.oryks.org/items/impeccable.md"
         },
@@ -476,6 +508,7 @@
           "tier": "free",
           "license": "CC-BY-4.0",
           "licenseGroup": "conditions",
+          "maturity": "growing",
           "caveats": "CC-BY-4.0 requires attribution and link back. Live snapshots/story videos require Playwright + Chromium + ffmpeg; optional image-gen MCPs may charge per generation.",
           "markdown": "https://design.oryks.org/items/unslop.md"
         },
@@ -489,6 +522,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "early",
           "caveats": "The reel gates it behind a comment-to-DM funnel, though the repo is public and MIT. No evals/ or helper scripts. Omits 6 laws, which charles-ux-animation covers. Paired skills charles-unslop (CC BY 4.0) and charles-polish (MIT) live in the same repo. charlesliu.io returned HTTP 503 on 22 Dec 2026.",
           "markdown": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
         },
@@ -502,6 +536,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "growing",
           "caveats": "Not the repo shown on screen in DgTFLQespZg (which was emilkowalski/skills); included as verified related alternative.",
           "markdown": "https://design.oryks.org/items/apple-design-skill-dickwu.md"
         },
@@ -515,6 +550,7 @@
           "tier": "free",
           "license": "Apache-2.0",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "Source reel DerxrOmTkCt was processed from caption only.",
           "markdown": "https://design.oryks.org/items/playwright-mcp.md"
         },
@@ -528,6 +564,7 @@
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
+          "maturity": "established",
           "caveats": "In DerxrOmTkCt (caption only), mapping 'Taste' to Leonxlnx/taste-skill was inferred by name and description match.",
           "markdown": "https://design.oryks.org/items/taste-skill-leonxlnx-taste-skill.md"
         }
