@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** freemium: freemium — MIT core is free; optional React Flow Pro subscription (about $169 or $289 per month per search results)
 - **License:** MIT (core) (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 39,463 (as of 2026-12-23)
+- **GitHub stars:** 39,463 (as of 2026-12-24)
 - **Website:** https://xyflow.com
 - **Repository:** https://github.com/xyflow/xyflow
 - **Added:** 2026-12-22 · **Source:** Scout research

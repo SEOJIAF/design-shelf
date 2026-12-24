@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MPL-2.0 web component
 - **License:** MPL-2.0 (weak file-level copyleft — NOT MIT) (open with conditions (MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first)
-- **GitHub stars:** 6,115 (as of 2026-12-23)
+- **GitHub stars:** 6,115 (as of 2026-12-24)
 - **Website:** https://css-doodle.com/
 - **Repository:** https://github.com/css-doodle/css-doodle
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhNirg5qY40)

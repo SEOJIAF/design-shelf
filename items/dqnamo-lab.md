@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — copy-paste source
 - **License:** No LICENSE file; package.json says ISC with "private": true (no clear license: ask before shipping anything from it)
-- **GitHub stars:** 5 (as of 2026-12-23)
+- **GitHub stars:** 5 (as of 2026-12-24)
 - **Website:** https://www.dqnamo.com/lab
 - **Repository:** https://github.com/dqnamo/website
 - **Added:** 2026-12-22 · **Source:** Instagram reel (reel DhOZQAsqw8g)

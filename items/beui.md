@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** freemium: freemium — Free MIT animated components; Pro (pro.beui.dev) Web Lifetime $179, Web+Mobile Lifetime $249, templates $39–$99
 - **License:** MIT (free OSS core); Commercial (Pro) (open core or partly restricted: check which parts are commercial)
-- **GitHub stars:** 2,245 (as of 2026-12-23)
+- **GitHub stars:** 2,245 (as of 2026-12-24)
 - **Website:** https://beui.dev/
 - **Repository:** https://github.com/starc007/ui-components
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhI2acER___)

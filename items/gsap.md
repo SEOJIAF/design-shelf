@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — no charge for personal & commercial sites incl. formerly paid Club GreenSock plugins (cannot build competing visual no-code animation builders)
 - **License:** Proprietary — Webflow Standard 'No Charge' License (proprietary or reference only: do not copy code or assets)
-- **GitHub stars:** 32,701 (as of 2026-12-23)
+- **GitHub stars:** 32,701 (as of 2026-12-24)
 - **Website:** https://gsap.com/
 - **Repository:** https://github.com/greensock/GSAP
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhNirg5qY40)

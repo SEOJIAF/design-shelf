@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT JavaScript 3D library
 - **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 121,915 (as of 2026-12-23)
+- **GitHub stars:** 121,915 (as of 2026-12-24)
 - **Website:** https://threejs.org/
 - **Repository:** https://github.com/mrdoob/three.js
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhNirg5qY40)

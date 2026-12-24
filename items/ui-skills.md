@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT
 - **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 12,551 (as of 2026-12-23)
+- **GitHub stars:** 12,551 (as of 2026-12-24)
 - **Website:** https://www.ui-skills.com/
 - **Repository:** https://github.com/ibelick/ui-skills
 - **Added:** 2026-12-22 · **Source:** Scout research

@@ -2,8 +2,8 @@
   "name": "The Design Shelf",
   "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, design references and agent design skills, each with pricing, license, caveats and when to use it.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-23",
-  "count": 114,
+  "updated": "2026-12-24",
+  "count": 125,
   "schemaVersion": 2,
   "files": {
     "catalog": "https://design.oryks.org/catalog.json",
@@ -34,7 +34,7 @@
     "use_when": "the job it is the right pick for",
     "avoid_when": "when to pick something else",
     "alternatives": "slugs of the closest alternatives in this catalog",
-    "stars": "GitHub stars as of 2026-12-23; null when there is no public repo",
+    "stars": "GitHub stars as of 2026-12-24; null when there is no public repo",
     "caveats": "the catch: setup traps, limits, license or pricing gotchas. Apply them in code",
     "preferredStack": "true when it fits the shelf owner's React, Tailwind and shadcn/ui stack",
     "source": "Instagram reel (reels lists the reel ids), Scout research, or User link (submitted by the owner, verified by Scout)",
@@ -42,8 +42,8 @@
   },
   "types": {
     "ui-library": "UI library",
-    "reference": "Reference",
     "skill": "Agent skill",
+    "reference": "Reference",
     "motion-library": "Motion library",
     "tool": "Tool",
     "mcp-server": "MCP server",
@@ -4978,6 +4978,492 @@
       "image": "https://design.oryks.org/assets/getlayers-figma-plugin.webp",
       "page": "https://design.oryks.org/#item=getlayers-figma-plugin",
       "markdown": "https://design.oryks.org/items/getlayers-figma-plugin.md"
+    },
+    {
+      "slug": "superpowers",
+      "name": "Superpowers (obra/superpowers)",
+      "url": "https://github.com/obra/superpowers",
+      "repo": "https://github.com/obra/superpowers",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent plugin (Claude Code, Codex, Grok and others)",
+      "maturity": "established",
+      "pricing": "free",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 343216,
+      "install": "/plugin install superpowers@claude-plugins-official",
+      "use_when": "You want an agent to plan, test and debug methodically on larger features.",
+      "avoid_when": "You mostly make quick edits and do not want the extra process.",
+      "alternatives": [
+        "mattpocock-skills",
+        "addyosmani-agent-skills"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "Agent plugin that runs coding work through a plan, test and debug workflow.",
+      "caveats": "Heavy process for small tasks. The optional visual companion sends its version through a logo load; this can be disabled.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DeumR-AE7Xy"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DeumR-AE7Xy/"
+      ],
+      "added": "2026-12-24",
+      "image": "https://design.oryks.org/assets/superpowers.webp",
+      "page": "https://design.oryks.org/#item=superpowers",
+      "markdown": "https://design.oryks.org/items/superpowers.md"
+    },
+    {
+      "slug": "mattpocock-skills",
+      "name": "Matt Pocock Skills (mattpocock/skills)",
+      "url": "https://github.com/mattpocock/skills",
+      "repo": "https://github.com/mattpocock/skills",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skills (Claude Code, Cursor, Codex and others)",
+      "maturity": "established",
+      "pricing": "free",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 356778,
+      "install": "npx skills@latest add mattpocock/skills",
+      "use_when": "You want small engineering skills you can pick one by one.",
+      "avoid_when": "You want one enforced end-to-end workflow.",
+      "alternatives": [
+        "superpowers",
+        "addyosmani-agent-skills"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "Collection of small, focused engineering skills for coding agents.",
+      "caveats": "Include setup-matt-pocock-skills when installing and run it first.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DeumR-AE7Xy"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DeumR-AE7Xy/"
+      ],
+      "added": "2026-12-24",
+      "image": "https://design.oryks.org/assets/mattpocock-skills.webp",
+      "page": "https://design.oryks.org/#item=mattpocock-skills",
+      "markdown": "https://design.oryks.org/items/mattpocock-skills.md"
+    },
+    {
+      "slug": "andrej-karpathy-skills",
+      "name": "Karpathy-Inspired Guidelines (andrej-karpathy-skills)",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "repo": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "CLAUDE.md, Claude Code plugin",
+      "maturity": "established",
+      "pricing": "free",
+      "tier": "free",
+      "license": "MIT (claimed in README; no license file)",
+      "licenseGroup": "unclear",
+      "stars": 242995,
+      "install": "/plugin marketplace add multica-ai/andrej-karpathy-skills",
+      "use_when": "You want a short set of coding rules to drop into a project.",
+      "avoid_when": "You need task-specific skills or an actively updated project.",
+      "alternatives": [
+        "ponytail",
+        "mattpocock-skills"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "unclear",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "A single CLAUDE.md of coding rules, derived from Andrej Karpathy's observations on how LLMs go wrong when coding.",
+      "caveats": "Not Karpathy's own repo. No license file. Last push was April 2026.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DeumR-AE7Xy"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DeumR-AE7Xy/"
+      ],
+      "added": "2026-12-24",
+      "image": "https://design.oryks.org/assets/andrej-karpathy-skills.webp",
+      "page": "https://design.oryks.org/#item=andrej-karpathy-skills",
+      "markdown": "https://design.oryks.org/items/andrej-karpathy-skills.md"
+    },
+    {
+      "slug": "anthropic-skills",
+      "name": "Anthropic Skills (anthropics/skills)",
+      "url": "https://github.com/anthropics/skills",
+      "repo": "https://github.com/anthropics/skills",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent Skills (Claude Code, Claude.ai, API)",
+      "maturity": "established",
+      "pricing": "free — Claude usage costs extra",
+      "tier": "free",
+      "license": "Apache-2.0 (per README)",
+      "licenseGroup": "permissive",
+      "stars": 211677,
+      "install": "/plugin marketplace add anthropics/skills",
+      "use_when": "You want official document or design skills, or a model for writing your own.",
+      "avoid_when": "You need a supported, production-guaranteed package.",
+      "alternatives": [
+        "impeccable",
+        "mattpocock-skills"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "Anthropic's official document and design skills, with examples of how to build your own.",
+      "caveats": "Meant for demonstration and education, so test before relying on them. Claude usage is billed separately.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DeumR-AE7Xy"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DeumR-AE7Xy/"
+      ],
+      "added": "2026-12-24",
+      "image": "https://design.oryks.org/assets/anthropic-skills.webp",
+      "page": "https://design.oryks.org/#item=anthropic-skills",
+      "markdown": "https://design.oryks.org/items/anthropic-skills.md"
+    },
+    {
+      "slug": "ponytail",
+      "name": "Ponytail",
+      "url": "https://ponytail.dev",
+      "repo": "https://github.com/DietrichGebert/ponytail",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent plugin (Claude Code and others)",
+      "maturity": "established",
+      "pricing": "free",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 219204,
+      "install": "/plugin marketplace add DietrichGebert/ponytail",
+      "use_when": "Your agent over-builds and you want smaller diffs.",
+      "avoid_when": "You want detailed scaffolding or a full development process.",
+      "alternatives": [
+        "caveman",
+        "andrej-karpathy-skills"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "Skill that pushes a coding agent to write less code and avoid needless additions.",
+      "caveats": "The savings figures are the author's own benchmarks.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DeumR-AE7Xy"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DeumR-AE7Xy/"
+      ],
+      "added": "2026-12-24",
+      "image": "https://design.oryks.org/assets/ponytail.webp",
+      "page": "https://design.oryks.org/#item=ponytail",
+      "markdown": "https://design.oryks.org/items/ponytail.md"
+    },
+    {
+      "slug": "ui-ux-pro-max",
+      "name": "UI UX Pro Max",
+      "url": "https://www.uupm.cc",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skill, CLI",
+      "maturity": "established",
+      "pricing": "freemium — free basic version; paid Premium for brand and logo features (price not found)",
+      "tier": "freemium",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 169552,
+      "install": "npm install -g ui-ux-pro-max-cli",
+      "use_when": "You want an agent to choose a style, palette and fonts before building UI.",
+      "avoid_when": "You already have a design system, or need the brand and logo features for free.",
+      "alternatives": [
+        "taste-skill-leonxlnx-taste-skill",
+        "impeccable",
+        "interface-design"
+      ],
+      "tags": [
+        "skill",
+        "freemium",
+        "permissive",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "Skill and CLI that give coding agents a searchable set of UI styles, palettes and font pairings.",
+      "caveats": "Brand and logo features need paid Premium, and we could not find its price.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DeumR-AE7Xy"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DeumR-AE7Xy/"
+      ],
+      "added": "2026-12-24",
+      "image": "https://design.oryks.org/assets/ui-ux-pro-max.webp",
+      "page": "https://design.oryks.org/#item=ui-ux-pro-max",
+      "markdown": "https://design.oryks.org/items/ui-ux-pro-max.md"
+    },
+    {
+      "slug": "graphify",
+      "name": "Graphify",
+      "url": "https://graphify.com",
+      "repo": "https://github.com/Graphify-Labs/graphify",
+      "type": "tool",
+      "typeLabel": "Tool",
+      "framework": "Python, CLI and agent skill (Claude Code, Cursor, Codex, Gemini CLI)",
+      "maturity": "established",
+      "pricing": "freemium — CLI free; hosted $0, Pro $10/mo, Teams $20/seat/mo billed yearly",
+      "tier": "freemium",
+      "license": "Apache-2.0",
+      "licenseGroup": "permissive",
+      "stars": 164608,
+      "install": "uv tool install graphifyy",
+      "use_when": "You want an agent to find its way around a large or unfamiliar codebase.",
+      "avoid_when": "Your project is small, or its docs must not reach a model provider.",
+      "alternatives": [
+        "stack-diagram",
+        "superpowers"
+      ],
+      "tags": [
+        "tool",
+        "freemium",
+        "permissive",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "Turns a codebase and its docs into a knowledge graph that a coding agent can query.",
+      "caveats": "Docs and images are sent to your model. The package name is graphifyy, with two y's.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DeumR-AE7Xy"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DeumR-AE7Xy/"
+      ],
+      "added": "2026-12-24",
+      "image": "https://design.oryks.org/assets/graphify.webp",
+      "page": "https://design.oryks.org/#item=graphify",
+      "markdown": "https://design.oryks.org/items/graphify.md"
+    },
+    {
+      "slug": "caveman",
+      "name": "Caveman",
+      "url": "https://caveman.so",
+      "repo": "https://github.com/JuliusBrussee/caveman",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skill, local proxy",
+      "maturity": "established",
+      "pricing": "freemium — skill free; Caveman Code $0–200/mo; platform from $0",
+      "tier": "freemium",
+      "license": "Apache-2.0",
+      "licenseGroup": "permissive",
+      "stars": 128576,
+      "install": "npx skills add JuliusBrussee/caveman -g",
+      "use_when": "Long agent sessions cost too much and terse replies are fine.",
+      "avoid_when": "You need full explanations, or cannot allow default usage tracking.",
+      "alternatives": [
+        "ponytail",
+        "andrej-karpathy-skills"
+      ],
+      "tags": [
+        "skill",
+        "freemium",
+        "permissive",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "Skill and local proxy that cut tokens by shortening agent answers and tool output.",
+      "caveats": "The CLI sends usage stats, including your IP address, by default.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DeumR-AE7Xy"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DeumR-AE7Xy/"
+      ],
+      "added": "2026-12-24",
+      "image": "https://design.oryks.org/assets/caveman.webp",
+      "page": "https://design.oryks.org/#item=caveman",
+      "markdown": "https://design.oryks.org/items/caveman.md"
+    },
+    {
+      "slug": "addyosmani-agent-skills",
+      "name": "Agent Skills (addyosmani/agent-skills)",
+      "url": "https://skills.addy.ie",
+      "repo": "https://github.com/addyosmani/agent-skills",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skills (Claude Code and other agents)",
+      "maturity": "established",
+      "pricing": "free",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 126593,
+      "install": "npx skills add addyosmani/agent-skills",
+      "use_when": "You want review, testing and shipping practices as ready-made skills.",
+      "avoid_when": "You only need visual design guidance.",
+      "alternatives": [
+        "superpowers",
+        "mattpocock-skills"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "Production engineering skills that cover the path from spec to shipping.",
+      "caveats": "If the install fails with an SSH error, the README has a fix.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DeumR-AE7Xy"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DeumR-AE7Xy/"
+      ],
+      "added": "2026-12-24",
+      "image": "https://design.oryks.org/assets/addyosmani-agent-skills.webp",
+      "page": "https://design.oryks.org/#item=addyosmani-agent-skills",
+      "markdown": "https://design.oryks.org/items/addyosmani-agent-skills.md"
+    },
+    {
+      "slug": "skiper-ui",
+      "name": "Skiper UI",
+      "url": "https://skiper-ui.com",
+      "repo": null,
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "React, Next.js, shadcn/ui, Tailwind CSS",
+      "maturity": "growing",
+      "pricing": "freemium — some components free; Premium $129 or Exclusive $549, one-time",
+      "tier": "freemium",
+      "license": "Proprietary (own license; not open source)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": "npx shadcn add @skiper-ui/skiper40",
+      "use_when": "You want unusual animated components for a personal shadcn/ui project.",
+      "avoid_when": "You need open source or clear commercial terms.",
+      "alternatives": [
+        "magic-ui",
+        "react-bits",
+        "cult-ui"
+      ],
+      "tags": [
+        "ui-library",
+        "freemium",
+        "proprietary",
+        "growing",
+        "reel"
+      ],
+      "description": "Animated components for shadcn/ui projects, installed through the shadcn CLI.",
+      "caveats": "No official repo. The iPhone demo (skiper76) needs a Pro key. The terms conflict on commercial use, so ask them before client work.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DfaFIoNBU39"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DfaFIoNBU39/"
+      ],
+      "added": "2026-12-24",
+      "image": "https://design.oryks.org/assets/skiper-ui.webp",
+      "page": "https://design.oryks.org/#item=skiper-ui",
+      "markdown": "https://design.oryks.org/items/skiper-ui.md"
+    },
+    {
+      "slug": "magic-ui",
+      "name": "Magic UI",
+      "url": "https://magicui.design",
+      "repo": "https://github.com/magicuidesign/magicui",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "React, TypeScript, Tailwind CSS, Motion",
+      "maturity": "established",
+      "pricing": "freemium — library free; Pro $199 one-time for an individual, non-refundable",
+      "tier": "freemium",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 24486,
+      "install": "npx shadcn@latest add @magicui/globe",
+      "use_when": "You want open-source animated sections and effects alongside shadcn/ui.",
+      "avoid_when": "You need plain application components or are not using React.",
+      "alternatives": [
+        "animate-ui",
+        "react-bits",
+        "skiper-ui"
+      ],
+      "tags": [
+        "ui-library",
+        "freemium",
+        "permissive",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "Animated React components and effects for landing pages, built with Tailwind CSS and Motion.",
+      "caveats": "Pro templates and blocks are a separate, non-refundable purchase.",
+      "preferredStack": false,
+      "source": "Instagram reel",
+      "reels": [
+        "DfaFIoNBU39"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DfaFIoNBU39/"
+      ],
+      "added": "2026-12-24",
+      "image": "https://design.oryks.org/assets/magic-ui.webp",
+      "page": "https://design.oryks.org/#item=magic-ui",
+      "markdown": "https://design.oryks.org/items/magic-ui.md"
     }
   ]
 }

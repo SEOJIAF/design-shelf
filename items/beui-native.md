@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** freemium: freemium — Free OSS companion repo; paid mobile screens in beUI Pro ($249 Web+Mobile Lifetime)
 - **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 17 (as of 2026-12-23)
+- **GitHub stars:** 17 (as of 2026-12-24)
 - **Website:** https://beui.dev/
 - **Repository:** https://github.com/starc007/beui-native
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhI2acER___)

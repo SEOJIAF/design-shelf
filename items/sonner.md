@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
 - **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 13,575 (as of 2026-12-23)
+- **GitHub stars:** 13,575 (as of 2026-12-24)
 - **Website:** https://sonner.emilkowal.ski
 - **Repository:** https://github.com/emilkowalski/sonner
 - **Added:** 2026-12-22 · **Source:** Scout research

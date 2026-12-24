@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT skills repo (npx skills@latest add emilkowalski/skills)
 - **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 67,408 (as of 2026-12-23)
+- **GitHub stars:** 67,408 (as of 2026-12-24)
 - **Website:** https://aiforui.dev/skills/apple-design
 - **Repository:** https://github.com/emilkowalski/skills
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DerxrOmTkCt, DgQVS1SR235, DgTFLQespZg, DhQijQEROr4)

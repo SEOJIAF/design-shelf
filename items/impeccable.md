@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source Apache-2.0 skill & site
 - **License:** Apache-2.0 (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 129,656 (as of 2026-12-23)
+- **GitHub stars:** 129,656 (as of 2026-12-24)
 - **Website:** https://impeccable.style/
 - **Repository:** https://github.com/pbakaus/impeccable
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DerxrOmTkCt, DhNirg5qY40, DhQijQEROr4)

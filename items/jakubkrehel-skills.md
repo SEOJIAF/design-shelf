@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — 17 open-source MIT skills; 2 extra subscriber-only skills at Interfaces ($11.99/month or $79.99/year)
 - **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 14,447 (as of 2026-12-23)
+- **GitHub stars:** 14,447 (as of 2026-12-24)
 - **Website:** https://github.com/jakubkrehel/skills
 - **Repository:** https://github.com/jakubkrehel/skills
 - **Added:** 2026-12-22 · **Source:** Scout research

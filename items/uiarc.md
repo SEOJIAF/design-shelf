@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** freemium: freemium — Free core (125 components, 22 blocks, CLI & MCP); Pro $149/yr or $249 lifetime (regional Slovakia price seen: $109/yr or $189 lifetime); Team $449/yr or $799 once
 - **License:** MIT (free OSS core); Commercial (Pro) (open core or partly restricted: check which parts are commercial)
-- **GitHub stars:** 1,597 (as of 2026-12-23)
+- **GitHub stars:** 1,597 (as of 2026-12-24)
 - **Website:** https://uiarc.dev/
 - **Repository:** https://github.com/kuratlielia/uiarc
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhI2acER___)

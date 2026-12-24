@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT skill repo
 - **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 132,388 (as of 2026-12-23)
+- **GitHub stars:** 132,388 (as of 2026-12-24)
 - **Website:** https://tasteskill.dev
 - **Repository:** https://github.com/Leonxlnx/taste-skill
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DerxrOmTkCt, DhQijQEROr4)

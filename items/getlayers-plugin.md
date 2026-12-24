@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** freemium: freemium — free plugin repo; remote MCP requires Full Stack Lifetime ($249)
 - **License:** None (no clear license: ask before shipping anything from it)
-- **GitHub stars:** 4 (as of 2026-12-23)
+- **GitHub stars:** 4 (as of 2026-12-24)
 - **Website:** https://www.getlayers.ai/mcp
 - **Repository:** https://github.com/textura-agency/getlayers-plugin
 - **Added:** 2026-12-23 · **Source:** Instagram reel (reel DhLe7ZJpwJT)

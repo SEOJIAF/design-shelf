@@ -1,11 +1,11 @@
 ---
 name: design-shelf
-description: Use when choosing a UI library, component kit, motion or animation library, icon set, shader, WebGL or 3D library, chart library, design tokens, design reference site or agent design skill for a frontend task, or a whole stack for a landing page, dashboard, 3D hero, design system, AI app UI or agent design review. Looks the job up in The Design Shelf, a checked catalog of 114 entries with pricing, license, caveats and when to use each, and picks the best fit.
+description: Use when choosing a UI library, component kit, motion or animation library, icon set, shader, WebGL or 3D library, chart library, design tokens, design reference site or agent design skill for a frontend task, or a whole stack for a landing page, dashboard, 3D hero, design system, AI app UI or agent design review. Looks the job up in The Design Shelf, a checked catalog of 125 entries with pricing, license, caveats and when to use each, and picks the best fit.
 ---
 
 # The Design Shelf
 
-A curated catalog of 114 frontend tools at https://design.oryks.org, checked on 2026-12-23. Every entry has its pricing, license, maturity, install command, when to use it, when not to, and the catch.
+A curated catalog of 125 frontend tools at https://design.oryks.org, checked on 2026-12-24. Every entry has its pricing, license, maturity, install command, when to use it, when not to, and the catch.
 
 ## Rules
 
@@ -18,7 +18,7 @@ A curated catalog of 114 frontend tools at https://design.oryks.org, checked on 
 7. Prefer `maturity` established for production work; flag early picks and pin their versions; treat experimental entries as study-only.
 8. Read `caveats` and follow them in the code you write; run `install` as given.
 9. Break ties with `preferredStack` (React, Tailwind, shadcn/ui), then the project's existing stack, then `stars`.
-10. Give one pick and one runner-up, each with its url, pricing, license and the caveat that matters, link its card (https://design.oryks.org/items/<slug>.md), and say the catalog was checked on 2026-12-23.
+10. Give one pick and one runner-up, each with its url, pricing, license and the caveat that matters, link its card (https://design.oryks.org/items/<slug>.md), and say the catalog was checked on 2026-12-24.
 11. Prefer a tool already in the project over adding a new one that does the same job.
 
 ## Stacks
@@ -148,3 +148,14 @@ A curated catalog of 114 frontend tools at https://design.oryks.org, checked on 
 | next16-claude-starter | Agent skill | Next.js 16, React 19, Tailwind v4, Claude Code | free | Unlicense | growing |
 | ai-design-vault | Agent skill | Agent skill / Obsidian vault (Claude Code, Cursor, AGENTS.md) | free | Unlicense | early |
 | getlayers-figma-plugin | Tool | Figma | freemium | Proprietary (commercial license; no resale) | growing |
+| superpowers | Agent skill | Agent plugin (Claude Code, Codex, Grok and others) | free | MIT | established |
+| mattpocock-skills | Agent skill | Agent skills (Claude Code, Cursor, Codex and others) | free | MIT | established |
+| andrej-karpathy-skills | Agent skill | CLAUDE.md, Claude Code plugin | free | MIT (claimed in README; no license file) | established |
+| anthropic-skills | Agent skill | Agent Skills (Claude Code, Claude.ai, API) | free | Apache-2.0 (per README) | established |
+| ponytail | Agent skill | Agent plugin (Claude Code and others) | free | MIT | established |
+| ui-ux-pro-max | Agent skill | Agent skill, CLI | freemium | MIT | established |
+| graphify | Tool | Python, CLI and agent skill (Claude Code, Cursor, Codex, Gemini CLI) | freemium | Apache-2.0 | established |
+| caveman | Agent skill | Agent skill, local proxy | freemium | Apache-2.0 | established |
+| addyosmani-agent-skills | Agent skill | Agent skills (Claude Code and other agents) | free | MIT | established |
+| skiper-ui | UI library | React, Next.js, shadcn/ui, Tailwind CSS | freemium | Proprietary (own license; not open source) | growing |
+| magic-ui | UI library | React, TypeScript, Tailwind CSS, Motion | freemium | MIT | established |

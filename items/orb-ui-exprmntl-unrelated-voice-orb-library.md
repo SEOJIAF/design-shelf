@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open-source MIT React voice AI component library
 - **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 105 (as of 2026-12-23)
+- **GitHub stars:** 105 (as of 2026-12-24)
 - **Website:** https://orb-ui.com/
 - **Repository:** https://github.com/exprmntl/orb-ui
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhK22nRMFRY)

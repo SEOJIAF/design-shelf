@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free
 - **License:** Unlicense (no clear license: ask before shipping anything from it)
-- **GitHub stars:** 165 (as of 2026-12-23)
+- **GitHub stars:** 165 (as of 2026-12-24)
 - **Website:** https://github.com/textura-agency/next16-claude-starter
 - **Repository:** https://github.com/textura-agency/next16-claude-starter
 - **Added:** 2026-12-23 · **Source:** Instagram reel (reel DhLe7ZJpwJT)

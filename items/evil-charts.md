@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — 100% free & open-source; no paid tier detected
 - **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 3,311 (as of 2026-12-23)
+- **GitHub stars:** 3,311 (as of 2026-12-24)
 - **Website:** https://evilcharts.com/
 - **Repository:** https://github.com/legions-developer/evilcharts
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhI2acER___, DhK22nRMFRY)

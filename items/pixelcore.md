@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT coding-agent skill
 - **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 3,368 (as of 2026-12-23)
+- **GitHub stars:** 3,368 (as of 2026-12-24)
 - **Website:** https://github.com/xikhar/pixelcore
 - **Repository:** https://github.com/xikhar/pixelcore
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhNirg5qY40)

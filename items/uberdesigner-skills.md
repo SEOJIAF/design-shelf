@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — repo and MCP connection (Pro templates require a paid plan)
 - **License:** Apache-2.0 (repo/skills; pulled templates proprietary) (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 1 (as of 2026-12-23)
+- **GitHub stars:** 1 (as of 2026-12-24)
 - **Website:** https://uberdesigner.ai/mcp
 - **Repository:** https://github.com/seanaiux/uberdesigner-skills
 - **Added:** 2026-12-22 · **Source:** Instagram reel (reel DhQpVdHR1M9)

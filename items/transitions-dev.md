@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** freemium: freemium — Free (100 AI credits/mo, core library, 10 motion fixes/mo); Pro $12/mo (66 transitions, 600 credits/mo); Business $59/mo
 - **License:** Custom / NOASSERTION (tooling MIT; transitions & skills non-redistribution) (open core or partly restricted: check which parts are commercial)
-- **GitHub stars:** 7,110 (as of 2026-12-23)
+- **GitHub stars:** 7,110 (as of 2026-12-24)
 - **Website:** https://transitions.dev/
 - **Repository:** https://github.com/Jakubantalik/transitions.dev
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhI2acER___, DhK22nRMFRY)

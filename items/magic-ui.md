@@ -1,0 +1,40 @@
+# Magic UI
+
+> Animated React components and effects for landing pages, built with Tailwind CSS and Motion.
+
+- **Type:** UI library
+- **Framework:** React, TypeScript, Tailwind CSS, Motion
+- **Maturity:** established (widely used and stable; safe default)
+- **Pricing:** freemium: freemium — library free; Pro $199 one-time for an individual, non-refundable
+- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **GitHub stars:** 24,486 (as of 2026-12-24)
+- **Website:** https://magicui.design
+- **Repository:** https://github.com/magicuidesign/magicui
+- **Added:** 2026-12-24 · **Source:** Instagram reel (reel DfaFIoNBU39)
+
+## Install
+
+```sh
+npx shadcn@latest add @magicui/globe
+```
+
+## Use when
+
+You want open-source animated sections and effects alongside shadcn/ui.
+
+## Avoid when
+
+You need plain application components or are not using React.
+
+## Caveats
+
+Pro templates and blocks are a separate, non-refundable purchase.
+
+## Alternatives
+
+- [Animate UI](https://design.oryks.org/items/animate-ui.md): You want animated versions of common primitives for a shadcn stack.
+- [React Bits](https://design.oryks.org/items/react-bits.md): You want eye-catching interactive React components and backgrounds.
+- [Skiper UI](https://design.oryks.org/items/skiper-ui.md): You want unusual animated components for a personal shadcn/ui project.
+
+---
+From The Design Shelf (https://design.oryks.org/#item=magic-ui). Full catalog: https://design.oryks.org/catalog.json

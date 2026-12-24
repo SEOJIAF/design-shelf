@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** freemium: freemium — free open source; paid Motion+ optional
 - **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 37,136 (as of 2026-12-23)
+- **GitHub stars:** 37,136 (as of 2026-12-24)
 - **Website:** https://motion.dev/
 - **Repository:** https://github.com/motiondivision/motion
 - **Added:** 2026-12-22 · **Source:** Instagram reel (reel DhOZQAsqw8g)

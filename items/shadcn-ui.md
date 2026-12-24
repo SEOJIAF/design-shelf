@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT copy-paste React component system
 - **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
-- **GitHub stars:** 131,208 (as of 2026-12-23)
+- **GitHub stars:** 131,208 (as of 2026-12-24)
 - **Website:** https://ui.shadcn.com/
 - **Repository:** https://github.com/shadcn-ui/ui
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhNirg5qY40)
