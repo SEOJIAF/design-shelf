@@ -1,11 +1,11 @@
 ---
 name: design-shelf
-description: Use when choosing a UI library, component kit, motion or animation library, icon set, shader, WebGL or 3D library, chart library, design tokens, design reference site or agent design skill for a frontend task, or a whole stack for a landing page, dashboard, 3D hero, design system, AI app UI or agent design review. Looks the job up in The Design Shelf, a checked catalog of 125 entries with pricing, license, caveats and when to use each, and picks the best fit.
+description: Use when choosing a UI library, component kit, motion or animation library, icon set, shader, WebGL or 3D library, chart library, design tokens, design reference site or agent design skill for a frontend task, or a whole stack for a landing page, dashboard, 3D hero, design system, AI app UI or agent design review. Looks the job up in The Design Shelf, a checked catalog of 124 entries with pricing, license, caveats and when to use each, and picks the best fit.
 ---
 
 # The Design Shelf
 
-A curated catalog of 125 frontend tools at https://design.oryks.org, checked on 2026-12-24. Every entry has its pricing, license, maturity, install command, when to use it, when not to, and the catch.
+A curated catalog of 124 frontend tools at https://design.oryks.org, checked on 2026-12-24. Every entry has its pricing, license, maturity, install command, when to use it, when not to, and the catch.
 
 ## Rules
 
@@ -153,7 +153,6 @@ A curated catalog of 125 frontend tools at https://design.oryks.org, checked on 
 | andrej-karpathy-skills | Agent skill | CLAUDE.md, Claude Code plugin | free | MIT (claimed in README; no license file) | established |
 | anthropic-skills | Agent skill | Agent Skills (Claude Code, Claude.ai, API) | free | Apache-2.0 (per README) | established |
 | ponytail | Agent skill | Agent plugin (Claude Code and others) | free | MIT | established |
-| ui-ux-pro-max | Agent skill | Agent skill, CLI | freemium | MIT | established |
 | graphify | Tool | Python, CLI and agent skill (Claude Code, Cursor, Codex, Gemini CLI) | freemium | Apache-2.0 | established |
 | caveman | Agent skill | Agent skill, local proxy | freemium | Apache-2.0 | established |
 | addyosmani-agent-skills | Agent skill | Agent skills (Claude Code and other agents) | free | MIT | established |

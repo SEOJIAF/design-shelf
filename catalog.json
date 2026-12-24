@@ -3,7 +3,7 @@
   "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, design references and agent design skills, each with pricing, license, caveats and when to use it.",
   "siteUrl": "https://design.oryks.org",
   "updated": "2026-12-24",
-  "count": 125,
+  "count": 124,
   "schemaVersion": 2,
   "files": {
     "catalog": "https://design.oryks.org/catalog.json",
@@ -5198,51 +5198,6 @@
       "image": "https://design.oryks.org/assets/ponytail.webp",
       "page": "https://design.oryks.org/#item=ponytail",
       "markdown": "https://design.oryks.org/items/ponytail.md"
-    },
-    {
-      "slug": "ui-ux-pro-max",
-      "name": "UI UX Pro Max",
-      "url": "https://www.uupm.cc",
-      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "type": "skill",
-      "typeLabel": "Agent skill",
-      "framework": "Agent skill, CLI",
-      "maturity": "established",
-      "pricing": "freemium — free basic version; paid Premium for brand and logo features (price not found)",
-      "tier": "freemium",
-      "license": "MIT",
-      "licenseGroup": "permissive",
-      "stars": 169552,
-      "install": "npm install -g ui-ux-pro-max-cli",
-      "use_when": "You want an agent to choose a style, palette and fonts before building UI.",
-      "avoid_when": "You already have a design system, or need the brand and logo features for free.",
-      "alternatives": [
-        "taste-skill-leonxlnx-taste-skill",
-        "impeccable",
-        "interface-design"
-      ],
-      "tags": [
-        "skill",
-        "freemium",
-        "permissive",
-        "established",
-        "github",
-        "reel"
-      ],
-      "description": "Skill and CLI that give coding agents a searchable set of UI styles, palettes and font pairings.",
-      "caveats": "Brand and logo features need paid Premium, and we could not find its price.",
-      "preferredStack": false,
-      "source": "Instagram reel",
-      "reels": [
-        "DeumR-AE7Xy"
-      ],
-      "reelUrls": [
-        "https://www.instagram.com/reel/DeumR-AE7Xy/"
-      ],
-      "added": "2026-12-24",
-      "image": "https://design.oryks.org/assets/ui-ux-pro-max.webp",
-      "page": "https://design.oryks.org/#item=ui-ux-pro-max",
-      "markdown": "https://design.oryks.org/items/ui-ux-pro-max.md"
     },
     {
       "slug": "graphify",
