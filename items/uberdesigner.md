@@ -6,7 +6,7 @@
 - **Framework:** Vite + React, HTML/CSS, AI prompts, 26 Figma files
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** freemium: freemium — 116 free templates (3/day on web, personal use only); Pro $29/mo or $249/yr (EU/SK geo-price $23/mo or $199/yr)
-- **License:** Proprietary (commercial use on active Pro only; no AI training) (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (commercial use on active Pro only; no AI training) (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://uberdesigner.ai
 - **Added:** 2026-12-22 · **Source:** Instagram reel (reel DhQpVdHR1M9)
 

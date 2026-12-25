@@ -6,7 +6,7 @@
 - **Framework:** macOS app
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free in early access (macOS)
-- **License:** Proprietary (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://useamoeba.com/
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhHOqdAOpnu)
 

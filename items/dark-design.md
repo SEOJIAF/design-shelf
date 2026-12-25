@@ -6,7 +6,7 @@
 - **Framework:** Website (browse only)
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — free to browse; paid sponsorship slots $299–$599 per 30 days
-- **License:** Proprietary (Y5K LLC) (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (Y5K LLC) (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://www.dark.design/
 - **Added:** 2026-12-22 · **Source:** Instagram reel (reel DhIcQdCoMKc)
 

@@ -6,7 +6,7 @@
 - **Framework:** Agent skill (Claude Code, Node.js)
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open source
-- **License:** AGPL-3.0 (open with conditions (MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first)
+- **License:** AGPL-3.0 (open with conditions (SIL OFL, MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first)
 - **GitHub stars:** 181 (as of 2026-12-24)
 - **Website:** https://uberdesigner.ai/skill
 - **Repository:** https://github.com/bogdan239/uberdesigner-studio

@@ -6,7 +6,7 @@
 - **Framework:** Nuxt / Vue, Three.js, GSAP, WebGL
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free to browse
-- **License:** Proprietary (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://guillaumecolombel.fr
 - **Added:** 2026-12-23 · **Source:** Instagram reel (reel DgXC7sHOYju)
 

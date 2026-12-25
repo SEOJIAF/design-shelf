@@ -2,7 +2,7 @@
 
 For requests like: "fix the typography", "colours clash", "better button labels".
 
-Wrong job? If you are not sure what is wrong: [Polish a UI that works](https://design.oryks.org/jobs/polish.md).
+Wrong job? If you are not sure what is wrong: [Polish a UI that works](https://design.oryks.org/jobs/polish.md). If you need a different typeface: [Choose a font](https://design.oryks.org/jobs/fonts.md).
 
 Listed by fit, not popularity. Compare each "Pick when" with this case and take the closest one that passes your stack, price, license and needs. "Default" is the pick when nothing else is closer.
 

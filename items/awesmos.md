@@ -6,7 +6,7 @@
 - **Framework:** React, Tailwind CSS
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** freemium: freemium — 15 verified free components on /components; one-time Pro $69 (reg $119, 150+ comps), Pro+ $129 (reg $199, +42 heroes/40 blocks/30 gradients), All Access $199 (reg $399, +20 templates & MCP), Team $399 (reg $999, 10 seats)
-- **License:** Proprietary (commercial license on paid tiers) (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (commercial license on paid tiers) (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://awesmos.com/
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhK22nRMFRY)
 

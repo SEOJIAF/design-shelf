@@ -1,6 +1,6 @@
 ---
 name: design-shelf
-description: Picks the best agent skill, frontend library or design resource for a job from The Design Shelf, a checked catalog with license, price and caveats. Covers designing a page or app screen, making UI stop looking AI-made, polish, UX and accessibility review, motion, hero effects, 3D, components, charts, icons, Figma to code, inspiration, product images and video, and skills that change how an agent works. Use when the user asks which skill, library or tool to use, wants alternatives or a comparison, or a design or frontend task needs a skill or dependency the project does not have yet, even if they never say so (e.g. "make this hero feel alive", "this looks vibe-coded", "I need graphs here"). Not for work that tools already in the project can do, or for backend libraries.
+description: Picks the best agent skill, frontend library or design resource for a job from The Design Shelf, a checked catalog with license, price and caveats. Covers designing a page or app screen, making UI stop looking AI-made, polish, UX and accessibility review, motion, hero effects, 3D, components, charts, icons, fonts, Figma to code, inspiration, product images and video, and skills that change how an agent works. Use when the user asks which skill, library or tool to use, wants alternatives or a comparison, or a design or frontend task needs a skill or dependency the project does not have yet, even if they never say so (e.g. "make this hero feel alive", "this looks vibe-coded", "I need graphs here"). Not for work that tools already in the project can do, or for backend libraries.
 ---
 
 # Choosing a design skill or frontend tool
@@ -46,7 +46,7 @@ Start from the job, not from a type or a star count. Each job has a short page t
 
 ## Jobs
 
-**Decide the look:** `new-page` design a new website or landing page; `references` find inspiration; `app-patterns` see how real apps solve a screen or flow; `site-studies` study how a standout site is built; `capture-style` turn a look into rules agents follow; `templates` start from a template, section or prompt.
+**Decide the look:** `new-page` design a new website or landing page; `references` find inspiration; `app-patterns` see how real apps solve a screen or flow; `site-studies` study how a standout site is built; `fonts` choose a font; `capture-style` turn a look into rules agents follow; `templates` start from a template, section or prompt.
 
 **Build the interface:** `components` choose a component library; `design-system` build your own design system; `product-ui` design a dashboard or app screen; `charts` show data in charts; `ai-chat` build a chat, voice or agent interface; `small-parts` add icons, toasts or another small part; `diagrams` make a diagram or node editor; `figma` turn a Figma design into code.
 

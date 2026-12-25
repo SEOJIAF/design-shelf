@@ -6,7 +6,7 @@
 - **Framework:** Website (browse only)
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** freemium: freemium — Refero Styles (2,000+ pre-extracted DESIGN.md / Tailwind v4 / tokens) free without login; full Refero (145k+ screens, flows, Figma plugin, MCP, Skill): Free (~3% library), Pro $10/mo yearly ($120/yr), Team $12/seat/mo (40% student discount)
-- **License:** Proprietary platform (free browsing/copying of styles) (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary platform (free browsing/copying of styles) (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://styles.refero.design/
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhHOqdAOpnu)
 

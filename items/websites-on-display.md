@@ -6,7 +6,7 @@
 - **Framework:** Website (browse only)
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — free to browse and submit; ad-supported
-- **License:** Proprietary (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://ondisplay.website/
 - **Added:** 2026-12-22 · **Source:** Instagram reel (reel DhIcQdCoMKc)
 

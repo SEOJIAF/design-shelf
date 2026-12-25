@@ -6,7 +6,7 @@
 - **Framework:** Website (browse only)
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — free to browse and submit; paid ads $500/mo or $550 one-time
-- **License:** Proprietary (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://godly.design/
 - **Added:** 2026-12-22 · **Source:** Instagram reel (reel DhIcQdCoMKc)
 

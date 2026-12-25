@@ -6,7 +6,7 @@
 - **Framework:** Agent skill (Three.js, Python 3, Puppeteer/FFmpeg)
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — user-uploaded skill ZIP (no paywall)
-- **License:** Proprietary / Unclear (bundled Three.js r187 MIT; Inter SIL OFL 1.1) (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary / Unclear (bundled Three.js r187 MIT; Inter SIL OFL 1.1) (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Download:** https://design.oryks.org/downloads/atlas-stripe-motion.zip
 - **Works on:** new work
 - **Gives you:** One offline HTML film, or an MP4

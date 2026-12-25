@@ -1,9 +1,9 @@
 {
   "name": "The Design Shelf",
-  "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, design references and agent design skills, each with pricing, license, caveats and when to use it.",
+  "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, fonts, design references and agent design skills, each with pricing, license, caveats and when to use it.",
   "siteUrl": "https://design.oryks.org",
   "updated": "2026-12-25",
-  "count": 136,
+  "count": 153,
   "schemaVersion": 2,
   "files": {
     "jobs": "https://design.oryks.org/jobs.json",
@@ -30,8 +30,8 @@
     "licenseGroup": {
       "permissive": "MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept",
       "open-core": "open core or partly restricted: check which parts are commercial",
-      "conditions": "open with conditions (MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first",
-      "proprietary": "proprietary or reference only: do not copy code or assets",
+      "conditions": "open with conditions (SIL OFL, MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first",
+      "proprietary": "proprietary or reference only: do not copy code or assets unless its own terms allow it",
       "unclear": "no clear license: ask before shipping anything from it"
     },
     "install": "install command when there is one; null for sites, references and repos without a package",
@@ -59,6 +59,7 @@
     "ui-library": "UI library",
     "skill": "Agent skill",
     "reference": "Reference",
+    "font": "Font",
     "motion-library": "Motion library",
     "tool": "Tool",
     "mcp-server": "MCP server",
@@ -7094,6 +7095,845 @@
       "image": "https://design.oryks.org/assets/daisyui.webp",
       "page": "https://design.oryks.org/#item=daisyui",
       "markdown": "https://design.oryks.org/items/daisyui.md"
+    },
+    {
+      "slug": "antialgorithm",
+      "name": "antialgorithm",
+      "url": "https://github.com/mankidev/antialgorithm",
+      "repo": "https://github.com/mankidev/antialgorithm",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, Cursor)",
+      "maturity": "early",
+      "pricing": "free — open-source MIT; model usage is billed by your AI provider",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 2281,
+      "install": "npx skills add mankidev/antialgorithm",
+      "use_when": "The creative choice is still open and the first ideas feel generic: a name, a slogan, a poster, a visual direction or a layout.",
+      "avoid_when": "The look or wording is already decided, or you want the plain, standard version.",
+      "alternatives": [
+        "taste-skill-leonxlnx-taste-skill",
+        "unslop",
+        "impeccable"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "early",
+        "github",
+        "reel"
+      ],
+      "description": "Makes the agent name its most average idea first, then move away from it for a reason taken from the project. Works for names, copy, stories, posters and UI.",
+      "caveats": "Loads by itself on any open creative choice; the README shows how to make it opt-in. Keeps a small history file in ~/.local/state/antialgorithm/. In the 'with' and 'without' showcase, the 'with' row was picked from about a dozen runs.",
+      "preferredStack": false,
+      "jobs": [
+        "new-page",
+        "unslop"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "An idea, text or design that avoids the obvious pick, with a reason for the choice",
+        "needs": "Python 3 for its scripts; numpy, Pillow and rsvg-convert or cairosvg for the SVG check",
+        "asks": [
+          "Name this product, nothing obvious",
+          "This poster idea is too safe, push it further"
+        ],
+        "instead": [
+          {
+            "slug": "taste-skill-leonxlnx-taste-skill",
+            "when": "you want a full web page art-directed and built"
+          },
+          {
+            "slug": "unslop",
+            "when": "a finished screen looks AI-made and its content must stay"
+          },
+          {
+            "slug": "impeccable",
+            "when": "the direction is right and it needs polish"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 2500
+      },
+      "source": "Instagram reel",
+      "reels": [
+        "DgZBT-vR2WE"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DgZBT-vR2WE/"
+      ],
+      "added": "2026-12-25",
+      "image": "https://design.oryks.org/assets/antialgorithm.webp",
+      "page": "https://design.oryks.org/#item=antialgorithm",
+      "markdown": "https://design.oryks.org/items/antialgorithm.md"
+    },
+    {
+      "slug": "onest",
+      "name": "Onest",
+      "url": "https://fonts.google.com/specimen/Onest",
+      "repo": "https://github.com/simpals/onest",
+      "type": "font",
+      "typeLabel": "Font",
+      "framework": "Any website, app or design file",
+      "maturity": "growing",
+      "pricing": "free — open-source SIL OFL 1.1",
+      "tier": "free",
+      "license": "SIL OFL 1.1",
+      "licenseGroup": "conditions",
+      "stars": 82,
+      "install": "npm i @fontsource-variable/onest",
+      "use_when": "You need one clean sans for an interface in both Latin and Cyrillic.",
+      "avoid_when": "You need italics: it has none.",
+      "alternatives": [
+        "geist",
+        "mulish",
+        "inter-tight"
+      ],
+      "tags": [
+        "font",
+        "free",
+        "conditions",
+        "growing",
+        "github",
+        "reel"
+      ],
+      "description": "Friendly sans serif for interfaces and text, with matching Latin and Cyrillic. Variable weight from Thin to Black.",
+      "caveats": "No italics. You may use, embed and self-host it in commercial work. SIL OFL: the font files cannot be sold on their own.",
+      "preferredStack": false,
+      "jobs": [
+        "fonts"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "DhWE1SeOMu0"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhWE1SeOMu0/"
+      ],
+      "added": "2026-12-25",
+      "image": "https://design.oryks.org/assets/onest.webp",
+      "page": "https://design.oryks.org/#item=onest",
+      "markdown": "https://design.oryks.org/items/onest.md"
+    },
+    {
+      "slug": "instrument-serif",
+      "name": "Instrument Serif",
+      "url": "https://fonts.google.com/specimen/Instrument+Serif",
+      "repo": "https://github.com/Instrument/instrument-serif",
+      "type": "font",
+      "typeLabel": "Font",
+      "framework": "Any website, app or design file",
+      "maturity": "growing",
+      "pricing": "free — open-source SIL OFL 1.1",
+      "tier": "free",
+      "license": "SIL OFL 1.1",
+      "licenseGroup": "conditions",
+      "stars": 388,
+      "install": "npm i @fontsource/instrument-serif",
+      "use_when": "You want an elegant serif headline, or one italic word next to a plain sans.",
+      "avoid_when": "You need bold, small text or long reading.",
+      "alternatives": [
+        "italiana",
+        "instrument-sans"
+      ],
+      "tags": [
+        "font",
+        "free",
+        "conditions",
+        "growing",
+        "github",
+        "reel"
+      ],
+      "description": "Condensed display serif with a regular and an expressive italic.",
+      "caveats": "One weight only, no bold. You may use, embed and self-host it in commercial work. SIL OFL: the font files cannot be sold on their own.",
+      "preferredStack": false,
+      "jobs": [
+        "fonts"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "DhWE1SeOMu0"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhWE1SeOMu0/"
+      ],
+      "added": "2026-12-25",
+      "image": "https://design.oryks.org/assets/instrument-serif.webp",
+      "page": "https://design.oryks.org/#item=instrument-serif",
+      "markdown": "https://design.oryks.org/items/instrument-serif.md"
+    },
+    {
+      "slug": "instrument-sans",
+      "name": "Instrument Sans",
+      "url": "https://fonts.google.com/specimen/Instrument+Sans",
+      "repo": "https://github.com/Instrument/instrument-sans",
+      "type": "font",
+      "typeLabel": "Font",
+      "framework": "Any website, app or design file",
+      "maturity": "growing",
+      "pricing": "free — open-source SIL OFL 1.1",
+      "tier": "free",
+      "license": "SIL OFL 1.1",
+      "licenseGroup": "conditions",
+      "stars": 372,
+      "install": "npm i @fontsource-variable/instrument-sans",
+      "use_when": "You want one family that can go condensed for headlines and normal width for text.",
+      "avoid_when": "You need Cyrillic or weights lighter than Regular.",
+      "alternatives": [
+        "host-grotesk",
+        "bricolage-grotesque",
+        "general-sans"
+      ],
+      "tags": [
+        "font",
+        "free",
+        "conditions",
+        "growing",
+        "github",
+        "reel"
+      ],
+      "description": "Precise sans serif with variable weight and width, plus italics.",
+      "caveats": "Latin only; weights 400 to 700. You may use, embed and self-host it in commercial work. SIL OFL: the font files cannot be sold on their own.",
+      "preferredStack": false,
+      "jobs": [
+        "fonts"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "DhWE1SeOMu0"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhWE1SeOMu0/"
+      ],
+      "added": "2026-12-25",
+      "image": "https://design.oryks.org/assets/instrument-sans.webp",
+      "page": "https://design.oryks.org/#item=instrument-sans",
+      "markdown": "https://design.oryks.org/items/instrument-sans.md"
+    },
+    {
+      "slug": "mulish",
+      "name": "Mulish",
+      "url": "https://fonts.google.com/specimen/Mulish",
+      "repo": "https://github.com/googlefonts/mulish",
+      "type": "font",
+      "typeLabel": "Font",
+      "framework": "Any website, app or design file",
+      "maturity": "established",
+      "pricing": "free — open-source SIL OFL 1.1",
+      "tier": "free",
+      "license": "SIL OFL 1.1",
+      "licenseGroup": "conditions",
+      "stars": 66,
+      "install": "npm i @fontsource-variable/mulish",
+      "use_when": "You need a quiet, readable sans with many weights and real italics.",
+      "avoid_when": "You want the type itself to stand out.",
+      "alternatives": [
+        "onest",
+        "geist",
+        "inter-tight"
+      ],
+      "tags": [
+        "font",
+        "free",
+        "conditions",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "Minimal sans serif for text and headlines, with italics and a very wide weight range (200 to 1000). Latin and Cyrillic.",
+      "caveats": "You may use, embed and self-host it in commercial work. SIL OFL: the font files cannot be sold on their own.",
+      "preferredStack": false,
+      "jobs": [
+        "fonts"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "DhWE1SeOMu0"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhWE1SeOMu0/"
+      ],
+      "added": "2026-12-25",
+      "image": "https://design.oryks.org/assets/mulish.webp",
+      "page": "https://design.oryks.org/#item=mulish",
+      "markdown": "https://design.oryks.org/items/mulish.md"
+    },
+    {
+      "slug": "general-sans",
+      "name": "General Sans",
+      "url": "https://www.fontshare.com/fonts/general-sans",
+      "repo": null,
+      "type": "font",
+      "typeLabel": "Font",
+      "framework": "Any website, app or design file",
+      "maturity": "established",
+      "pricing": "free — personal and commercial use under the ITF Free Font License",
+      "tier": "free",
+      "license": "ITF Free Font License 2.0 (proprietary freeware, not open source)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": null,
+      "use_when": "You want a clean, neutral brand and interface sans, and the license limits are fine.",
+      "avoid_when": "The project is open source, or you hand font files to clients.",
+      "alternatives": [
+        "satoshi",
+        "instrument-sans",
+        "geist"
+      ],
+      "tags": [
+        "font",
+        "free",
+        "proprietary",
+        "established",
+        "reel"
+      ],
+      "description": "Neutral sans serif from Fontshare: 12 styles from Extralight to Bold with italics, plus 2 variable files.",
+      "caveats": "Not open source: proprietary freeware from Indian Type Foundry. Free for personal and commercial use, and you may self-host it on your own sites. You may not put the files in a public repository, pass them to clients or contractors (they download their own copy), offer the font inside a design tool, or modify, subset or convert it.",
+      "preferredStack": false,
+      "jobs": [
+        "fonts"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "DhWE1SeOMu0"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhWE1SeOMu0/"
+      ],
+      "added": "2026-12-25",
+      "image": "https://design.oryks.org/assets/general-sans.webp",
+      "page": "https://design.oryks.org/#item=general-sans",
+      "markdown": "https://design.oryks.org/items/general-sans.md"
+    },
+    {
+      "slug": "satoshi",
+      "name": "Satoshi",
+      "url": "https://www.fontshare.com/fonts/satoshi",
+      "repo": null,
+      "type": "font",
+      "typeLabel": "Font",
+      "framework": "Any website, app or design file",
+      "maturity": "established",
+      "pricing": "free — personal and commercial use under the ITF Free Font License",
+      "tier": "free",
+      "license": "ITF Free Font License 2.0 (proprietary freeware, not open source)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": null,
+      "use_when": "You want a geometric startup-style sans for a brand, and the license limits are fine.",
+      "avoid_when": "The project is open source, or you want a face people have not seen often.",
+      "alternatives": [
+        "general-sans",
+        "geist",
+        "onest"
+      ],
+      "tags": [
+        "font",
+        "free",
+        "proprietary",
+        "established",
+        "reel"
+      ],
+      "description": "Geometric modern sans serif from Fontshare: 10 styles from Light to Black with italics, plus 2 variable files.",
+      "caveats": "Not open source: proprietary freeware from Indian Type Foundry. Free for personal and commercial use, and you may self-host it on your own sites. You may not put the files in a public repository, pass them to clients or contractors (they download their own copy), offer the font inside a design tool, or modify, subset or convert it.",
+      "preferredStack": false,
+      "jobs": [
+        "fonts"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "DhWE1SeOMu0"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhWE1SeOMu0/"
+      ],
+      "added": "2026-12-25",
+      "image": "https://design.oryks.org/assets/satoshi.webp",
+      "page": "https://design.oryks.org/#item=satoshi",
+      "markdown": "https://design.oryks.org/items/satoshi.md"
+    },
+    {
+      "slug": "host-grotesk",
+      "name": "Host Grotesk",
+      "url": "https://fonts.google.com/specimen/Host+Grotesk",
+      "repo": "https://github.com/Element-Type/HostGrotesk",
+      "type": "font",
+      "typeLabel": "Font",
+      "framework": "Any website, app or design file",
+      "maturity": "growing",
+      "pricing": "free — open-source SIL OFL 1.1",
+      "tier": "free",
+      "license": "SIL OFL 1.1",
+      "licenseGroup": "conditions",
+      "stars": 136,
+      "install": "npm i @fontsource-variable/host-grotesk",
+      "use_when": "You want a grotesque with a little character that still works in an interface.",
+      "avoid_when": "You need Cyrillic or Greek.",
+      "alternatives": [
+        "schibsted-grotesk",
+        "instrument-sans",
+        "space-grotesk"
+      ],
+      "tags": [
+        "font",
+        "free",
+        "conditions",
+        "growing",
+        "github",
+        "reel"
+      ],
+      "description": "Grotesque sans serif with italics. Variable weight from Light to Extrabold.",
+      "caveats": "Latin only. You may use, embed and self-host it in commercial work. SIL OFL: the font files cannot be sold on their own.",
+      "preferredStack": false,
+      "jobs": [
+        "fonts"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "DhWE1SeOMu0"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhWE1SeOMu0/"
+      ],
+      "added": "2026-12-25",
+      "image": "https://design.oryks.org/assets/host-grotesk.webp",
+      "page": "https://design.oryks.org/#item=host-grotesk",
+      "markdown": "https://design.oryks.org/items/host-grotesk.md"
+    },
+    {
+      "slug": "schibsted-grotesk",
+      "name": "Schibsted Grotesk",
+      "url": "https://fonts.google.com/specimen/Schibsted+Grotesk",
+      "repo": "https://github.com/schibsted/schibsted-grotesk",
+      "type": "font",
+      "typeLabel": "Font",
+      "framework": "Any website, app or design file",
+      "maturity": "growing",
+      "pricing": "free — open-source SIL OFL 1.1",
+      "tier": "free",
+      "license": "SIL OFL 1.1",
+      "licenseGroup": "conditions",
+      "stars": 115,
+      "install": "npm i @fontsource-variable/schibsted-grotesk",
+      "use_when": "You design news, editorial or content pages with strong headlines.",
+      "avoid_when": "You need light weights or Cyrillic.",
+      "alternatives": [
+        "host-grotesk",
+        "bricolage-grotesque",
+        "inter-tight"
+      ],
+      "tags": [
+        "font",
+        "free",
+        "conditions",
+        "growing",
+        "github",
+        "reel"
+      ],
+      "description": "Sturdy grotesque from the media group Schibsted, with italics. Variable weight from Regular to Black.",
+      "caveats": "Latin only; nothing lighter than Regular. You may use, embed and self-host it in commercial work. SIL OFL: the font files cannot be sold on their own.",
+      "preferredStack": false,
+      "jobs": [
+        "fonts"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "DhWE1SeOMu0"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhWE1SeOMu0/"
+      ],
+      "added": "2026-12-25",
+      "image": "https://design.oryks.org/assets/schibsted-grotesk.webp",
+      "page": "https://design.oryks.org/#item=schibsted-grotesk",
+      "markdown": "https://design.oryks.org/items/schibsted-grotesk.md"
+    },
+    {
+      "slug": "space-grotesk",
+      "name": "Space Grotesk",
+      "url": "https://fonts.google.com/specimen/Space+Grotesk",
+      "repo": "https://github.com/floriankarsten/space-grotesk",
+      "type": "font",
+      "typeLabel": "Font",
+      "framework": "Any website, app or design file",
+      "maturity": "established",
+      "pricing": "free — open-source SIL OFL 1.1",
+      "tier": "free",
+      "license": "SIL OFL 1.1",
+      "licenseGroup": "conditions",
+      "stars": 1852,
+      "install": "npm i @fontsource-variable/space-grotesk",
+      "use_when": "You want a technical look for headlines on a developer or science site.",
+      "avoid_when": "You want to avoid a look many AI-made pages share, or you need italics.",
+      "alternatives": [
+        "chakra-petch",
+        "host-grotesk",
+        "geist"
+      ],
+      "tags": [
+        "font",
+        "free",
+        "conditions",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "Quirky, technical sans serif based on Space Mono. Variable weight from Light to Bold.",
+      "caveats": "No italics. The original repo was last updated in 2023. You may use, embed and self-host it in commercial work. SIL OFL: the font files cannot be sold on their own.",
+      "preferredStack": false,
+      "jobs": [
+        "fonts"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "DhWE1SeOMu0"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhWE1SeOMu0/"
+      ],
+      "added": "2026-12-25",
+      "image": "https://design.oryks.org/assets/space-grotesk.webp",
+      "page": "https://design.oryks.org/#item=space-grotesk",
+      "markdown": "https://design.oryks.org/items/space-grotesk.md"
+    },
+    {
+      "slug": "funnel-display",
+      "name": "Funnel Display",
+      "url": "https://fonts.google.com/specimen/Funnel+Display",
+      "repo": "https://github.com/Dicotype/Funnel",
+      "type": "font",
+      "typeLabel": "Font",
+      "framework": "Any website, app or design file",
+      "maturity": "growing",
+      "pricing": "free — open-source SIL OFL 1.1",
+      "tier": "free",
+      "license": "SIL OFL 1.1",
+      "licenseGroup": "conditions",
+      "stars": 135,
+      "install": "npm i @fontsource-variable/funnel-display",
+      "use_when": "You want distinctive headlines and plan to pair them with a calmer text face.",
+      "avoid_when": "You need body text or italics.",
+      "alternatives": [
+        "bricolage-grotesque",
+        "unbounded",
+        "host-grotesk"
+      ],
+      "tags": [
+        "font",
+        "free",
+        "conditions",
+        "growing",
+        "github",
+        "reel"
+      ],
+      "description": "Display sans serif for headlines. Variable weight from Light to Extrabold; Funnel Sans is its text companion.",
+      "caveats": "Made for headlines. No italics; Latin only. You may use, embed and self-host it in commercial work. SIL OFL: the font files cannot be sold on their own.",
+      "preferredStack": false,
+      "jobs": [
+        "fonts"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "DhWE1SeOMu0"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhWE1SeOMu0/"
+      ],
+      "added": "2026-12-25",
+      "image": "https://design.oryks.org/assets/funnel-display.webp",
+      "page": "https://design.oryks.org/#item=funnel-display",
+      "markdown": "https://design.oryks.org/items/funnel-display.md"
+    },
+    {
+      "slug": "bricolage-grotesque",
+      "name": "Bricolage Grotesque",
+      "url": "https://fonts.google.com/specimen/Bricolage+Grotesque",
+      "repo": "https://github.com/ateliertriay/bricolage",
+      "type": "font",
+      "typeLabel": "Font",
+      "framework": "Any website, app or design file",
+      "maturity": "established",
+      "pricing": "free — open-source SIL OFL 1.1",
+      "tier": "free",
+      "license": "SIL OFL 1.1",
+      "licenseGroup": "conditions",
+      "stars": 497,
+      "install": "npm i @fontsource-variable/bricolage-grotesque",
+      "use_when": "You want one characterful family for big headlines and short text.",
+      "avoid_when": "You need italics or a neutral interface face.",
+      "alternatives": [
+        "funnel-display",
+        "schibsted-grotesk",
+        "instrument-sans"
+      ],
+      "tags": [
+        "font",
+        "free",
+        "conditions",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "Expressive grotesque that varies in weight, width and optical size, so it can be loud in headlines and calm in text.",
+      "caveats": "No italics. You may use, embed and self-host it in commercial work. SIL OFL: the font files cannot be sold on their own.",
+      "preferredStack": false,
+      "jobs": [
+        "fonts"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "DhWE1SeOMu0"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhWE1SeOMu0/"
+      ],
+      "added": "2026-12-25",
+      "image": "https://design.oryks.org/assets/bricolage-grotesque.webp",
+      "page": "https://design.oryks.org/#item=bricolage-grotesque",
+      "markdown": "https://design.oryks.org/items/bricolage-grotesque.md"
+    },
+    {
+      "slug": "chakra-petch",
+      "name": "Chakra Petch",
+      "url": "https://fonts.google.com/specimen/Chakra+Petch",
+      "repo": "https://github.com/cadsondemak/Chakra-Petch",
+      "type": "font",
+      "typeLabel": "Font",
+      "framework": "Any website, app or design file",
+      "maturity": "established",
+      "pricing": "free — open-source SIL OFL 1.1",
+      "tier": "free",
+      "license": "SIL OFL 1.1",
+      "licenseGroup": "conditions",
+      "stars": 23,
+      "install": "npm i @fontsource/chakra-petch",
+      "use_when": "You design a game, esports, hardware or sci-fi interface, or need Thai.",
+      "avoid_when": "You need calm text, or a variable font.",
+      "alternatives": [
+        "space-grotesk",
+        "unbounded"
+      ],
+      "tags": [
+        "font",
+        "free",
+        "conditions",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "Square sans serif with cut corners for Latin and Thai: 5 weights with italics.",
+      "caveats": "Not a variable font: load each weight you use. You may use, embed and self-host it in commercial work. SIL OFL: the font files cannot be sold on their own.",
+      "preferredStack": false,
+      "jobs": [
+        "fonts"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "DhWE1SeOMu0"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhWE1SeOMu0/"
+      ],
+      "added": "2026-12-25",
+      "image": "https://design.oryks.org/assets/chakra-petch.webp",
+      "page": "https://design.oryks.org/#item=chakra-petch",
+      "markdown": "https://design.oryks.org/items/chakra-petch.md"
+    },
+    {
+      "slug": "inter-tight",
+      "name": "Inter Tight",
+      "url": "https://fonts.google.com/specimen/Inter+Tight",
+      "repo": "https://github.com/googlefonts/inter-gf-tight",
+      "type": "font",
+      "typeLabel": "Font",
+      "framework": "Any website, app or design file",
+      "maturity": "established",
+      "pricing": "free — open-source SIL OFL 1.1",
+      "tier": "free",
+      "license": "SIL OFL 1.1",
+      "licenseGroup": "conditions",
+      "stars": 87,
+      "install": "npm i @fontsource-variable/inter-tight",
+      "use_when": "You use Inter and want large headlines that sit tighter.",
+      "avoid_when": "You set small text, where regular Inter reads better, or want something less common.",
+      "alternatives": [
+        "geist",
+        "onest",
+        "mulish"
+      ],
+      "tags": [
+        "font",
+        "free",
+        "conditions",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "Inter with tighter letter spacing for headlines. Variable weight with italics; Latin, Cyrillic and Greek.",
+      "caveats": "The GitHub repo for this version is archived, so it no longer gets fixes there. You may use, embed and self-host it in commercial work. SIL OFL: the font files cannot be sold on their own.",
+      "preferredStack": false,
+      "jobs": [
+        "fonts"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "DhWE1SeOMu0"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhWE1SeOMu0/"
+      ],
+      "added": "2026-12-25",
+      "image": "https://design.oryks.org/assets/inter-tight.webp",
+      "page": "https://design.oryks.org/#item=inter-tight",
+      "markdown": "https://design.oryks.org/items/inter-tight.md"
+    },
+    {
+      "slug": "geist",
+      "name": "Geist",
+      "url": "https://fonts.google.com/specimen/Geist",
+      "repo": "https://github.com/vercel/geist-font",
+      "type": "font",
+      "typeLabel": "Font",
+      "framework": "Any website, app or design file",
+      "maturity": "established",
+      "pricing": "free — open-source SIL OFL 1.1",
+      "tier": "free",
+      "license": "SIL OFL 1.1",
+      "licenseGroup": "conditions",
+      "stars": 3860,
+      "install": "npm i @fontsource-variable/geist",
+      "use_when": "You build a product, dashboard or developer tool and want a crisp, neutral sans.",
+      "avoid_when": "You want a warm or unusual voice.",
+      "alternatives": [
+        "inter-tight",
+        "onest",
+        "general-sans"
+      ],
+      "tags": [
+        "font",
+        "free",
+        "conditions",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "Vercel's sans serif for interfaces and developer tools. Variable weight with italics; Latin and Cyrillic, with a matching Geist Mono.",
+      "caveats": "You may use, embed and self-host it in commercial work. SIL OFL: the font files cannot be sold on their own.",
+      "preferredStack": false,
+      "jobs": [
+        "fonts"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "DhWE1SeOMu0"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhWE1SeOMu0/"
+      ],
+      "added": "2026-12-25",
+      "image": "https://design.oryks.org/assets/geist.webp",
+      "page": "https://design.oryks.org/#item=geist",
+      "markdown": "https://design.oryks.org/items/geist.md"
+    },
+    {
+      "slug": "italiana",
+      "name": "Italiana",
+      "url": "https://fonts.google.com/specimen/Italiana",
+      "repo": "https://github.com/googlefonts/italiana",
+      "type": "font",
+      "typeLabel": "Font",
+      "framework": "Any website, app or design file",
+      "maturity": "established",
+      "pricing": "free — open-source SIL OFL 1.1",
+      "tier": "free",
+      "license": "SIL OFL 1.1",
+      "licenseGroup": "conditions",
+      "stars": 0,
+      "install": "npm i @fontsource/italiana",
+      "use_when": "You need a large, delicate headline for fashion, beauty or an invitation.",
+      "avoid_when": "The text is small, long or needs a bold.",
+      "alternatives": [
+        "instrument-serif"
+      ],
+      "tags": [
+        "font",
+        "free",
+        "conditions",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "Thin, elegant display face inspired by Italian calligraphy.",
+      "caveats": "One weight, basic Latin only. Thin strokes disappear at small sizes. The star count is for the Google Fonts copy of the repo. You may use, embed and self-host it in commercial work. SIL OFL: the font files cannot be sold on their own.",
+      "preferredStack": false,
+      "jobs": [
+        "fonts"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "DhWE1SeOMu0"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhWE1SeOMu0/"
+      ],
+      "added": "2026-12-25",
+      "image": "https://design.oryks.org/assets/italiana.webp",
+      "page": "https://design.oryks.org/#item=italiana",
+      "markdown": "https://design.oryks.org/items/italiana.md"
+    },
+    {
+      "slug": "unbounded",
+      "name": "Unbounded",
+      "url": "https://fonts.google.com/specimen/Unbounded",
+      "repo": "https://github.com/w3f/unbounded",
+      "type": "font",
+      "typeLabel": "Font",
+      "framework": "Any website, app or design file",
+      "maturity": "growing",
+      "pricing": "free — open-source SIL OFL 1.1",
+      "tier": "free",
+      "license": "SIL OFL 1.1",
+      "licenseGroup": "conditions",
+      "stars": 209,
+      "install": "npm i @fontsource-variable/unbounded",
+      "use_when": "You want a short, loud headline or wordmark.",
+      "avoid_when": "The headline is long or must fit a phone: the letters are very wide.",
+      "alternatives": [
+        "funnel-display",
+        "chakra-petch",
+        "bricolage-grotesque"
+      ],
+      "tags": [
+        "font",
+        "free",
+        "conditions",
+        "growing",
+        "github",
+        "reel"
+      ],
+      "description": "Very wide, rounded display face. Variable weight from Extralight to Black; Latin and Cyrillic.",
+      "caveats": "No italics. You may use, embed and self-host it in commercial work. SIL OFL: the font files cannot be sold on their own.",
+      "preferredStack": false,
+      "jobs": [
+        "fonts"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "DhWE1SeOMu0"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhWE1SeOMu0/"
+      ],
+      "added": "2026-12-25",
+      "image": "https://design.oryks.org/assets/unbounded.webp",
+      "page": "https://design.oryks.org/#item=unbounded",
+      "markdown": "https://design.oryks.org/items/unbounded.md"
     }
   ]
 }

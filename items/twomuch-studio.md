@@ -6,7 +6,7 @@
 - **Framework:** Next.js, React Three Fiber, Three.js
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free to browse
-- **License:** Proprietary (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://www.twomuch.studio/
 - **Added:** 2026-12-23 · **Source:** Instagram reel (reel DgXC7sHOYju)
 

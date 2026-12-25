@@ -6,7 +6,7 @@
 - **Framework:** Single-file HTML, Three.js, GSAP, GLSL
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free to browse
-- **License:** Proprietary (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://howtotalktowhitekidsaboutracism.com
 - **Added:** 2026-12-23 · **Source:** Instagram reel (reel DgXC7sHOYju)
 

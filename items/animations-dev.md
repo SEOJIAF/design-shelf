@@ -6,7 +6,7 @@
 - **Framework:** Course (web)
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** paid: paid course / free essays (emilkowal.ski blog is free)
-- **License:** Proprietary course/docs (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary course/docs (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://animations.dev/
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DgQVS1SR235, DgTFLQespZg)
 

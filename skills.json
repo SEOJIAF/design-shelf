@@ -3,7 +3,7 @@
   "description": "All agent skills on the shelf, including each one inside a pack, with what it does, what it needs and how to install only that one.",
   "siteUrl": "https://design.oryks.org",
   "updated": "2026-12-25",
-  "count": 157,
+  "count": 158,
   "skills": [
     {
       "name": "Unslop",
@@ -191,6 +191,21 @@
       "install": "npx skills add JuliusBrussee/caveman -g",
       "run": null,
       "card": "https://design.oryks.org/items/caveman.md"
+    },
+    {
+      "name": "antialgorithm",
+      "pack": null,
+      "does": "Makes the agent name its most average idea first, then move away from it for a reason taken from the project. Works for names, copy, stories, posters and UI.",
+      "jobs": [
+        "new-page",
+        "unslop"
+      ],
+      "needs": "Python 3 for its scripts; numpy, Pillow and rsvg-convert or cairosvg for the SVG check",
+      "tokens": 2500,
+      "license": "MIT",
+      "install": "npx skills add mankidev/antialgorithm",
+      "run": null,
+      "card": "https://design.oryks.org/items/antialgorithm.md"
     },
     {
       "name": "animate",

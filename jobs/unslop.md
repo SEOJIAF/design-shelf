@@ -50,5 +50,15 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npx impeccable install`, then `/impeccable bolder`
 - **Card:** https://design.oryks.org/items/impeccable.md
 
+## 6. antialgorithm
+
+- **Pick when:** The idea itself is too average, not just the styling
+- **What it does:** Makes the agent name its most average idea first, then move away from it for a reason taken from the project. Works for names, copy, stories, posters and UI.
+- **Skip when:** The look or wording is already decided, or you want the plain, standard version.
+- **Facts:** Agent skill; free; MIT; early; about 2,500 tokens to load
+- **Needs:** Python 3 for its scripts; numpy, Pillow and rsvg-convert or cairosvg for the SVG check
+- **Install:** `npx skills add mankidev/antialgorithm`
+- **Card:** https://design.oryks.org/items/antialgorithm.md
+
 ---
 Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-25. All jobs: https://design.oryks.org/jobs.json

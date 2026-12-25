@@ -6,7 +6,7 @@
 - **Framework:** React, Tailwind CSS
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** freemium: freemium — Free basic components; Hover Pro $49 one-time forever (reg $149 + local taxes)
-- **License:** Proprietary (copyrighted; redistribution prohibited without permission) (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (copyrighted; redistribution prohibited without permission) (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://www.hover.dev/
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhK22nRMFRY)
 

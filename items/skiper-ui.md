@@ -6,7 +6,7 @@
 - **Framework:** React, Next.js, shadcn/ui, Tailwind CSS
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** freemium: freemium — some components free; Premium $129 or Exclusive $549, one-time
-- **License:** Proprietary (own license; not open source) (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (own license; not open source) (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://skiper-ui.com
 - **Added:** 2026-12-24 · **Source:** Instagram reel (reel DfaFIoNBU39)
 

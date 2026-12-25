@@ -6,7 +6,7 @@
 - **Framework:** HTML prompts, Next.js 16 (Full Stack)
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** freemium: freemium — free curated layers; Unlimited $99/yr or $139 life; Unlimited Plus $149/yr or $199 life; Full Stack Lifetime $249
-- **License:** Proprietary (commercial license; no resale/scraping) (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (commercial license; no resale/scraping) (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://www.getlayers.ai/
 - **Added:** 2026-12-23 · **Source:** Instagram reel (reel DhLe7ZJpwJT)
 

@@ -6,7 +6,7 @@
 - **Framework:** Website (browse only)
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** freemium: freemium — Free to browse public gallery; PRO $15/mo or $150/yr per seat; MCP is a SEPARATE plan at $29/mo or $69/qtr per seat
-- **License:** Proprietary (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://60fps.design/
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhHOqdAOpnu)
 

@@ -6,7 +6,7 @@
 - **Framework:** Figma
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** freemium: freemium — free plugin; premium imports need Unlimited Plus ($149/yr / $199 life) or Full Stack ($249)
-- **License:** Proprietary (commercial license; no resale) (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (commercial license; no resale) (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://www.figma.com/community/plugin/1684880097020437616
 - **Added:** 2026-12-23 · **Source:** Instagram reel (reel DhLe7ZJpwJT)
 

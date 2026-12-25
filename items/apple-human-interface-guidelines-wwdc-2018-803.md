@@ -6,7 +6,7 @@
 - **Framework:** Reference (Apple docs and video)
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free to read/watch
-- **License:** Apple Developer Documentation (proprietary or reference only: do not copy code or assets)
+- **License:** Apple Developer Documentation (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://developer.apple.com/design/human-interface-guidelines/
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DgTFLQespZg)
 

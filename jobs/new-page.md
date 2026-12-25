@@ -33,7 +33,17 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npx impeccable install`, then `/impeccable shape`
 - **Card:** https://design.oryks.org/items/impeccable.md
 
-## 4. frontend-design (from Anthropic Skills)
+## 4. antialgorithm
+
+- **Pick when:** The direction is open and the first ideas feel generic
+- **What it does:** Makes the agent name its most average idea first, then move away from it for a reason taken from the project. Works for names, copy, stories, posters and UI.
+- **Skip when:** The look or wording is already decided, or you want the plain, standard version.
+- **Facts:** Agent skill; free; MIT; early; about 2,500 tokens to load
+- **Needs:** Python 3 for its scripts; numpy, Pillow and rsvg-convert or cairosvg for the SVG check
+- **Install:** `npx skills add mankidev/antialgorithm`
+- **Card:** https://design.oryks.org/items/antialgorithm.md
+
+## 5. frontend-design (from Anthropic Skills)
 
 - **Pick when:** You want light guidance only, for few tokens
 - **What it does:** Short guidance for distinctive UI: direction, type and choices that do not read as templates. No scripts.
@@ -41,7 +51,7 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npx skills add anthropics/skills --skill frontend-design`
 - **Card:** https://design.oryks.org/items/anthropic-skills.md (covers the whole pack)
 
-## 5. apple-design-skill (naplesblue)
+## 6. apple-design-skill (naplesblue)
 
 - **Pick when:** It should look like apple.com
 - **What it does:** Builds web pages in the current apple.com and macOS look: open white canvas, full-width bands, one clear focal point, thin lines instead of cards, and frosted glass only where layers overlap. Ships tokens, components and a self-check.
@@ -50,7 +60,7 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `git clone https://github.com/naplesblue/apple-design-skill.git ~/.claude/skills/apple-liquid-glass`
 - **Card:** https://design.oryks.org/items/apple-design-skill-naplesblue.md
 
-## 6. next16-claude-starter
+## 7. next16-claude-starter
 
 - **Pick when:** There is no project yet and Next.js 16 is fine
 - **What it does:** A Next.js 16 and React 19 starter for animated marketing sites, with spring motion, text animation, Lenis, Tailwind v4, a vault of conventions, and hooks that make the agent read and update it.
@@ -60,7 +70,7 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `git clone https://github.com/textura-agency/next16-claude-starter.git my-project`
 - **Card:** https://design.oryks.org/items/next16-claude-starter.md
 
-## 7. charles-hero-mockups (from Charles Skills)
+## 8. charles-hero-mockups (from Charles Skills)
 
 - **Pick when:** You want to see the hero as an image before building
 - **What it does:** Mocks up landing-page heroes as finished images before any code is written.

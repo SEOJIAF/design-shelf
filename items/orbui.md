@@ -6,7 +6,7 @@
 - **Framework:** React
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** freemium: freemium — Free $0 (25 components w/ source & prompts — up from 20 in reel; sign-in required); Orb Complete $19 launch / reg $99 once (295 components + Studio; rises every 10 sales); Team $119 / reg $199 once
-- **License:** Proprietary (commercial license; client work permitted on free & paid) (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (commercial license; client work permitted on free & paid) (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://orbui.dev/
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhK22nRMFRY)
 

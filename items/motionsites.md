@@ -6,7 +6,7 @@
 - **Framework:** Website (browse only)
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** freemium: freemium — ~3 free prompt copies; paid $129/3mo, $279/yr, $399 lifetime (plus Studio agent plans)
-- **License:** Proprietary (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://motionsites.ai/
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhI2acER___)
 

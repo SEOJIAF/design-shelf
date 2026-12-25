@@ -6,7 +6,7 @@
 - **Framework:** Website (browse only)
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** freemium: freemium — Free unlimited saves/collections (per third-party pricing summaries); optional Premium $8/mo or $72/yr (short handles, collab, bulk ZIP export, grid sizing)
-- **License:** Proprietary (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://www.cosmos.so/
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhHOqdAOpnu)
 

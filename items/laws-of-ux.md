@@ -6,7 +6,7 @@
 - **Framework:** Website (browse only)
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free to read
-- **License:** Reference site (proprietary or reference only: do not copy code or assets)
+- **License:** Reference site (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://lawsofux.com/
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DgQVS1SR235)
 

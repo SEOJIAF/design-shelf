@@ -6,7 +6,7 @@
 - **Framework:** Website (browse only)
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** freemium: freemium — strictly limited Free tier (no flows, animations, or full search); Pro $10/mo billed yearly (flows, animations, Deep Search, AI credits, MCP); Team $16/member/mo yearly
-- **License:** Proprietary (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://mobbin.com/
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhHOqdAOpnu)
 

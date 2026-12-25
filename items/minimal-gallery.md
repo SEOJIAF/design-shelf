@@ -6,7 +6,7 @@
 - **Framework:** Website (browse only)
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — free to browse and 100% free to submit; sponsorships by quote
-- **License:** Proprietary (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://minimal.gallery/
 - **Added:** 2026-12-22 · **Source:** Instagram reel (reel DhIcQdCoMKc)
 

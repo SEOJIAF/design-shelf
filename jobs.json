@@ -17,7 +17,7 @@
             "make it distinctive, not a template"
           ],
           "first": "Taste Skill (Leonxlnx/taste-skill)",
-          "candidates": 7,
+          "candidates": 8,
           "url": "https://design.oryks.org/jobs/new-page.md"
         },
         {
@@ -55,6 +55,18 @@
           "first": "explain-interface",
           "candidates": 10,
           "url": "https://design.oryks.org/jobs/site-studies.md"
+        },
+        {
+          "id": "fonts",
+          "title": "Choose a font",
+          "asks": [
+            "which font should I use",
+            "headline font",
+            "alternative to Inter"
+          ],
+          "first": "Geist",
+          "candidates": 16,
+          "url": "https://design.oryks.org/jobs/fonts.md"
         },
         {
           "id": "capture-style",
@@ -365,7 +377,7 @@
             "too generic"
           ],
           "first": "Unslop",
-          "candidates": 5,
+          "candidates": 6,
           "url": "https://design.oryks.org/jobs/unslop.md"
         },
         {

@@ -6,7 +6,7 @@
 - **Framework:** React
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** unlisted: preferred stack (see site for details)
-- **License:** MIT + Commons Clause (open with conditions (MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first)
+- **License:** MIT + Commons Clause (open with conditions (SIL OFL, MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first)
 - **Website:** https://reactbits.dev/
 - **Added:** 2026-12-21 · **Source:** Instagram reel
 

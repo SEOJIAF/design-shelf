@@ -6,7 +6,7 @@
 - **Framework:** Website (browse only)
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free to read
-- **License:** Reference site (proprietary or reference only: do not copy code or assets)
+- **License:** Reference site (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://www.userinterface.wiki/
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DgQVS1SR235)
 

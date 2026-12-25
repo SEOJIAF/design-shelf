@@ -6,7 +6,7 @@
 - **Framework:** Browser generators → AI prompts
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free
-- **License:** Proprietary (commercial license; no resale/scraping) (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (commercial license; no resale/scraping) (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://www.getlayers.ai/tools
 - **Added:** 2026-12-23 · **Source:** Instagram reel (reel DhLe7ZJpwJT)
 

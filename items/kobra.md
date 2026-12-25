@@ -6,7 +6,7 @@
 - **Framework:** React
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** freemium: freemium — Free (11 components, PERSONAL USE ONLY — not commercial); Individual Lifetime $199 (launch, reg $249, 120+ components + MCP + skills); Teams $599/seat
-- **License:** Proprietary (Free tier is Personal Use Only) (proprietary or reference only: do not copy code or assets)
+- **License:** Proprietary (Free tier is Personal Use Only) (proprietary or reference only: do not copy code or assets unless its own terms allow it)
 - **Website:** https://kobra.systems/
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhI2acER___)
 
