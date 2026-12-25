@@ -31,5 +31,9 @@ Most useful features (flows, animations, full search, MCP) require paid Pro/Team
 - [60fps](https://design.oryks.org/items/60fps.md): You need real examples of how apps animate a specific interaction.
 - [Refero Styles](https://design.oryks.org/items/refero-styles.md): You want a ready design style to export as DESIGN.md for an agent.
 
+## Jobs it is a candidate for
+
+- [See how real apps solve a screen or flow](https://design.oryks.org/jobs/app-patterns.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=mobbin). Full catalog: https://design.oryks.org/catalog.json

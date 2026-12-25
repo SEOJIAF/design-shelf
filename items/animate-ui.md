@@ -31,5 +31,9 @@ Added from team memory preferred stack; stars/license/pricing not re-checked in 
 - [Motion-Primitives](https://design.oryks.org/items/motion-primitives.md): You want motion primitives that fit a shadcn and Tailwind stack.
 - [React Bits](https://design.oryks.org/items/react-bits.md): You want eye-catching interactive React components and backgrounds.
 
+## Jobs it is a candidate for
+
+- [Use ready animated components](https://design.oryks.org/jobs/animated-components.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=animate-ui). Full catalog: https://design.oryks.org/catalog.json

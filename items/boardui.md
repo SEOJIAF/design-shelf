@@ -33,5 +33,10 @@ Exact Pro lifetime price renders dynamically client-side and was not directly re
 - [AffectUI](https://design.oryks.org/items/affectui.md): You are building agent or AI chat interfaces and want single-file components.
 - [shadcn/ui](https://design.oryks.org/items/shadcn-ui.md): You need accessible, editable base components you own in your repo.
 
+## Jobs it is a candidate for
+
+- [Design a dashboard or app screen](https://design.oryks.org/jobs/product-ui.md)
+- [Build a chat, voice or agent interface](https://design.oryks.org/jobs/ai-chat.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=boardui). Full catalog: https://design.oryks.org/catalog.json

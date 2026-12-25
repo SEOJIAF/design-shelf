@@ -31,5 +31,9 @@ Added from team memory preferred stack; stars/license/pricing not re-checked in 
 - [shadcn/ui](https://design.oryks.org/items/shadcn-ui.md): You need accessible, editable base components you own in your repo.
 - [KokonutUI](https://design.oryks.org/items/kokonutui.md): You are building AI chat or agent UI on a shadcn stack.
 
+## Jobs it is a candidate for
+
+- [Use ready animated components](https://design.oryks.org/jobs/animated-components.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=cult-ui). Full catalog: https://design.oryks.org/catalog.json

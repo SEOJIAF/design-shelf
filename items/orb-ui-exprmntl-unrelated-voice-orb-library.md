@@ -6,7 +6,7 @@
 - **Framework:** React
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open-source MIT React voice AI component library
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 105 (as of 2026-12-24)
 - **Website:** https://orb-ui.com/
 - **Repository:** https://github.com/exprmntl/orb-ui
@@ -31,6 +31,10 @@ DISAMBIGUATION ONLY: Distinct, unrelated project from OrbUI (orbui.dev) shown in
 ## Alternatives
 
 - [OrbUI](https://design.oryks.org/items/orbui.md): You are building AI interfaces with streaming text, reasoning or orb states.
+
+## Jobs it is a candidate for
+
+- [Build a chat, voice or agent interface](https://design.oryks.org/jobs/ai-chat.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=orb-ui-exprmntl-unrelated-voice-orb-library). Full catalog: https://design.oryks.org/catalog.json

@@ -33,5 +33,9 @@ SEO title & social testimonials still claim 'completely FREE' despite strict 3 c
 - [React Bits](https://design.oryks.org/items/react-bits.md): You want eye-catching interactive React components and backgrounds.
 - [Animate UI](https://design.oryks.org/items/animate-ui.md): You want animated versions of common primitives for a shadcn stack.
 
+## Jobs it is a candidate for
+
+- [Use ready animated components](https://design.oryks.org/jobs/animated-components.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=originkit). Full catalog: https://design.oryks.org/catalog.json

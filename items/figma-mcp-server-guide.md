@@ -32,5 +32,9 @@ No SPDX license listed on GitHub; source reel DerxrOmTkCt was processed from cap
 
 - [Playwright MCP](https://design.oryks.org/items/playwright-mcp.md): Your agent needs to open, click through and screenshot a real browser to verify UI.
 
+## Jobs it is a candidate for
+
+- [Turn a Figma design into code](https://design.oryks.org/jobs/figma.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=figma-mcp-server-guide). Full catalog: https://design.oryks.org/catalog.json

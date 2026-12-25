@@ -1,15 +1,18 @@
 # ai-design-vault
 
-> Framework-agnostic Obsidian vault, .claude/ rules, 13 skills, 4 subagents, and /adapt command enforcing spring-only motion and three-tier design tokens.
+> Drops a design rulebook into any web project: conventions, path-scoped rules, 13 skills, 4 subagents and hooks. Run /adapt and it fits itself to your framework. Enforces spring motion and three-tier design tokens.
 
 - **Type:** Agent skill
 - **Framework:** Agent skill / Obsidian vault (Claude Code, Cursor, AGENTS.md)
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free
-- **License:** Unlicense (no clear license: ask before shipping anything from it)
+- **License:** Unlicense (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 48 (as of 2026-12-24)
 - **Website:** https://github.com/textura-agency/ai-design-vault
 - **Repository:** https://github.com/textura-agency/ai-design-vault
+- **Works on:** new work and existing work
+- **Gives you:** Rules, hooks and skills inside your repo
+- **Needs:** nothing beyond the agent
 - **Added:** 2026-12-23 · **Source:** Instagram reel (reel DhLe7ZJpwJT)
 
 ## Install
@@ -20,20 +23,27 @@ git clone https://github.com/textura-agency/ai-design-vault
 
 ## Use when
 
-You want agents to follow one shared design-token and spring-motion system across a project.
+You want every agent on a project to follow the same tokens and motion rules, whatever the framework.
+
+Suits requests like: "Make agents follow our design system in this Astro site"
 
 ## Avoid when
 
-Your project relies on CSS keyframes or GSAP timelines.
+Your project uses CSS keyframes, GSAP or a second animation library: its rules forbid them.
 
 ## Caveats
 
-Single initial commit (Aug 2026). Strict "one spring library, no keyframes" rules may clash with existing setups.
+Merge its AGENTS.md and CLAUDE.md with yours instead of overwriting them. Early project: one commit, August 2026. Hooks run on every session, prompt and turn end.
 
-## Alternatives
+## Choose something else when
 
-- [next16-claude-starter](https://design.oryks.org/items/next16-claude-starter.md): You start a new Next.js 16 site with Claude Code and want motion, QA and design rules wired from day one.
-- [Impeccable](https://design.oryks.org/items/impeccable.md): You want an agent to polish layout, type and colour or audit a frontend.
+- [next16-claude-starter](https://design.oryks.org/items/next16-claude-starter.md): you are starting fresh on Next.js 16
+- [ibelick Skills (ibelick/skills)](https://design.oryks.org/items/ibelick-skills.md): one DESIGN.md is enough (create-design-md)
+- [Interface Design](https://design.oryks.org/items/interface-design.md): it is a dashboard or SaaS app
+
+## Jobs it is a candidate for
+
+- [Turn a look into rules agents follow](https://design.oryks.org/jobs/capture-style.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=ai-design-vault). Full catalog: https://design.oryks.org/catalog.json

@@ -36,5 +36,9 @@ Looks recognisably Material unless heavily themed. Advanced data grid, chart and
 - [HeroUI](https://design.oryks.org/items/heroui.md): You want a good-looking React kit with little styling work.
 - [Base UI](https://design.oryks.org/items/base-ui.md): You need unstyled, accessible primitives you style yourself.
 
+## Jobs it is a candidate for
+
+- [Choose a component library](https://design.oryks.org/jobs/components.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=mui). Full catalog: https://design.oryks.org/catalog.json

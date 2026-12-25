@@ -6,7 +6,7 @@
 - **Framework:** React, JavaScript
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** freemium: freemium — free open source; paid Motion+ optional
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 37,136 (as of 2026-12-24)
 - **Website:** https://motion.dev/
 - **Repository:** https://github.com/motiondivision/motion
@@ -34,6 +34,10 @@ dqnamo Lab pins ^12.40.0; npm latest is 15.0.3.
 
 - [GSAP](https://design.oryks.org/items/gsap.md): You need timelines, scroll-driven choreography or SVG morphing at production quality.
 - [Anime.js](https://design.oryks.org/items/anime-js.md): You want a lightweight engine for CSS, SVG and canvas animation.
+
+## Jobs it is a candidate for
+
+- [Choose an animation library](https://design.oryks.org/jobs/motion-library.md)
 
 ## In stacks
 

@@ -6,7 +6,7 @@
 - **Framework:** React, vanilla JS (WebGL)
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — 100% free & open-source (@paper-design/shaders & @paper-design/shaders-react v0.0.84; Paper's separate hosted editor at paper.design is freemium)
-- **License:** Apache-2.0 (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** Apache-2.0 (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 4,253 (as of 2026-12-24)
 - **Website:** https://shaders.paper.design/
 - **Repository:** https://github.com/paper-design/shaders
@@ -35,6 +35,10 @@ README warns to pin your dependency version because breaking changes ship under 
 - [Cobe](https://design.oryks.org/items/cobe.md): You want a light rotating globe for a hero section.
 - [GLSL Studies](https://design.oryks.org/items/glsl-studies.md): You want shader references and examples to learn from or adapt.
 - [Three.js](https://design.oryks.org/items/three-js.md): You need full control over a 3D scene, shaders or WebGPU in plain JS.
+
+## Jobs it is a candidate for
+
+- [Give a hero a live background](https://design.oryks.org/jobs/hero-background.md)
 
 ## In stacks
 

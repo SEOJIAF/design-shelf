@@ -6,7 +6,7 @@
 - **Framework:** JavaScript, React (WebGL)
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 6,150 (as of 2026-12-24)
 - **Website:** https://cobe.vercel.app
 - **Repository:** https://github.com/shuding/cobe
@@ -34,6 +34,11 @@ Multiply size by devicePixelRatio for Retina. Keep markers under about 15–20. 
 
 - [React Three Fiber](https://design.oryks.org/items/react-three-fiber.md): You need 3D scenes inside a React app.
 - [Paper Shaders](https://design.oryks.org/items/paper-shaders.md): You need lightweight shader backgrounds such as mesh gradients without a 3D library.
+
+## Jobs it is a candidate for
+
+- [Give a hero a live background](https://design.oryks.org/jobs/hero-background.md)
+- [Build a 3D scene](https://design.oryks.org/jobs/3d-scene.md)
 
 ## In stacks
 

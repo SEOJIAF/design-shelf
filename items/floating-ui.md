@@ -6,7 +6,7 @@
 - **Framework:** JavaScript, React, Vue
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 32,982 (as of 2026-12-24)
 - **Website:** https://floating-ui.com
 - **Repository:** https://github.com/floating-ui/floating-ui
@@ -33,6 +33,11 @@ Keep the positioning wrapper separate from the animation wrapper. Use <FloatingP
 ## Alternatives
 
 - [Base UI](https://design.oryks.org/items/base-ui.md): You need unstyled, accessible primitives you style yourself.
+
+## Jobs it is a candidate for
+
+- [Build your own design system](https://design.oryks.org/jobs/design-system.md)
+- [Add icons, toasts or another small part](https://design.oryks.org/jobs/small-parts.md)
 
 ## In stacks
 

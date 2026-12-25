@@ -28,8 +28,13 @@ Official Apple sources; web adaptations require adapting iOS/macOS conventions t
 
 ## Alternatives
 
-- [Emil Kowalski Skills (incl. apple-design)](https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md): You want an agent to build fluid, Apple-like motion and interaction.
-- [apple-design-skill (dickwu)](https://design.oryks.org/items/apple-design-skill-dickwu.md): You want an agent to review UI against Apple’s Human Interface Guidelines across platforms.
+- [Emil Kowalski Skills (incl. apple-design)](https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md): Motion or touch is the job: an animation to build, a gesture that feels wrong, a stutter to fix, or an Apple-like feel on the web.
+- [apple-design-skill (dickwu)](https://design.oryks.org/items/apple-design-skill-dickwu.md): You want findings backed by a named Apple guideline, for a native app or for Flutter, React Native, Tauri or Electron.
+
+## Jobs it is a candidate for
+
+- [Make it feel like Apple](https://design.oryks.org/jobs/apple-look.md)
+- [Learn the principles](https://design.oryks.org/jobs/learn-design.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=apple-human-interface-guidelines-wwdc-2018-803). Full catalog: https://design.oryks.org/catalog.json

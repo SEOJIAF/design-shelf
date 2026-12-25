@@ -6,7 +6,7 @@
 - **Framework:** GLSL
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open-source MIT shader study collection
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 2,260 (as of 2026-12-24)
 - **Website:** https://github.com/gokayfem/glsl-studies
 - **Repository:** https://github.com/gokayfem/glsl-studies
@@ -32,6 +32,10 @@ Created Nov 2026; study/showcase repo rather than a versioned npm UI package.
 
 - [Paper Shaders](https://design.oryks.org/items/paper-shaders.md): You need lightweight shader backgrounds such as mesh gradients without a 3D library.
 - [Three.js](https://design.oryks.org/items/three-js.md): You need full control over a 3D scene, shaders or WebGPU in plain JS.
+
+## Jobs it is a candidate for
+
+- [Give a hero a live background](https://design.oryks.org/jobs/hero-background.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=glsl-studies). Full catalog: https://design.oryks.org/catalog.json

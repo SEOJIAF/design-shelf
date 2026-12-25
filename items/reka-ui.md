@@ -6,7 +6,7 @@
 - **Framework:** Vue 3
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 7,024 (as of 2026-12-24)
 - **Website:** https://reka-ui.com/
 - **Repository:** https://github.com/unovue/reka-ui
@@ -35,6 +35,10 @@ Version 3 is in alpha; use version 2 for production.
 - [Ark UI](https://design.oryks.org/items/ark-ui.md): You need the same unstyled components in more than one framework.
 - [Radix Primitives](https://design.oryks.org/items/radix-primitives.md): You are building your own React design system on widely used primitives.
 - [Bits UI](https://design.oryks.org/items/bits-ui.md): You are building your own design system in Svelte.
+
+## Jobs it is a candidate for
+
+- [Build your own design system](https://design.oryks.org/jobs/design-system.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=reka-ui). Full catalog: https://design.oryks.org/catalog.json

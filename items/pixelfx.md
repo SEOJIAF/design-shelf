@@ -6,7 +6,7 @@
 - **Framework:** JavaScript (canvas)
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — zero-dependency JS VFX library + optional Claude Code skill
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 13,575 (as of 2026-12-24)
 - **Website:** https://patch-gg.github.io/pixelfx/
 - **Repository:** https://github.com/patch-gg/pixelfx
@@ -30,8 +30,12 @@ Open issue #26 questions Patch Pixel font licensing for monetized YouTube videos
 
 ## Alternatives
 
-- [Pixelcore](https://design.oryks.org/items/pixelcore.md): You want an agent to generate pixel-art sprites or retro game worlds.
+- [Pixelcore](https://design.oryks.org/items/pixelcore.md): You want original pixel art, a retro game or an animated pixel scene made for you.
 - [ascii.rest](https://design.oryks.org/items/ascii-rest.md): You want ASCII-art motion pieces for a distinctive, playful look.
+
+## Jobs it is a candidate for
+
+- [Make pixel art or a retro look](https://design.oryks.org/jobs/pixel-retro.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=pixelfx). Full catalog: https://design.oryks.org/catalog.json

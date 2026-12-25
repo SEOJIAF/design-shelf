@@ -35,5 +35,9 @@ Manifest and SKILL.md shell only (no local source). Needs OAuth login on a paid 
 - [Figma MCP Server Guide](https://design.oryks.org/items/figma-mcp-server-guide.md): Your agent should read Figma frames and turn them into code.
 - [Playwright MCP](https://design.oryks.org/items/playwright-mcp.md): Your agent needs to open, click through and screenshot a real browser to verify UI.
 
+## Jobs it is a candidate for
+
+- [Start from a template, section or prompt](https://design.oryks.org/jobs/templates.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=getlayers-plugin). Full catalog: https://design.oryks.org/catalog.json

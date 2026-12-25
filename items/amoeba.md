@@ -26,5 +26,9 @@ You are on Windows or Linux, or need a library.
 
 Creator self-promotion shown on closing card of DhHOqdAOpnu.
 
+## Jobs it is a candidate for
+
+- [Work with agents in an app or team](https://design.oryks.org/jobs/agent-tools.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=amoeba). Full catalog: https://design.oryks.org/catalog.json

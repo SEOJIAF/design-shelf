@@ -1,0 +1,523 @@
+{
+  "name": "The Design Shelf: jobs",
+  "description": "Start here. Match the request to a job, then read its page: candidates in order of fit, with when to pick each.",
+  "siteUrl": "https://design.oryks.org",
+  "updated": "2026-12-25",
+  "groups": [
+    {
+      "id": "look",
+      "title": "Decide the look",
+      "jobs": [
+        {
+          "id": "new-page",
+          "title": "Design a new website or landing page",
+          "asks": [
+            "design a landing page",
+            "build a portfolio",
+            "make it distinctive, not a template"
+          ],
+          "first": "Taste Skill (Leonxlnx/taste-skill)",
+          "candidates": 7,
+          "url": "https://design.oryks.org/jobs/new-page.md"
+        },
+        {
+          "id": "references",
+          "title": "Find inspiration",
+          "asks": [
+            "find references",
+            "moodboard",
+            "sites like this"
+          ],
+          "first": "Godly",
+          "candidates": 9,
+          "url": "https://design.oryks.org/jobs/references.md"
+        },
+        {
+          "id": "app-patterns",
+          "title": "See how real apps solve a screen or flow",
+          "asks": [
+            "how do the best apps do onboarding",
+            "show me real checkout flows",
+            "mobile UI patterns"
+          ],
+          "first": "Mobbin",
+          "candidates": 4,
+          "url": "https://design.oryks.org/jobs/app-patterns.md"
+        },
+        {
+          "id": "site-studies",
+          "title": "Study how a standout site is built",
+          "asks": [
+            "how was this site made",
+            "3D portfolio examples",
+            "award-winning site breakdown"
+          ],
+          "first": "explain-interface",
+          "candidates": 10,
+          "url": "https://design.oryks.org/jobs/site-studies.md"
+        },
+        {
+          "id": "capture-style",
+          "title": "Turn a look into rules agents follow",
+          "asks": [
+            "write a DESIGN.md",
+            "copy the style of this site",
+            "keep every page consistent"
+          ],
+          "first": "create-design-md",
+          "candidates": 8,
+          "url": "https://design.oryks.org/jobs/capture-style.md"
+        },
+        {
+          "id": "templates",
+          "title": "Start from a template, section or prompt",
+          "asks": [
+            "ready-made landing sections",
+            "premium template",
+            "website prompts for AI"
+          ],
+          "first": "uberdesigner",
+          "candidates": 8,
+          "url": "https://design.oryks.org/jobs/templates.md"
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "title": "Build the interface",
+      "jobs": [
+        {
+          "id": "components",
+          "title": "Choose a component library",
+          "asks": [
+            "which UI library",
+            "buttons, forms and dialogs",
+            "component kit for my app"
+          ],
+          "first": "shadcn/ui",
+          "candidates": 8,
+          "url": "https://design.oryks.org/jobs/components.md"
+        },
+        {
+          "id": "design-system",
+          "title": "Build your own design system",
+          "asks": [
+            "unstyled accessible primitives",
+            "headless components",
+            "our own component library"
+          ],
+          "first": "Base UI",
+          "candidates": 9,
+          "url": "https://design.oryks.org/jobs/design-system.md"
+        },
+        {
+          "id": "product-ui",
+          "title": "Design a dashboard or app screen",
+          "asks": [
+            "design an admin panel",
+            "build a SaaS settings page",
+            "KPI dashboard"
+          ],
+          "first": "Interface Design",
+          "candidates": 7,
+          "url": "https://design.oryks.org/jobs/product-ui.md"
+        },
+        {
+          "id": "charts",
+          "title": "Show data in charts",
+          "asks": [
+            "add graphs",
+            "dashboard charts",
+            "visualise this dataset"
+          ],
+          "first": "Apache ECharts",
+          "candidates": 5,
+          "url": "https://design.oryks.org/jobs/charts.md"
+        },
+        {
+          "id": "ai-chat",
+          "title": "Build a chat, voice or agent interface",
+          "asks": [
+            "ChatGPT-style UI",
+            "streaming messages",
+            "voice assistant orb"
+          ],
+          "first": "KokonutUI",
+          "candidates": 6,
+          "url": "https://design.oryks.org/jobs/ai-chat.md"
+        },
+        {
+          "id": "small-parts",
+          "title": "Add icons, toasts or another small part",
+          "asks": [
+            "icon set",
+            "toast notifications",
+            "cn helper"
+          ],
+          "first": "Lucide",
+          "candidates": 8,
+          "url": "https://design.oryks.org/jobs/small-parts.md"
+        },
+        {
+          "id": "diagrams",
+          "title": "Make a diagram or node editor",
+          "asks": [
+            "workflow builder",
+            "architecture diagram",
+            "flowchart in my app"
+          ],
+          "first": "XYFlow (React Flow)",
+          "candidates": 3,
+          "url": "https://design.oryks.org/jobs/diagrams.md"
+        },
+        {
+          "id": "figma",
+          "title": "Turn a Figma design into code",
+          "asks": [
+            "implement this Figma file",
+            "build this mockup",
+            "design to code"
+          ],
+          "first": "Figma MCP Server Guide",
+          "candidates": 2,
+          "url": "https://design.oryks.org/jobs/figma.md"
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "title": "Add motion",
+      "jobs": [
+        {
+          "id": "motion-library",
+          "title": "Choose an animation library",
+          "asks": [
+            "animate in React",
+            "scroll animations",
+            "which animation library"
+          ],
+          "first": "Motion",
+          "candidates": 5,
+          "url": "https://design.oryks.org/jobs/motion-library.md"
+        },
+        {
+          "id": "motion-craft",
+          "title": "Make motion feel right",
+          "asks": [
+            "animate this modal",
+            "make this drawer feel natural",
+            "easing and timing"
+          ],
+          "first": "animate",
+          "candidates": 8,
+          "url": "https://design.oryks.org/jobs/motion-craft.md"
+        },
+        {
+          "id": "fix-motion",
+          "title": "Fix janky or excessive motion",
+          "asks": [
+            "animation stutters",
+            "the app feels slow",
+            "too much animation"
+          ],
+          "first": "animation-performance",
+          "candidates": 7,
+          "url": "https://design.oryks.org/jobs/fix-motion.md"
+        },
+        {
+          "id": "animated-components",
+          "title": "Use ready animated components",
+          "asks": [
+            "animated sections",
+            "micro-interactions",
+            "fancy buttons and cards"
+          ],
+          "first": "Magic UI",
+          "candidates": 17,
+          "url": "https://design.oryks.org/jobs/animated-components.md"
+        },
+        {
+          "id": "text-numbers",
+          "title": "Animate text or numbers",
+          "asks": [
+            "count up",
+            "text reveal on scroll",
+            "handwriting effect"
+          ],
+          "first": "NumberFlow",
+          "candidates": 5,
+          "url": "https://design.oryks.org/jobs/text-numbers.md"
+        },
+        {
+          "id": "apple-look",
+          "title": "Make it feel like Apple",
+          "asks": [
+            "Apple style",
+            "liquid glass",
+            "iOS feel"
+          ],
+          "first": "apple-design",
+          "candidates": 6,
+          "url": "https://design.oryks.org/jobs/apple-look.md"
+        },
+        {
+          "id": "learn-design",
+          "title": "Learn the principles",
+          "asks": [
+            "why does this feel off",
+            "UX laws",
+            "learn animation"
+          ],
+          "first": "Laws of UX",
+          "candidates": 6,
+          "url": "https://design.oryks.org/jobs/learn-design.md"
+        }
+      ]
+    },
+    {
+      "id": "effects",
+      "title": "Effects, images and video",
+      "jobs": [
+        {
+          "id": "hero-background",
+          "title": "Give a hero a live background",
+          "asks": [
+            "shader background",
+            "animated gradient",
+            "make this hero pop"
+          ],
+          "first": "Paper Shaders",
+          "candidates": 10,
+          "url": "https://design.oryks.org/jobs/hero-background.md"
+        },
+        {
+          "id": "3d-scene",
+          "title": "Build a 3D scene",
+          "asks": [
+            "3D hero",
+            "interactive 3D model",
+            "WebGL scene"
+          ],
+          "first": "React Three Fiber",
+          "candidates": 4,
+          "url": "https://design.oryks.org/jobs/3d-scene.md"
+        },
+        {
+          "id": "pixel-retro",
+          "title": "Make pixel art or a retro look",
+          "asks": [
+            "pixel art",
+            "16-bit game",
+            "retro arcade style"
+          ],
+          "first": "Pixelcore",
+          "candidates": 4,
+          "url": "https://design.oryks.org/jobs/pixel-retro.md"
+        },
+        {
+          "id": "technical-art",
+          "title": "Draw a technical illustration",
+          "asks": [
+            "isometric illustration",
+            "exploded view",
+            "spec sheet of this component"
+          ],
+          "first": "Anatomy",
+          "candidates": 4,
+          "url": "https://design.oryks.org/jobs/technical-art.md"
+        },
+        {
+          "id": "images",
+          "title": "Make posters, mockups or store images",
+          "asks": [
+            "App Store screenshots",
+            "poster",
+            "put my app on a phone"
+          ],
+          "first": "device-frames",
+          "candidates": 9,
+          "url": "https://design.oryks.org/jobs/images.md"
+        },
+        {
+          "id": "product-video",
+          "title": "Make a product or launch video",
+          "asks": [
+            "launch video",
+            "film my app",
+            "animated promo"
+          ],
+          "first": "filming-software",
+          "candidates": 5,
+          "url": "https://design.oryks.org/jobs/product-video.md"
+        }
+      ]
+    },
+    {
+      "id": "improve",
+      "title": "Improve what exists",
+      "jobs": [
+        {
+          "id": "unslop",
+          "title": "Stop it looking AI-made",
+          "asks": [
+            "looks vibe-coded",
+            "remove the AI look",
+            "too generic"
+          ],
+          "first": "Unslop",
+          "candidates": 5,
+          "url": "https://design.oryks.org/jobs/unslop.md"
+        },
+        {
+          "id": "polish",
+          "title": "Polish a UI that works",
+          "asks": [
+            "feels off",
+            "final pass before shipping",
+            "make it feel premium"
+          ],
+          "first": "/impeccable polish",
+          "candidates": 6,
+          "url": "https://design.oryks.org/jobs/polish.md"
+        },
+        {
+          "id": "ux-review",
+          "title": "Review a design or flow",
+          "asks": [
+            "critique this page",
+            "users get lost",
+            "review the UI in this PR"
+          ],
+          "first": "better-interface",
+          "candidates": 7,
+          "url": "https://design.oryks.org/jobs/ux-review.md"
+        },
+        {
+          "id": "one-craft",
+          "title": "Fix type, colour, layout or wording",
+          "asks": [
+            "fix the typography",
+            "colours clash",
+            "better button labels"
+          ],
+          "first": "better-typography",
+          "candidates": 7,
+          "url": "https://design.oryks.org/jobs/one-craft.md"
+        },
+        {
+          "id": "accessibility",
+          "title": "Make it accessible",
+          "asks": [
+            "WCAG",
+            "keyboard navigation",
+            "screen reader"
+          ],
+          "first": "better-accessibility",
+          "candidates": 5,
+          "url": "https://design.oryks.org/jobs/accessibility.md"
+        },
+        {
+          "id": "responsive",
+          "title": "Make it work on every screen",
+          "asks": [
+            "broken on mobile",
+            "tablet layout",
+            "feel native on a phone"
+          ],
+          "first": "viewport-audit",
+          "candidates": 4,
+          "url": "https://design.oryks.org/jobs/responsive.md"
+        },
+        {
+          "id": "stress-test",
+          "title": "Test states and edge cases",
+          "asks": [
+            "long names break it",
+            "empty and error states",
+            "show every state"
+          ],
+          "first": "break-ui",
+          "candidates": 5,
+          "url": "https://design.oryks.org/jobs/stress-test.md"
+        },
+        {
+          "id": "variants",
+          "title": "Try versions and edit by hand",
+          "asks": [
+            "show me three options",
+            "let me click and edit",
+            "compare designs"
+          ],
+          "first": "prototype",
+          "candidates": 5,
+          "url": "https://design.oryks.org/jobs/variants.md"
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "title": "Set up the agent",
+      "jobs": [
+        {
+          "id": "see-the-page",
+          "title": "Let the agent see and test the page",
+          "asks": [
+            "take a screenshot",
+            "check it in the browser",
+            "test my web app"
+          ],
+          "first": "Playwright MCP",
+          "candidates": 3,
+          "url": "https://design.oryks.org/jobs/see-the-page.md"
+        },
+        {
+          "id": "coding-process",
+          "title": "Give the agent a way of working",
+          "asks": [
+            "plan before coding",
+            "test-first",
+            "review my code"
+          ],
+          "first": "Superpowers (obra/superpowers)",
+          "candidates": 4,
+          "url": "https://design.oryks.org/jobs/coding-process.md"
+        },
+        {
+          "id": "less-code",
+          "title": "Use fewer tokens or write less code",
+          "asks": [
+            "the agent over-builds",
+            "too expensive",
+            "huge diffs"
+          ],
+          "first": "Ponytail",
+          "candidates": 4,
+          "url": "https://design.oryks.org/jobs/less-code.md"
+        },
+        {
+          "id": "find-skills",
+          "title": "Find or write a skill",
+          "asks": [
+            "is there a skill for this",
+            "create a skill",
+            "write AGENTS.md"
+          ],
+          "first": "UI Skills (registry, CLI and MCP)",
+          "candidates": 4,
+          "url": "https://design.oryks.org/jobs/find-skills.md"
+        },
+        {
+          "id": "agent-tools",
+          "title": "Work with agents in an app or team",
+          "asks": [
+            "multiplayer AI editor",
+            "understand this codebase"
+          ],
+          "first": "Graphify",
+          "candidates": 2,
+          "url": "https://design.oryks.org/jobs/agent-tools.md"
+        }
+      ]
+    }
+  ]
+}

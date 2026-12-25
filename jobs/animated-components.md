@@ -1,0 +1,148 @@
+# Use ready animated components
+
+For requests like: "animated sections", "micro-interactions", "fancy buttons and cards".
+
+Wrong job? If you need the everyday components first: [Choose a component library](https://design.oryks.org/jobs/components.md).
+
+Listed by fit, not popularity. Compare each "Pick when" with this case and take the closest one that passes your stack, price, license and needs. "Default" is the pick when nothing else is closer.
+
+## 1. Magic UI
+
+- **Pick when:** Default next to shadcn/ui: open source sections and effects
+- **What it does:** Animated React components and effects for landing pages, built with Tailwind CSS and Motion.
+- **Skip when:** You need plain application components or are not using React.
+- **Facts:** UI library; React, TypeScript, Tailwind CSS, Motion; freemium; MIT; established
+- **Install:** `npx shadcn@latest add @magicui/globe`
+- **Card:** https://design.oryks.org/items/magic-ui.md
+
+## 2. React Bits
+
+- **Pick when:** You want eye-catching backgrounds and interactive pieces
+- **What it does:** Preferred interactive React UI & animation components (from team memory).
+- **Skip when:** You need a sober enterprise look.
+- **Facts:** UI library; React; price not listed; MIT + Commons Clause (conditions); established
+- **Card:** https://design.oryks.org/items/react-bits.md
+
+## 3. Animate UI
+
+- **Pick when:** You want shadcn primitives, animated
+- **What it does:** Preferred animated UI primitives library for React/Next.js/Tailwind/shadcn projects (from team memory).
+- **Skip when:** You are not using React.
+- **Facts:** Motion library; React, Next.js, Tailwind CSS, shadcn/ui; price not listed; no license given (unclear); growing
+- **Card:** https://design.oryks.org/items/animate-ui.md
+
+## 4. Motion-Primitives
+
+- **Pick when:** You want building blocks rather than finished sections
+- **What it does:** Preferred UI & motion primitives library for React/Next.js/Tailwind/shadcn projects (from team memory).
+- **Skip when:** You are not using React.
+- **Facts:** Motion library; React, Next.js, Tailwind CSS, shadcn/ui; price not listed; no license given (unclear); growing
+- **Card:** https://design.oryks.org/items/motion-primitives.md
+
+## 5. Transitions.dev
+
+- **Pick when:** You want UI transitions, plus a skill that applies them
+- **What it does:** UI transitions & motion-agent library with copy-paste code and an AI coding skill; same creator as Libraries.dev (Jakub Antalik).
+- **Skip when:** You need code you may redistribute (custom non-redistribution license).
+- **Facts:** UI library; React, CSS; freemium; Custom / NOASSERTION (tooling MIT; transitions & skills non-redistribution) (open-core); growing
+- **Card:** https://design.oryks.org/items/transitions-dev.md
+
+## 6. Hover.dev
+
+- **Pick when:** You want polished React and Tailwind pieces and may pay
+- **What it does:** Prebuilt animated UI components, micro-interactions, and templates for React, Tailwind CSS, and Framer Motion by @tomisloading.
+- **Skip when:** You need only free components (some are paid).
+- **Facts:** UI library; React, Tailwind CSS; freemium; Proprietary (copyrighted; redistribution prohibited without permission) (proprietary); established
+- **Card:** https://design.oryks.org/items/hover-dev.md
+
+## 7. Cult UI
+
+- **Pick when:** You want unusual shadcn-compatible components
+- **What it does:** Preferred React/Next.js/Tailwind/shadcn component library (from team memory).
+- **Skip when:** You need only the plain shadcn/ui defaults.
+- **Facts:** UI library; React, Next.js, Tailwind CSS, shadcn/ui; price not listed; no license given (unclear); growing
+- **Card:** https://design.oryks.org/items/cult-ui.md
+
+## 8. Watermelon UI
+
+- **Pick when:** React 19 and Tailwind 4, and early software is fine
+- **What it does:** Open-source React 19 + Tailwind CSS 4 + Motion component platform and shadcn registry: animated UI, blocks, dashboards and templates, with MCP and llms.txt.
+- **Skip when:** You need a stable, widely adopted library.
+- **Facts:** UI library; React 19, Tailwind CSS 4, Motion; free; MIT; early
+- **Card:** https://design.oryks.org/items/watermelon-ui.md
+
+## 9. Skiper UI
+
+- **Pick when:** A personal shadcn project that should surprise
+- **What it does:** Animated components for shadcn/ui projects, installed through the shadcn CLI.
+- **Skip when:** You need open source or clear commercial terms.
+- **Facts:** UI library; React, Next.js, shadcn/ui, Tailwind CSS; freemium; Proprietary (own license; not open source) (proprietary); growing
+- **Install:** `npx shadcn add @skiper-ui/skiper40`
+- **Card:** https://design.oryks.org/items/skiper-ui.md
+
+## 10. beUI
+
+- **Pick when:** A playful tone
+- **What it does:** Creative animated React components (including 3D bookshelf with sound toggle) and companion React Native repo (beui-native).
+- **Skip when:** You need a conservative, enterprise-grade design system.
+- **Facts:** UI library; React; freemium; MIT (free OSS core); Commercial (Pro) (open-core); early
+- **Card:** https://design.oryks.org/items/beui.md
+
+## 11. UIArc
+
+- **Pick when:** You install through a CLI or MCP
+- **What it does:** Curated React UI and motion component library with CLI and MCP support (145 motion components & 134 blocks in Pro).
+- **Skip when:** You want to avoid newer, less proven libraries.
+- **Facts:** UI library; React; freemium; MIT (free OSS core); Commercial (Pro) (open-core); early
+- **Card:** https://design.oryks.org/items/uiarc.md
+
+## 12. OriginKit
+
+- **Pick when:** You want to tune components visually, also in Framer
+- **What it does:** Animated web component library (React, Next.js, Vite, Framer) with live visual customization, templates, and MCP support. Note: linked GitHub repo is the MIT Vellum MCP plugin (35 stars, pushed 2026-07-31) indexing ~50 components.
+- **Skip when:** You need a proven, widely used library.
+- **Facts:** UI library; React, Next.js, Vite, Framer; freemium; Proprietary platform (community/partner MCP plugin vellum-ai/originkit is MIT) (proprietary); early
+- **Card:** https://design.oryks.org/items/originkit.md
+
+## 13. Bencho
+
+- **Pick when:** Micro-interactions with sound
+- **What it does:** Interactive micro-interaction React blocks (heat maps, huddles, stacks) paired with synthesized interface sound effects.
+- **Skip when:** You need quiet, sound-free UI.
+- **Facts:** UI library; React; freemium; MIT (claimed in README; GitHub reports NOASSERTION) (unclear); early
+- **Card:** https://design.oryks.org/items/bencho.md
+
+## 14. Kobra
+
+- **Pick when:** Click sounds and an MCP install
+- **What it does:** Interactive React UI components featuring click/interaction sound effects, MCP server, and agent skills.
+- **Skip when:** You need silent, conventional UI.
+- **Facts:** UI library; React; freemium; Proprietary (Free tier is Personal Use Only) (proprietary); early
+- **Card:** https://design.oryks.org/items/kobra.md
+
+## 15. Canvas UI
+
+- **Pick when:** Effects drawn on canvas
+- **What it does:** TypeScript UI library focused on canvas-driven visual components and interactions.
+- **Skip when:** You need accessible form controls and plain DOM semantics.
+- **Facts:** UI library; TypeScript (canvas); free; MIT + Commons Clause v1.0 (source-available, NOT OSI open source) (conditions); growing
+- **Card:** https://design.oryks.org/items/canvas-ui.md
+
+## 16. Hairline
+
+- **Pick when:** Fine line detail
+- **What it does:** Fine-line / precision motion & UI detail TypeScript library.
+- **Skip when:** You need a full animation engine with timelines.
+- **Facts:** Motion library; TypeScript; free; MIT; growing
+- **Card:** https://design.oryks.org/items/hairline.md
+
+## 17. dqnamo Lab (formerly Kitchen)
+
+- **Pick when:** Small experiments such as scramble text
+- **What it does:** Copy-paste React UI lab with 17 experiments. The reel highlights Scramble Text, Receipt Printer, Cassette Audio Player, Hold to Confirm, Magnetic Drop Zone and Dynamic Button, all with reduced-motion support.
+- **Skip when:** You need a maintained component library.
+- **Facts:** UI library; React; free; No LICENSE file; package.json says ISC with "private": true (unclear); early
+- **Card:** https://design.oryks.org/items/dqnamo-lab.md
+
+---
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-25. All jobs: https://design.oryks.org/jobs.json

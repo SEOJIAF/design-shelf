@@ -6,7 +6,7 @@
 - **Framework:** JavaScript, React, Vue
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 17,961 (as of 2026-12-24)
 - **Website:** https://lenis.dev
 - **Repository:** https://github.com/darkroomengineering/lenis
@@ -33,6 +33,10 @@ With GSAP ScrollTrigger use scrub: true, not scrub: 1. Can feel unnatural on tou
 ## Alternatives
 
 - [GSAP](https://design.oryks.org/items/gsap.md): You need timelines, scroll-driven choreography or SVG morphing at production quality.
+
+## Jobs it is a candidate for
+
+- [Choose an animation library](https://design.oryks.org/jobs/motion-library.md)
 
 ## In stacks
 

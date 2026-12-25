@@ -6,7 +6,7 @@
 - **Framework:** React (shadcn/ui, Tailwind v4, d3, Motion) + React Native/Expo
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open source
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 2,258 (as of 2026-12-24)
 - **Website:** https://bklit.com
 - **Repository:** https://github.com/bklit/bklit-ui
@@ -34,6 +34,10 @@ The reel caption misspells it "Backlit UI". Web charts are SVG/d3, not WebGL. Re
 
 - [Evil Charts](https://design.oryks.org/items/evil-charts.md): You want animated, shadcn-styled charts in a React dashboard.
 - [Apache ECharts](https://design.oryks.org/items/apache-echarts.md): You need powerful charts that handle large datasets in any framework.
+
+## Jobs it is a candidate for
+
+- [Show data in charts](https://design.oryks.org/jobs/charts.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=bklit-ui). Full catalog: https://design.oryks.org/catalog.json

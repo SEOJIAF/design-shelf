@@ -6,7 +6,7 @@
 - **Framework:** HTTP MCP / Agent skill (Claude Code, Cursor, Codex, Gemini CLI)
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — repo and MCP connection (Pro templates require a paid plan)
-- **License:** Apache-2.0 (repo/skills; pulled templates proprietary) (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** Apache-2.0 (repo/skills; pulled templates proprietary) (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 1 (as of 2026-12-24)
 - **Website:** https://uberdesigner.ai/mcp
 - **Repository:** https://github.com/seanaiux/uberdesigner-skills
@@ -34,6 +34,11 @@ Requires an uberdesigner browser sign-in. Minimal adoption (1 star). The README 
 
 - [uberdesigner](https://design.oryks.org/items/uberdesigner.md): You want tested design prompts, Vite + React starters, or free in-browser background removal, upscale or text-animation tools.
 - [Figma MCP Server Guide](https://design.oryks.org/items/figma-mcp-server-guide.md): Your agent should read Figma frames and turn them into code.
+
+## Jobs it is a candidate for
+
+- [Start from a template, section or prompt](https://design.oryks.org/jobs/templates.md)
+- [Make a product or launch video](https://design.oryks.org/jobs/product-video.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=uberdesigner-skills). Full catalog: https://design.oryks.org/catalog.json

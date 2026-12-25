@@ -31,5 +31,9 @@ Monolithic 1.15 MB inline HTML. Archived 2021 campaign.
 - [Noomo Labs](https://design.oryks.org/items/noomo-labs.md): You want reference for refractive glass materials and showcase-style WebGL experiments.
 - [Shopify Editions | Winter '26](https://design.oryks.org/items/shopify-editions-winter26.md): You are designing a large product-release or changelog microsite with a strong theme.
 
+## Jobs it is a candidate for
+
+- [Study how a standout site is built](https://design.oryks.org/jobs/site-studies.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=htwkr). Full catalog: https://design.oryks.org/catalog.json

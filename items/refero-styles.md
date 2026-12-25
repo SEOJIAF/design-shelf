@@ -31,5 +31,10 @@ Reel claims it 'turns any site into a design file' — actually a pre-extracted 
 - [Mobbin](https://design.oryks.org/items/mobbin.md): You need real-world mobile and web UI patterns and flows.
 - [Godly](https://design.oryks.org/items/godly.md): You want curated hero and web design inspiration with fast search.
 
+## Jobs it is a candidate for
+
+- [Find inspiration](https://design.oryks.org/jobs/references.md)
+- [Turn a look into rules agents follow](https://design.oryks.org/jobs/capture-style.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=refero-styles). Full catalog: https://design.oryks.org/catalog.json

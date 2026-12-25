@@ -1,6 +1,6 @@
 # Karpathy-Inspired Guidelines (andrej-karpathy-skills)
 
-> A single CLAUDE.md of coding rules, derived from Andrej Karpathy's observations on how LLMs go wrong when coding.
+> One short set of coding rules based on Andrej Karpathy's notes on how LLMs go wrong: think first, keep it simple, change only what is needed, and define what done means.
 
 - **Type:** Agent skill
 - **Framework:** CLAUDE.md, Claude Code plugin
@@ -10,30 +10,41 @@
 - **GitHub stars:** 242,995 (as of 2026-12-24)
 - **Website:** https://github.com/multica-ai/andrej-karpathy-skills
 - **Repository:** https://github.com/multica-ai/andrej-karpathy-skills
+- **Works on:** new work and existing work
+- **Gives you:** Rules that apply to every coding task
+- **Needs:** nothing beyond the agent
+- **Context cost:** about 600 tokens to load, plus any reference files
 - **Added:** 2026-12-24 · **Source:** Instagram reel (reel DeumR-AE7Xy)
 
 ## Install
 
 ```sh
-/plugin marketplace add multica-ai/andrej-karpathy-skills
+npx skills add multica-ai/andrej-karpathy-skills
 ```
 
 ## Use when
 
-You want a short set of coding rules to drop into a project.
+You want better coding habits in any project for about 600 tokens.
+
+Suits requests like: "Stop the agent from making big, unrelated changes"
 
 ## Avoid when
 
-You need task-specific skills or an actively updated project.
+You need a skill for a specific task, or a project that is still updated.
 
 ## Caveats
 
-Not Karpathy's own repo. No license file. Last push was April 2026.
+Not Karpathy's own repo. No license file, and no update since April 2026.
 
-## Alternatives
+## Choose something else when
 
-- [Ponytail](https://design.oryks.org/items/ponytail.md): Your agent over-builds and you want smaller diffs.
-- [Matt Pocock Skills (mattpocock/skills)](https://design.oryks.org/items/mattpocock-skills.md): You want small engineering skills you can pick one by one.
+- [Ponytail](https://design.oryks.org/items/ponytail.md): you want less code and it to be measured and maintained
+- [Superpowers (obra/superpowers)](https://design.oryks.org/items/superpowers.md): you want a full process
+
+## Jobs it is a candidate for
+
+- [Give the agent a way of working](https://design.oryks.org/jobs/coding-process.md)
+- [Use fewer tokens or write less code](https://design.oryks.org/jobs/less-code.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=andrej-karpathy-skills). Full catalog: https://design.oryks.org/catalog.json

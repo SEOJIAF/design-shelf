@@ -34,6 +34,10 @@ Requires React 19. Only 75 of 320+ items are free/MIT; full Pro library is one-t
 - [OrbUI](https://design.oryks.org/items/orbui.md): You are building AI interfaces with streaming text, reasoning or orb states.
 - [BoardUI](https://design.oryks.org/items/boardui.md): You need a design system for agentic interfaces and data-rich dashboards.
 
+## Jobs it is a candidate for
+
+- [Build a chat, voice or agent interface](https://design.oryks.org/jobs/ai-chat.md)
+
 ## In stacks
 
 - AI app UI (ai-app-ui): Agent components

@@ -6,7 +6,7 @@
 - **Framework:** React, Base UI, Tailwind CSS
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT copy-paste components
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 11,381 (as of 2026-12-24)
 - **Website:** https://coss.com/ui
 - **Repository:** https://github.com/cosscom/ui
@@ -35,6 +35,10 @@ Still young, so expect API changes.
 - [shadcn/ui](https://design.oryks.org/items/shadcn-ui.md): You need accessible, editable base components you own in your repo.
 - [Base UI](https://design.oryks.org/items/base-ui.md): You need unstyled, accessible primitives you style yourself.
 - [KokonutUI](https://design.oryks.org/items/kokonutui.md): You are building AI chat or agent UI on a shadcn stack.
+
+## Jobs it is a candidate for
+
+- [Choose a component library](https://design.oryks.org/jobs/components.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=coss-ui). Full catalog: https://design.oryks.org/catalog.json

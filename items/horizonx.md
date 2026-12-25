@@ -31,5 +31,9 @@ Paid subscription; not an open-source React library.
 - [Paper Shaders](https://design.oryks.org/items/paper-shaders.md): You need lightweight shader backgrounds such as mesh gradients without a 3D library.
 - [Liquid Glass UI](https://design.oryks.org/items/liquid-glass-ui.md): You want refractive Liquid Glass controls and dialogs with spring physics.
 
+## Jobs it is a candidate for
+
+- [Start from a template, section or prompt](https://design.oryks.org/jobs/templates.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=horizonx). Full catalog: https://design.oryks.org/catalog.json

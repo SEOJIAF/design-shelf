@@ -31,5 +31,9 @@ Acquired in 2026 by an undisclosed buyer. Older linked sites may have changed or
 - [Godly](https://design.oryks.org/items/godly.md): You want curated hero and web design inspiration with fast search.
 - [Websites on Display](https://design.oryks.org/items/websites-on-display.md): You want to filter references by style, typeface, colour or technology.
 
+## Jobs it is a candidate for
+
+- [Find inspiration](https://design.oryks.org/jobs/references.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=minimal-gallery). Full catalog: https://design.oryks.org/catalog.json

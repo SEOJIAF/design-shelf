@@ -6,7 +6,7 @@
 - **Framework:** React
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** freemium: freemium — library free; Ariakit Plus $237 one-time for exclusive site examples
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 8,691 (as of 2026-12-24)
 - **Website:** https://ariakit.com/
 - **Repository:** https://github.com/ariakit/ariakit
@@ -35,6 +35,10 @@ Smaller ecosystem, and the packages are still pre-1.0. Some examples on the site
 - [React Aria](https://design.oryks.org/items/react-aria.md): Accessibility, keyboard, touch and multi-language support matter most and you have your own design.
 - [Radix Primitives](https://design.oryks.org/items/radix-primitives.md): You are building your own React design system on widely used primitives.
 - [Base UI](https://design.oryks.org/items/base-ui.md): You need unstyled, accessible primitives you style yourself.
+
+## Jobs it is a candidate for
+
+- [Build your own design system](https://design.oryks.org/jobs/design-system.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=ariakit). Full catalog: https://design.oryks.org/catalog.json

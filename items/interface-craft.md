@@ -31,5 +31,9 @@ Referenced source site credited by charles-skills README.
 - [Animations.dev](https://design.oryks.org/items/animations-dev.md): You want to learn web animation craft properly.
 - [UserInterface.wiki](https://design.oryks.org/items/userinterface-wiki.md): You want UI engineering notes on animation principles.
 
+## Jobs it is a candidate for
+
+- [Learn the principles](https://design.oryks.org/jobs/learn-design.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=interface-craft). Full catalog: https://design.oryks.org/catalog.json

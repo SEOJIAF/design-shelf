@@ -33,5 +33,9 @@ MIT + Commons Clause v1.0 means source-available, NOT OSI-approved open source; 
 - [React Bits](https://design.oryks.org/items/react-bits.md): You want eye-catching interactive React components and backgrounds.
 - [beUI](https://design.oryks.org/items/beui.md): You want playful, creative animated React components.
 
+## Jobs it is a candidate for
+
+- [Use ready animated components](https://design.oryks.org/jobs/animated-components.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=canvas-ui). Full catalog: https://design.oryks.org/catalog.json

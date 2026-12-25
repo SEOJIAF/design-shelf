@@ -1,15 +1,19 @@
 # Anatomy
 
-> Popular AI coding-agent skill for structured visual/anatomical diagrams and world decompositions.
+> Builds interactive isometric SVG figures that explain an idea as a real physical machine, such as a test rig, dial gauge or rocket engine, with shading, live readouts and calm motion. Can add WebGL fire, water or light.
 
 - **Type:** Agent skill
 - **Framework:** Agent skill (Claude Code, Codex, Cursor)
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT coding-agent skill
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 32,276 (as of 2026-12-24)
 - **Website:** https://skills.wheresryan.sh/anatomy
 - **Repository:** https://github.com/wheresryan22/anatomy
+- **Works on:** new work and existing work
+- **Gives you:** Figure source you own: a standalone HTML page, or React components
+- **Needs:** Node 20.10+; Chrome or Chromium for the checks
+- **Context cost:** about 8,400 tokens to load, plus any reference files
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhNirg5qY40)
 
 ## Install
@@ -20,20 +24,27 @@ npx skills add wheresryan22/anatomy
 
 ## Use when
 
-You want an agent to produce structured visual breakdowns or diagrams of a subject.
+You need a premium explanatory figure for docs, a blog post or a landing page: show how a system, algorithm or component works.
+
+Suits requests like: "Draw how our rate limiter works as a machine", "Make a Linear-style isometric illustration for the docs"
 
 ## Avoid when
 
-You need production UI components.
+You need a flat spec sheet, a quick boxes-and-arrows diagram, or UI components.
 
 ## Caveats
 
-Targets coding agents (Claude Code/Codex/Cursor/etc.), not standard ChatGPT chat.
+A heavy skill: about 8,400 tokens before its large reference files, and about 10 MB on disk with the examples.
 
-## Alternatives
+## Choose something else when
 
-- [Dimensional Drawing](https://design.oryks.org/items/dimensional-drawing.md): You want an agent to make isometric or dimensional technical illustrations.
-- [Stack Diagram](https://design.oryks.org/items/stack-diagram.md): You need a quick architecture or stack diagram from one sentence.
+- [Dimensional Drawing](https://design.oryks.org/items/dimensional-drawing.md): you want measurements and a black-and-white spec sheet
+- [Stack Diagram](https://design.oryks.org/items/stack-diagram.md): a plain architecture diagram is enough
+
+## Jobs it is a candidate for
+
+- [Make a diagram or node editor](https://design.oryks.org/jobs/diagrams.md)
+- [Draw a technical illustration](https://design.oryks.org/jobs/technical-art.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=anatomy). Full catalog: https://design.oryks.org/catalog.json

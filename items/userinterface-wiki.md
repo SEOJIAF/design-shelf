@@ -31,5 +31,9 @@ Referenced source site credited by charles-skills README.
 - [Animations.dev](https://design.oryks.org/items/animations-dev.md): You want to learn web animation craft properly.
 - [Interface Craft](https://design.oryks.org/items/interface-craft.md): You want interaction design principles (arcs, stagger) from a practitioner.
 
+## Jobs it is a candidate for
+
+- [Learn the principles](https://design.oryks.org/jobs/learn-design.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=userinterface-wiki). Full catalog: https://design.oryks.org/catalog.json

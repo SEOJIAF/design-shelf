@@ -1,0 +1,25 @@
+# Work with agents in an app or team
+
+For requests like: "multiplayer AI editor", "understand this codebase".
+
+Listed by fit, not popularity. Compare each "Pick when" with this case and take the closest one that passes your stack, price, license and needs. "Default" is the pick when nothing else is closer.
+
+## 1. Graphify
+
+- **Pick when:** Map a large or unfamiliar codebase
+- **What it does:** Turns a codebase and its docs into a knowledge graph that a coding agent can query.
+- **Skip when:** Your project is small, or its docs must not reach a model provider.
+- **Facts:** Tool; Python, CLI and agent skill (Claude Code, Cursor, Codex, Gemini CLI); freemium; Apache-2.0; established
+- **Install:** `uv tool install graphifyy`
+- **Card:** https://design.oryks.org/items/graphify.md
+
+## 2. Amoeba
+
+- **Pick when:** A shared macOS editor for Claude Code or Codex
+- **What it does:** Multiplayer AI IDE for macOS (Claude Code / Codex) co-founded by @bendoescareer (creator of DhHOqdAOpnu).
+- **Skip when:** You are on Windows or Linux, or need a library.
+- **Facts:** Tool; macOS app; free; Proprietary (proprietary); early
+- **Card:** https://design.oryks.org/items/amoeba.md
+
+---
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-25. All jobs: https://design.oryks.org/jobs.json

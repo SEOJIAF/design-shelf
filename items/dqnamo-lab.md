@@ -33,5 +33,10 @@ Not an npm package or shadcn registry. /kitchen 308-redirects to /lab. Component
 - [React Bits](https://design.oryks.org/items/react-bits.md): You want eye-catching interactive React components and backgrounds.
 - [beUI](https://design.oryks.org/items/beui.md): You want playful, creative animated React components.
 
+## Jobs it is a candidate for
+
+- [Use ready animated components](https://design.oryks.org/jobs/animated-components.md)
+- [Animate text or numbers](https://design.oryks.org/jobs/text-numbers.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=dqnamo-lab). Full catalog: https://design.oryks.org/catalog.json

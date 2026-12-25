@@ -36,6 +36,10 @@ NOT OSI open source — governed by Webflow's Standard 'No Charge' License (proh
 - [Anime.js](https://design.oryks.org/items/anime-js.md): You want a lightweight engine for CSS, SVG and canvas animation.
 - [Lenis](https://design.oryks.org/items/lenis.md): You want smooth scrolling on editorial or WebGL sites.
 
+## Jobs it is a candidate for
+
+- [Choose an animation library](https://design.oryks.org/jobs/motion-library.md)
+
 ## In stacks
 
 - 3D hero (3d-hero): Scroll choreography

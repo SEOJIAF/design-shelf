@@ -32,5 +32,9 @@ None of the reel's 11 named micro-interactions have dedicated pages. Studio cred
 - [React Bits](https://design.oryks.org/items/react-bits.md): You want eye-catching interactive React components and backgrounds.
 - [shadcn/ui](https://design.oryks.org/items/shadcn-ui.md): You need accessible, editable base components you own in your repo.
 
+## Jobs it is a candidate for
+
+- [Start from a template, section or prompt](https://design.oryks.org/jobs/templates.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=getlayers-ai). Full catalog: https://design.oryks.org/catalog.json

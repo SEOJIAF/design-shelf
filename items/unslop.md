@@ -1,6 +1,6 @@
 # Unslop
 
-> Audit-and-fix agent skill (Claude Code, Codex, Antigravity) that removes generic AI UI tells (purple gradients, glows, emoji labels) screen by screen.
+> Redesigns a screen that looks AI-made. Lists the tells, sets a direction from the product, then fixes spacing, colour, icons, copy, type, layout, details, visuals and motion in nine passes. Features, content and section order stay.
 
 - **Type:** Agent skill
 - **Framework:** Agent skill (Claude Code, Codex, Cursor)
@@ -10,6 +10,10 @@
 - **GitHub stars:** 32,558 (as of 2026-12-24)
 - **Website:** https://heydamir.design/unslop
 - **Repository:** https://github.com/heydamir/unslop
+- **Works on:** existing work
+- **Gives you:** The same screen redesigned in code, with a report of each pass
+- **Needs:** Playwright and Chromium for live URLs; ffmpeg for the story video
+- **Context cost:** about 8,400 tokens to load, plus any reference files
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhNwQCwKPzW, DhNirg5qY40)
 
 ## Install
@@ -20,20 +24,27 @@ npx skills add heydamir/unslop
 
 ## Use when
 
-An interface looks AI-generated and needs its generic tells removed.
+An existing screen has purple gradients, glows, emoji labels, uneven spacing or shouting copy and should look designed. Also works from a live URL or a screenshot.
+
+Suits requests like: "Unslop this dashboard", "This looks vibe-coded, fix it without changing the content"
 
 ## Avoid when
 
-You are starting a new design with no existing UI to audit.
+There is no UI yet, or the screen is already well designed and needs a final polish.
 
 ## Caveats
 
-CC-BY-4.0 requires attribution and link back. Live snapshots/story videos require Playwright + Chromium + ffmpeg; optional image-gen MCPs may charge per generation.
+Stops after the audit to ask before it edits, unless you say to go ahead. CC-BY-4.0: credit the author and link back when you share or adapt the skill. Image generation is optional and can cost money.
 
-## Alternatives
+## Choose something else when
 
-- [Impeccable](https://design.oryks.org/items/impeccable.md): You want an agent to polish layout, type and colour or audit a frontend.
-- [Taste Skill (Leonxlnx/taste-skill)](https://design.oryks.org/items/taste-skill-leonxlnx-taste-skill.md): You want an agent to choose a distinctive art direction and check its own output in a browser.
+- [ibelick Skills (ibelick/skills)](https://design.oryks.org/items/ibelick-skills.md): you want a fast cleanup for few tokens (baseline-ui)
+- [Taste Skill (Leonxlnx/taste-skill)](https://design.oryks.org/items/taste-skill-leonxlnx-taste-skill.md): the page can be rebuilt from scratch
+- [Impeccable](https://design.oryks.org/items/impeccable.md): it is mostly fine and needs polish
+
+## Jobs it is a candidate for
+
+- [Stop it looking AI-made](https://design.oryks.org/jobs/unslop.md)
 
 ## In stacks
 

@@ -31,5 +31,10 @@ MIT + Commons Clause: free to use in commercial apps, sites and products, but yo
 - [Hover.dev](https://design.oryks.org/items/hover-dev.md): You want polished animated components and micro-interactions for React and Tailwind.
 - [Animate UI](https://design.oryks.org/items/animate-ui.md): You want animated versions of common primitives for a shadcn stack.
 
+## Jobs it is a candidate for
+
+- [Use ready animated components](https://design.oryks.org/jobs/animated-components.md)
+- [Give a hero a live background](https://design.oryks.org/jobs/hero-background.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=react-bits). Full catalog: https://design.oryks.org/catalog.json

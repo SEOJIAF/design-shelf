@@ -6,7 +6,7 @@
 - **Framework:** React 19, Tailwind CSS 4, Motion
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open source
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 351 (as of 2026-12-24)
 - **Website:** https://ui.watermelon.sh
 - **Repository:** https://github.com/WatermelonCorp/watermelon-platform
@@ -32,6 +32,10 @@ ui.watermelon.sh did not resolve (NXDOMAIN) when checked on 22 Dec 2026, though 
 
 - [KokonutUI](https://design.oryks.org/items/kokonutui.md): You are building AI chat or agent UI on a shadcn stack.
 - [Animate UI](https://design.oryks.org/items/animate-ui.md): You want animated versions of common primitives for a shadcn stack.
+
+## Jobs it is a candidate for
+
+- [Use ready animated components](https://design.oryks.org/jobs/animated-components.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=watermelon-ui). Full catalog: https://design.oryks.org/catalog.json

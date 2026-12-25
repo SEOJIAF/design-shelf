@@ -1,6 +1,6 @@
 # uberdesigner studio
 
-> Local browser-based visual layer editor skill for Claude Code that tweaks CSS, text and spacing live and sends isolated component edits back to Claude.
+> Installs a visual editor for your site on localhost. Click a part, see its prompt and tokens, change it live, and have Claude edit only that part, with history and restore.
 
 - **Type:** Agent skill
 - **Framework:** Agent skill (Claude Code, Node.js)
@@ -10,6 +10,10 @@
 - **GitHub stars:** 181 (as of 2026-12-24)
 - **Website:** https://uberdesigner.ai/skill
 - **Repository:** https://github.com/bogdan239/uberdesigner-studio
+- **Works on:** existing work
+- **Gives you:** A local editor and a map of the site's parts
+- **Needs:** Claude Code and Node.js
+- **Context cost:** about 9,600 tokens to load, plus any reference files
 - **Added:** 2026-12-22 · **Source:** Instagram reel (reel DhQpVdHR1M9)
 
 ## Install
@@ -20,20 +24,26 @@ git clone https://github.com/bogdan239/uberdesigner-studio ~/.claude/skills/uber
 
 ## Use when
 
-You do frontend work in Claude Code and want click-to-edit styling and scoped component prompts instead of full-file rewrites.
+You build sites in Claude Code and want to point and tweak instead of describing every change.
+
+Suits requests like: "Let me click and edit this page", "Set up a visual inspector for this site"
 
 ## Avoid when
 
-You do not use Claude Code, or your team restricts AGPL-3.0 tooling.
+Your site uses Next.js, Astro, Nuxt, SvelteKit, Remix or webpack: they are not supported yet.
 
 ## Caveats
 
-AGPL-3.0 strong copyleft. "3–5× fewer tokens" is creator-reported and unverified. Requires local Node.js and Claude Code.
+Only works with Vite + React + TypeScript, or sites with no build step. AGPL-3.0. Setup loads about 9,600 tokens. The token savings it claims are not independently checked.
 
-## Alternatives
+## Choose something else when
 
-- [Impeccable](https://design.oryks.org/items/impeccable.md): You want an agent to polish layout, type and colour or audit a frontend.
-- [uberdesigner MCP & Skills](https://design.oryks.org/items/uberdesigner-skills.md): You want to pull uberdesigner templates straight into Claude Code or Cursor, or scaffold Cloudflare + Supabase deploys and build-replay videos.
+- [Impeccable](https://design.oryks.org/items/impeccable.md): you want to pick elements in the browser on another stack (live)
+- [Emil Kowalski Skills (incl. apple-design)](https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md): you want to compare several versions of one part (prototype)
+
+## Jobs it is a candidate for
+
+- [Try versions and edit by hand](https://design.oryks.org/jobs/variants.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=uberdesigner-studio). Full catalog: https://design.oryks.org/catalog.json

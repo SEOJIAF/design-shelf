@@ -6,7 +6,7 @@
 - **Framework:** MCP server (Node.js)
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source Apache-2.0 MCP server
-- **License:** Apache-2.0 (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** Apache-2.0 (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 41,308 (as of 2026-12-24)
 - **Website:** https://github.com/microsoft/playwright-mcp
 - **Repository:** https://github.com/microsoft/playwright-mcp
@@ -33,6 +33,10 @@ Source reel DerxrOmTkCt was processed from caption only.
 ## Alternatives
 
 - [Figma MCP Server Guide](https://design.oryks.org/items/figma-mcp-server-guide.md): Your agent should read Figma frames and turn them into code.
+
+## Jobs it is a candidate for
+
+- [Let the agent see and test the page](https://design.oryks.org/jobs/see-the-page.md)
 
 ## In stacks
 

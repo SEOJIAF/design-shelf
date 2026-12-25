@@ -31,5 +31,9 @@ Shop says "Coming soon". A client site won Awwwards SOTD.
 - [Studio Loop](https://design.oryks.org/items/studio-loop.md): You want collage-style motion ideas mixing 3D, video and art for a portfolio.
 - [Odama Studio](https://design.oryks.org/items/odama-studio.md): You want ideas for letting visitors pick how heavy or quick the experience is (Full/Quick/Machine modes).
 
+## Jobs it is a candidate for
+
+- [Study how a standout site is built](https://design.oryks.org/jobs/site-studies.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=twomuch-studio). Full catalog: https://design.oryks.org/catalog.json

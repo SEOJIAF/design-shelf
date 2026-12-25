@@ -6,7 +6,7 @@
 - **Framework:** JavaScript (Canvas, SVG)
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open source
-- **License:** Apache-2.0 (echarts-gl: BSD-3-Clause) (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** Apache-2.0 (echarts-gl: BSD-3-Clause) (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 68,014 (as of 2026-12-24)
 - **Website:** https://echarts.apache.org/
 - **Repository:** https://github.com/apache/echarts
@@ -34,6 +34,10 @@ A few simple charts in React (Evil Charts or Observable Plot are lighter).
 
 - [Observable Plot](https://design.oryks.org/items/observable-plot.md): You want concise editorial or exploratory charts.
 - [Evil Charts](https://design.oryks.org/items/evil-charts.md): You want animated, shadcn-styled charts in a React dashboard.
+
+## Jobs it is a candidate for
+
+- [Show data in charts](https://design.oryks.org/jobs/charts.md)
 
 ## In stacks
 

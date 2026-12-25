@@ -6,7 +6,7 @@
 - **Framework:** React
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source Apache-2.0
-- **License:** Apache-2.0 (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** Apache-2.0 (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 16,173 (as of 2026-12-24)
 - **Website:** https://react-aria.adobe.com/
 - **Repository:** https://github.com/adobe/react-spectrum
@@ -35,6 +35,11 @@ More verbose API than most; you style everything yourself.
 - [Base UI](https://design.oryks.org/items/base-ui.md): You need unstyled, accessible primitives you style yourself.
 - [Radix Primitives](https://design.oryks.org/items/radix-primitives.md): You are building your own React design system on widely used primitives.
 - [Ariakit](https://design.oryks.org/items/ariakit.md): You want fine control over accessible comboboxes, menus and dialogs.
+
+## Jobs it is a candidate for
+
+- [Build your own design system](https://design.oryks.org/jobs/design-system.md)
+- [Make it accessible](https://design.oryks.org/jobs/accessibility.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=react-aria). Full catalog: https://design.oryks.org/catalog.json

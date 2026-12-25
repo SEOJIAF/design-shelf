@@ -31,5 +31,9 @@ Minimal meta description. Showcase only.
 - [TWOMUCH.STUDIO](https://design.oryks.org/items/twomuch-studio.md): You want inspiration for a playful studio portfolio built around 3D object collages.
 - [Studio K95](https://design.oryks.org/items/studio-k95.md): You want ideas for a spatial 3D work grid with a bold single-colour brand.
 
+## Jobs it is a candidate for
+
+- [Study how a standout site is built](https://design.oryks.org/jobs/site-studies.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=studio-loop). Full catalog: https://design.oryks.org/catalog.json

@@ -31,6 +31,10 @@ Returned HTTP 403 to curl WAF (loads cleanly in browser). High-visual SOTD sites
 - [Godly](https://design.oryks.org/items/godly.md): You want curated hero and web design inspiration with fast search.
 - [Dark](https://design.oryks.org/items/dark-design.md): You want dark-theme references with an eye for light and gradients.
 
+## Jobs it is a candidate for
+
+- [Find inspiration](https://design.oryks.org/jobs/references.md)
+
 ## In stacks
 
 - 3D hero (3d-hero): Inspiration

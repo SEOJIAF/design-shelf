@@ -6,7 +6,7 @@
 - **Framework:** React >=17, TypeScript, @react-spring/web
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free
-- **License:** MIT (declared in package.json/npm; no root LICENSE file) (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (declared in package.json/npm; no root LICENSE file) (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 11 (as of 2026-12-24)
 - **Website:** https://textengine.textura.agency
 - **Repository:** https://github.com/textura-agency/spring-text-engine
@@ -35,6 +35,10 @@ No standalone LICENSE file. Last pushed Apr 2026 (about 8 months quiet).
 - [Motion](https://design.oryks.org/items/motion.md): You need the standard React animation library for gestures, layout and exit animations.
 - [GSAP](https://design.oryks.org/items/gsap.md): You need timelines, scroll-driven choreography or SVG morphing at production quality.
 - [Tegaki](https://design.oryks.org/items/tegaki.md): You want handwriting or stroke-drawing animations.
+
+## Jobs it is a candidate for
+
+- [Animate text or numbers](https://design.oryks.org/jobs/text-numbers.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=spring-text-engine). Full catalog: https://design.oryks.org/catalog.json

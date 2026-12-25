@@ -6,7 +6,7 @@
 - **Framework:** CSS
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 5,634 (as of 2026-12-24)
 - **Website:** https://open-props.style
 - **Repository:** https://github.com/argyleink/open-props
@@ -33,6 +33,10 @@ With Tailwind v4, map tokens into @theme and set an explicit @layer order. Don't
 ## Alternatives
 
 - [Spectral.js](https://design.oryks.org/items/spectral-js.md): You want realistic pigment-style colour mixing and gradients.
+
+## Jobs it is a candidate for
+
+- [Build your own design system](https://design.oryks.org/jobs/design-system.md)
 
 ## In stacks
 

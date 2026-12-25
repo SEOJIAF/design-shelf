@@ -31,6 +31,10 @@ The classic godly.website now redirects to recent.design, a separate site. Most 
 - [Awwwards](https://design.oryks.org/items/awwwards.md): You want high-craft website inspiration judged by experts.
 - [Websites on Display](https://design.oryks.org/items/websites-on-display.md): You want to filter references by style, typeface, colour or technology.
 
+## Jobs it is a candidate for
+
+- [Find inspiration](https://design.oryks.org/jobs/references.md)
+
 ## In stacks
 
 - Landing page (landing-page): Inspiration

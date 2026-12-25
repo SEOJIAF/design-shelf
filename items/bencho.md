@@ -32,5 +32,9 @@ GitHub license field reports NOASSERTION despite README stating MIT. Forever one
 
 - [Kobra](https://design.oryks.org/items/kobra.md): You want interactive components with click sounds and an MCP install path.
 
+## Jobs it is a candidate for
+
+- [Use ready animated components](https://design.oryks.org/jobs/animated-components.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=bencho). Full catalog: https://design.oryks.org/catalog.json

@@ -2,7 +2,7 @@
   "name": "The Design Shelf: recommended stacks",
   "description": "Static task-to-stack recipes. Pick the task closest to the job, then read each item in catalog.json for install, license and caveats.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "tasks": [
     {
       "task": "landing-page",
@@ -100,12 +100,12 @@
           "role": "Agent skill",
           "why": "Gives the coding agent an art direction and a browser check",
           "url": "https://tasteskill.dev",
-          "install": "npx skills add Leonxlnx/taste-skill",
+          "install": "npx skills add Leonxlnx/taste-skill --skill design-taste-frontend",
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
           "maturity": "established",
-          "caveats": "In DerxrOmTkCt (caption only), mapping 'Taste' to Leonxlnx/taste-skill was inferred by name and description match.",
+          "caveats": "Adds a hook that runs a Node check at the end of each turn. Full pages get at least eight sections unless you ask for fewer. New layouts need Node 22+.",
           "markdown": "https://design.oryks.org/items/taste-skill-leonxlnx-taste-skill.md"
         }
       ]
@@ -490,12 +490,12 @@
           "role": "Polish and audit",
           "why": "Layout, type and colour critique with fixes",
           "url": "https://impeccable.style/",
-          "install": "npx skills add pbakaus/impeccable",
+          "install": "npx impeccable install",
           "tier": "free",
           "license": "Apache-2.0",
           "licenseGroup": "permissive",
           "maturity": "established",
-          "caveats": "Source reel DerxrOmTkCt was processed from caption only (video not fetched).",
+          "caveats": "Its hook runs outside the model's approval and can download the engine on the first edit. New designs fetch directions from impeccable.style, with anonymous telemetry you can turn off.",
           "markdown": "https://design.oryks.org/items/impeccable.md"
         },
         {
@@ -509,7 +509,7 @@
           "license": "CC-BY-4.0",
           "licenseGroup": "conditions",
           "maturity": "growing",
-          "caveats": "CC-BY-4.0 requires attribution and link back. Live snapshots/story videos require Playwright + Chromium + ffmpeg; optional image-gen MCPs may charge per generation.",
+          "caveats": "Stops after the audit to ask before it edits, unless you say to go ahead. CC-BY-4.0: credit the author and link back when you share or adapt the skill. Image generation is optional and can cost money.",
           "markdown": "https://design.oryks.org/items/unslop.md"
         },
         {
@@ -523,7 +523,7 @@
           "license": "MIT",
           "licenseGroup": "permissive",
           "maturity": "early",
-          "caveats": "The reel gates it behind a comment-to-DM funnel, though the repo is public and MIT. No evals/ or helper scripts. Omits 6 laws, which charles-ux-animation covers. Paired skills charles-unslop (CC BY 4.0) and charles-polish (MIT) live in the same repo. charlesliu.io returned HTTP 503 on 22 Dec 2026.",
+          "caveats": "Written rules only, no scripts. The same repo has 29 more skills: see the skill index.",
           "markdown": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
         },
         {
@@ -537,7 +537,7 @@
           "license": "MIT",
           "licenseGroup": "permissive",
           "maturity": "growing",
-          "caveats": "Not the repo shown on screen in DgTFLQespZg (which was emilkowalski/skills); included as verified related alternative.",
+          "caveats": "The guideline text belongs to Apple and is not covered by the MIT license. The plugin version leaves those pages out, so install it as a skill.",
           "markdown": "https://design.oryks.org/items/apple-design-skill-dickwu.md"
         },
         {
@@ -560,12 +560,12 @@
           "role": "Art direction",
           "why": "When the review shows it needs a new direction",
           "url": "https://tasteskill.dev",
-          "install": "npx skills add Leonxlnx/taste-skill",
+          "install": "npx skills add Leonxlnx/taste-skill --skill design-taste-frontend",
           "tier": "free",
           "license": "MIT",
           "licenseGroup": "permissive",
           "maturity": "established",
-          "caveats": "In DerxrOmTkCt (caption only), mapping 'Taste' to Leonxlnx/taste-skill was inferred by name and description match.",
+          "caveats": "Adds a hook that runs a Node check at the end of each turn. Full pages get at least eight sections unless you ask for fewer. New layouts need Node 22+.",
           "markdown": "https://design.oryks.org/items/taste-skill-leonxlnx-taste-skill.md"
         }
       ]

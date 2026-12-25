@@ -6,7 +6,7 @@
 - **Framework:** React, Vue, Svelte, JavaScript
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 7,914 (as of 2026-12-24)
 - **Website:** https://number-flow.barvian.me
 - **Repository:** https://github.com/barvian/number-flow
@@ -34,6 +34,11 @@ Needs modern CSS (linear(), mod()/round(), @property). Set explicit locales for 
 
 - [Motion](https://design.oryks.org/items/motion.md): You need the standard React animation library for gestures, layout and exit animations.
 - [Anime.js](https://design.oryks.org/items/anime-js.md): You want a lightweight engine for CSS, SVG and canvas animation.
+
+## Jobs it is a candidate for
+
+- [Show data in charts](https://design.oryks.org/jobs/charts.md)
+- [Animate text or numbers](https://design.oryks.org/jobs/text-numbers.md)
 
 ## In stacks
 

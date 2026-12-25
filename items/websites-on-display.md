@@ -31,5 +31,9 @@ The reel pitches it for animations and components, but there are no animation or
 - [Godly](https://design.oryks.org/items/godly.md): You want curated hero and web design inspiration with fast search.
 - [Minimal Gallery](https://design.oryks.org/items/minimal-gallery.md): You want minimalist references focused on type and whitespace.
 
+## Jobs it is a candidate for
+
+- [Find inspiration](https://design.oryks.org/jobs/references.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=websites-on-display). Full catalog: https://design.oryks.org/catalog.json

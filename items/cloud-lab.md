@@ -6,7 +6,7 @@
 - **Framework:** JavaScript (WebGL)
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open-source MIT JavaScript experiment
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 969 (as of 2026-12-24)
 - **Website:** https://cloud-lab-lovis.vercel.app/
 - **Repository:** https://github.com/lovisdotio/cloud-lab
@@ -32,6 +32,10 @@ Created Dec 2026; creative demo repo rather than a general-purpose UI library.
 
 - [Three.js](https://design.oryks.org/items/three-js.md): You need full control over a 3D scene, shaders or WebGPU in plain JS.
 - [Paper Shaders](https://design.oryks.org/items/paper-shaders.md): You need lightweight shader backgrounds such as mesh gradients without a 3D library.
+
+## Jobs it is a candidate for
+
+- [Give a hero a live background](https://design.oryks.org/jobs/hero-background.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=cloud-lab). Full catalog: https://design.oryks.org/catalog.json

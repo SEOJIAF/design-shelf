@@ -6,7 +6,7 @@
 - **Framework:** React, Svelte
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** freemium: freemium — MIT core is free; optional React Flow Pro subscription (about $169 or $289 per month per search results)
-- **License:** MIT (core) (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (core) (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 39,463 (as of 2026-12-24)
 - **Website:** https://xyflow.com
 - **Repository:** https://github.com/xyflow/xyflow
@@ -33,6 +33,10 @@ Some advanced templates and examples are Pro-only. Memoize custom nodes and edge
 ## Alternatives
 
 - [Stack Diagram](https://design.oryks.org/items/stack-diagram.md): You need a quick architecture or stack diagram from one sentence.
+
+## Jobs it is a candidate for
+
+- [Make a diagram or node editor](https://design.oryks.org/jobs/diagrams.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=xyflow). Full catalog: https://design.oryks.org/catalog.json

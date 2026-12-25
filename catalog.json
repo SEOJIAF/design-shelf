@@ -2,13 +2,17 @@
   "name": "The Design Shelf",
   "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, design references and agent design skills, each with pricing, license, caveats and when to use it.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "count": 136,
   "schemaVersion": 2,
   "files": {
+    "jobs": "https://design.oryks.org/jobs.json",
+    "job": "https://design.oryks.org/jobs/{id}.md",
+    "skills": "https://design.oryks.org/skills.json",
     "catalog": "https://design.oryks.org/catalog.json",
     "recommend": "https://design.oryks.org/recommend.json",
     "llms": "https://design.oryks.org/llms.txt",
+    "llmsFull": "https://design.oryks.org/llms-full.txt",
     "skill": "https://design.oryks.org/SKILL.md",
     "item": "https://design.oryks.org/items/{slug}.md",
     "agent": "https://design.oryks.org/.well-known/agent.json"
@@ -24,7 +28,7 @@
     },
     "tier": "free | freemium | paid | unlisted, from pricing",
     "licenseGroup": {
-      "permissive": "MIT, Apache, ISC or BSD: fine for commercial use with the notice kept",
+      "permissive": "MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept",
       "open-core": "open core or partly restricted: check which parts are commercial",
       "conditions": "open with conditions (MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first",
       "proprietary": "proprietary or reference only: do not copy code or assets",
@@ -34,6 +38,17 @@
     "use_when": "the job it is the right pick for",
     "avoid_when": "when to pick something else",
     "alternatives": "slugs of the closest alternatives in this catalog",
+    "jobs": "ids of the jobs it is a candidate for; jobs/<id>.md ranks the candidates by fit",
+    "skill": {
+      "stage": "new: no UI yet; existing: there is something to change",
+      "gives": "what you end up with",
+      "needs": "software or keys it needs beyond the agent itself",
+      "tokens": "rough context cost of the SKILL.md you install; reference files cost extra",
+      "tokens_range": "packs only, instead of tokens: the smallest and largest of the skills listed; skills.json has each one",
+      "asks": "requests it suits",
+      "instead": "when a different entry is the better pick",
+      "checked": "date these fields were checked against the skill itself"
+    },
     "stars": "GitHub stars as of 2026-12-24; null when there is no public repo",
     "caveats": "the catch: setup traps, limits, license or pricing gotchas. Apply them in code",
     "preferredStack": "true when it fits the shelf owner's React, Tailwind and shadcn/ui stack",
@@ -72,11 +87,12 @@
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 132388,
-      "install": "npx skills add Leonxlnx/taste-skill",
-      "use_when": "You want an agent to choose a distinctive art direction and check its own output in a browser.",
-      "avoid_when": "You only need small polish fixes on an existing design system.",
+      "install": "npx skills add Leonxlnx/taste-skill --skill design-taste-frontend",
+      "use_when": "You are building or redesigning a landing page, product page, portfolio or marketing site and it needs a look of its own. It can also build a working dashboard.",
+      "avoid_when": "The design is fine and only needs small fixes, or the content and section order must stay as they are.",
       "alternatives": [
         "impeccable",
+        "interface-design",
         "unslop"
       ],
       "tags": [
@@ -87,9 +103,42 @@
         "github",
         "reel"
       ],
-      "description": "AI agent skill focused on art direction, distinctive design, reference images, and browser checks.",
-      "caveats": "In DerxrOmTkCt (caption only), mapping 'Taste' to Leonxlnx/taste-skill was inferred by name and description match.",
+      "description": "Designs and builds a whole website from a brief: picks a layout direction, writes plain copy, builds the sections, then checks the page in a real browser at phone and desktop size.",
+      "caveats": "Adds a hook that runs a Node check at the end of each turn. Full pages get at least eight sections unless you ask for fewer. New layouts need Node 22+.",
       "preferredStack": false,
+      "jobs": [
+        "new-page",
+        "unslop",
+        "one-craft"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "A finished, browser-checked page in your project",
+        "needs": "Node 22+; Chrome or Edge for the visual check",
+        "asks": [
+          "Build a landing page for my ceramics studio",
+          "Redesign this site so it stops looking like a template"
+        ],
+        "instead": [
+          {
+            "slug": "impeccable",
+            "when": "you want to fix one thing at a time, or it is a native app screen"
+          },
+          {
+            "slug": "interface-design",
+            "when": "it is a dashboard or SaaS tool that will grow over many sessions"
+          },
+          {
+            "slug": "unslop",
+            "when": "the content must stay and only the look should change"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 1500
+      },
       "source": "Instagram reel",
       "reels": [
         "DerxrOmTkCt",
@@ -137,6 +186,10 @@
       "description": "Flagship copy-paste React/Tailwind CSS component library & CLI registry used by many ecosystems (Evil Charts, Liquid Glass, AffectUI, etc.).",
       "caveats": "Component code is copied into your repo; underlying primitives (Radix UI / Base UI) are separate dependencies.",
       "preferredStack": false,
+      "jobs": [
+        "components",
+        "product-ui"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhNirg5qY40"
@@ -163,12 +216,13 @@
       "license": "Apache-2.0",
       "licenseGroup": "permissive",
       "stars": 129656,
-      "install": "npx skills add pbakaus/impeccable",
-      "use_when": "You want an agent to polish layout, type and colour or audit a frontend.",
-      "avoid_when": "You need art direction from scratch rather than refinement.",
+      "install": "npx impeccable install",
+      "use_when": "You look after a product over time and want to aim one command at one problem: type, colour, spacing, wording, edge cases, or a scored critique before shipping.",
+      "avoid_when": "You want a single marketing page art-directed in one go, or you cannot allow hooks to run.",
       "alternatives": [
         "taste-skill-leonxlnx-taste-skill",
-        "unslop"
+        "unslop",
+        "jakubkrehel-skills"
       ],
       "tags": [
         "skill",
@@ -178,9 +232,50 @@
         "github",
         "reel"
       ],
-      "description": "Design vocabulary and layout/typography/color polish skill for AI coding agents.",
-      "caveats": "Source reel DerxrOmTkCt was processed from caption only (video not fetched).",
+      "description": "One skill with 24 commands for designing and improving a frontend, such as critique, audit, polish, typeset, colorize, layout, animate, clarify, harden and adapt. Covers web and native iOS and Android.",
+      "caveats": "Its hook runs outside the model's approval and can download the engine on the first edit. New designs fetch directions from impeccable.style, with anonymous telemetry you can turn off.",
       "preferredStack": false,
+      "jobs": [
+        "new-page",
+        "capture-style",
+        "motion-craft",
+        "unslop",
+        "polish",
+        "ux-review",
+        "accessibility",
+        "responsive",
+        "stress-test",
+        "variants"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "Edited UI code, or a scored review with critique and audit",
+        "needs": "A browser for screenshots",
+        "asks": [
+          "Polish this settings page before we ship",
+          "Critique the hierarchy on our pricing page",
+          "This design is too loud, tone it down"
+        ],
+        "instead": [
+          {
+            "slug": "taste-skill-leonxlnx-taste-skill",
+            "when": "you are starting one website from a brief"
+          },
+          {
+            "slug": "unslop",
+            "when": "the main complaint is that it looks AI-made"
+          },
+          {
+            "slug": "jakubkrehel-skills",
+            "when": "you want a review of a branch or pull request"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 1900
+      },
       "source": "Instagram reel",
       "reels": [
         "DerxrOmTkCt",
@@ -229,6 +324,9 @@
       "description": "Foundational JavaScript 3D/WebGL/WebGPU library for interactive worlds, shaders, scenes, and spatial web graphics.",
       "caveats": "High bundle size/GPU footprint if unoptimized; steep learning curve compared to drop-in components.",
       "preferredStack": false,
+      "jobs": [
+        "3d-scene"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhNirg5qY40"
@@ -256,11 +354,12 @@
       "licenseGroup": "permissive",
       "stars": 67408,
       "install": "npx skills@latest add emilkowalski/skills",
-      "use_when": "You want an agent to build fluid, Apple-like motion and interaction.",
-      "avoid_when": "The job is static content with no interaction to design.",
+      "use_when": "Motion or touch is the job: an animation to build, a gesture that feels wrong, a stutter to fix, or an Apple-like feel on the web.",
+      "avoid_when": "The page is static, or the problem is colour, type or layout.",
       "alternatives": [
         "charles-skills-charles-ux-animation",
-        "apple-design-skill-dickwu"
+        "apple-design-skill-dickwu",
+        "jakubkrehel-skills"
       ],
       "tags": [
         "skill",
@@ -270,9 +369,53 @@
         "github",
         "reel"
       ],
-      "description": "Design & motion engineering skills for AI agents, including the viral apple-design sub-skill (17 sections translating WWDC 2018/2020/2026 talks to web CSS/JS).",
-      "caveats": "Not made by Apple. DgTFLQespZg claims '8 key rules' — actually SKILL.md has 17 numbered sections (§16 covers Apple's 8 WWDC 2026 Principles; interruptibility is §3, momentum §6, depth §12). Referenced across 3 reels.",
+      "description": "Pack of 23 skills for how an interface moves and feels: build an animation, time several together, gestures and sheets, fix jank or layout shift, remove needless motion, review motion code. Includes apple-design for fluid, spring-based interaction.",
+      "caveats": "Install only the skill you need with --skill. Not made by Apple: apple-design is distilled from Apple's public WWDC talks.",
       "preferredStack": false,
+      "jobs": [
+        "app-patterns",
+        "capture-style",
+        "small-parts",
+        "motion-craft",
+        "fix-motion",
+        "apple-look",
+        "learn-design",
+        "polish",
+        "responsive",
+        "stress-test",
+        "variants"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "Edited motion code, or a report from the review skills",
+        "asks": [
+          "Make this drawer feel like iOS",
+          "This list animation stutters",
+          "What could be animated in this app?"
+        ],
+        "instead": [
+          {
+            "slug": "charles-skills-charles-ux-animation",
+            "when": "you want one skill that covers timing, micro-interactions and UX laws together"
+          },
+          {
+            "slug": "apple-design-skill-dickwu",
+            "when": "you need a check against Apple's written guidelines"
+          },
+          {
+            "slug": "jakubkrehel-skills",
+            "when": "you want one small motion skill with exact values (better-motion)"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens_range": [
+          1200,
+          10700
+        ]
+      },
       "source": "Instagram reel",
       "reels": [
         "DerxrOmTkCt",
@@ -322,6 +465,9 @@
       "description": "Official Microsoft MCP server giving AI coding agents Playwright browser automation and testing.",
       "caveats": "Source reel DerxrOmTkCt was processed from caption only.",
       "preferredStack": false,
+      "jobs": [
+        "see-the-page"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DerxrOmTkCt"
@@ -367,6 +513,9 @@
       "description": "Industry-standard JavaScript animation engine (v3.15.1) for timelines, scroll choreography, SVG, and UI motion.",
       "caveats": "NOT OSI open source — governed by Webflow's Standard 'No Charge' License (prohibits competing visual no-code animation builders).",
       "preferredStack": false,
+      "jobs": [
+        "motion-library"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhNirg5qY40"
@@ -394,11 +543,12 @@
       "licenseGroup": "conditions",
       "stars": 32558,
       "install": "npx skills add heydamir/unslop",
-      "use_when": "An interface looks AI-generated and needs its generic tells removed.",
-      "avoid_when": "You are starting a new design with no existing UI to audit.",
+      "use_when": "An existing screen has purple gradients, glows, emoji labels, uneven spacing or shouting copy and should look designed. Also works from a live URL or a screenshot.",
+      "avoid_when": "There is no UI yet, or the screen is already well designed and needs a final polish.",
       "alternatives": [
-        "impeccable",
-        "taste-skill-leonxlnx-taste-skill"
+        "ibelick-skills",
+        "taste-skill-leonxlnx-taste-skill",
+        "impeccable"
       ],
       "tags": [
         "skill",
@@ -408,9 +558,39 @@
         "github",
         "reel"
       ],
-      "description": "Audit-and-fix agent skill (Claude Code, Codex, Antigravity) that removes generic AI UI tells (purple gradients, glows, emoji labels) screen by screen.",
-      "caveats": "CC-BY-4.0 requires attribution and link back. Live snapshots/story videos require Playwright + Chromium + ffmpeg; optional image-gen MCPs may charge per generation.",
+      "description": "Redesigns a screen that looks AI-made. Lists the tells, sets a direction from the product, then fixes spacing, colour, icons, copy, type, layout, details, visuals and motion in nine passes. Features, content and section order stay.",
+      "caveats": "Stops after the audit to ask before it edits, unless you say to go ahead. CC-BY-4.0: credit the author and link back when you share or adapt the skill. Image generation is optional and can cost money.",
       "preferredStack": false,
+      "jobs": [
+        "unslop"
+      ],
+      "skill": {
+        "stage": [
+          "existing"
+        ],
+        "gives": "The same screen redesigned in code, with a report of each pass",
+        "needs": "Playwright and Chromium for live URLs; ffmpeg for the story video",
+        "asks": [
+          "Unslop this dashboard",
+          "This looks vibe-coded, fix it without changing the content"
+        ],
+        "instead": [
+          {
+            "slug": "ibelick-skills",
+            "when": "you want a fast cleanup for few tokens (baseline-ui)"
+          },
+          {
+            "slug": "taste-skill-leonxlnx-taste-skill",
+            "when": "the page can be rebuilt from scratch"
+          },
+          {
+            "slug": "impeccable",
+            "when": "it is mostly fine and needs polish"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 8400
+      },
       "source": "Instagram reel",
       "reels": [
         "DhNwQCwKPzW",
@@ -440,8 +620,8 @@
       "licenseGroup": "permissive",
       "stars": 32276,
       "install": "npx skills add wheresryan22/anatomy",
-      "use_when": "You want an agent to produce structured visual breakdowns or diagrams of a subject.",
-      "avoid_when": "You need production UI components.",
+      "use_when": "You need a premium explanatory figure for docs, a blog post or a landing page: show how a system, algorithm or component works.",
+      "avoid_when": "You need a flat spec sheet, a quick boxes-and-arrows diagram, or UI components.",
       "alternatives": [
         "dimensional-drawing",
         "stack-diagram"
@@ -454,9 +634,37 @@
         "github",
         "reel"
       ],
-      "description": "Popular AI coding-agent skill for structured visual/anatomical diagrams and world decompositions.",
-      "caveats": "Targets coding agents (Claude Code/Codex/Cursor/etc.), not standard ChatGPT chat.",
+      "description": "Builds interactive isometric SVG figures that explain an idea as a real physical machine, such as a test rig, dial gauge or rocket engine, with shading, live readouts and calm motion. Can add WebGL fire, water or light.",
+      "caveats": "A heavy skill: about 8,400 tokens before its large reference files, and about 10 MB on disk with the examples.",
       "preferredStack": false,
+      "jobs": [
+        "diagrams",
+        "technical-art"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "Figure source you own: a standalone HTML page, or React components",
+        "needs": "Node 20.10+; Chrome or Chromium for the checks",
+        "asks": [
+          "Draw how our rate limiter works as a machine",
+          "Make a Linear-style isometric illustration for the docs"
+        ],
+        "instead": [
+          {
+            "slug": "dimensional-drawing",
+            "when": "you want measurements and a black-and-white spec sheet"
+          },
+          {
+            "slug": "stack-diagram",
+            "when": "a plain architecture diagram is enough"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 8400
+      },
       "source": "Instagram reel",
       "reels": [
         "DhNirg5qY40"
@@ -500,6 +708,10 @@
       "description": "Python generator that turns real-world geographic map data into minimalist poster artwork.",
       "caveats": "Python-based offline artwork generator (not a browser/React library).",
       "preferredStack": false,
+      "jobs": [
+        "technical-art",
+        "images"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhNirg5qY40"
@@ -544,6 +756,9 @@
       "description": "244 code-driven pixel art VFX modules across 21 categories (fire, explosions, magic, etc.) for games.",
       "caveats": "Open issue #26 questions Patch Pixel font licensing for monetized YouTube videos; #29/#22 report straight-alpha RGB bugs in sprite-sheet export.",
       "preferredStack": false,
+      "jobs": [
+        "pixel-retro"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhNwQCwKPzW"
@@ -571,8 +786,8 @@
       "licenseGroup": "permissive",
       "stars": 9183,
       "install": "npx skills add dickwu/apple-design-skill",
-      "use_when": "You want an agent to review UI against Apple’s Human Interface Guidelines across platforms.",
-      "avoid_when": "You are not targeting an Apple-like look.",
+      "use_when": "You want findings backed by a named Apple guideline, for a native app or for Flutter, React Native, Tauri or Electron.",
+      "avoid_when": "You only want fluid motion on the web, or a page that looks like apple.com.",
       "alternatives": [
         "emil-kowalski-skills-incl-apple-design",
         "apple-design-skill-naplesblue"
@@ -585,9 +800,36 @@
         "github",
         "reel"
       ],
-      "description": "Cross-platform Apple Human Interface Guidelines (HIG) reviewer skill (surfaced as a distinct alternative during DgTFLQespZg research).",
-      "caveats": "Not the repo shown on screen in DgTFLQespZg (which was emilkowalski/skills); included as verified related alternative.",
+      "description": "Reviews and improves iOS, macOS and cross-platform UI against 123 pages of Apple's Human Interface Guidelines, from code, screenshots, wireframes or Figma. Also builds new Apple-style HTML and CSS screens.",
+      "caveats": "The guideline text belongs to Apple and is not covered by the MIT license. The plugin version leaves those pages out, so install it as a skill.",
       "preferredStack": false,
+      "jobs": [
+        "apple-look",
+        "ux-review"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "A review with cited guidelines, an improved screen, or a new HTML/CSS screen",
+        "asks": [
+          "Review this SwiftUI screen against the HIG",
+          "Does our Flutter app follow iOS conventions?"
+        ],
+        "instead": [
+          {
+            "slug": "emil-kowalski-skills-incl-apple-design",
+            "when": "you care about springs and gestures on the web (apple-design)"
+          },
+          {
+            "slug": "apple-design-skill-naplesblue",
+            "when": "you want a web page in the apple.com style"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 8600
+      },
       "source": "Instagram reel",
       "reels": [
         "DgTFLQespZg"
@@ -632,6 +874,9 @@
       "description": "React WebGL2 refraction-shader UI component system with spring physics, tabs, range slider, dialogs, and page-turn sweep transitions.",
       "caveats": "16 of 21 components depend on beta @ui-sdk/core and @ui-sdk/react; requires React 19, Tailwind v4, and @/ alias. Open issues include #159 missing keyboard focus, #128 high GPU usage on Chrome/M4, and #136 high-DPI Sweep cost.",
       "preferredStack": false,
+      "jobs": [
+        "apple-look"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhK69Q-gd1P",
@@ -678,6 +923,9 @@
       "description": "UI transitions & motion-agent library with copy-paste code and an AI coding skill; same creator as Libraries.dev (Jakub Antalik).",
       "caveats": "Transitions and skills carry a custom non-redistribution license (GitHub shows NOASSERTION). Live homepage mentions 203 transitions across categories; free tier is credit-limited.",
       "preferredStack": false,
+      "jobs": [
+        "animated-components"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhI2acER___",
@@ -724,6 +972,9 @@
       "description": "Web component (v0.76.0) for drawing generative patterns and textures with CSS rules.",
       "caveats": "LICENSE ERROR IN REEL: video card falsely states 'MIT'; GitHub API, package.json, and LICENSE file all confirm MPL-2.0.",
       "preferredStack": false,
+      "jobs": [
+        "hero-background"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhNirg5qY40"
@@ -768,6 +1019,9 @@
       "description": "TypeScript UI library focused on canvas-driven visual components and interactions.",
       "caveats": "MIT + Commons Clause v1.0 means source-available, NOT OSI-approved open source; you cannot resell or redistribute components standalone.",
       "preferredStack": false,
+      "jobs": [
+        "animated-components"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhNirg5qY40",
@@ -815,6 +1069,9 @@
       "description": "Shader & visual effect libraries for AI apps (e.g., image generation dissolve effects); same creator as Transitions.dev (Jakub Antalik).",
       "caveats": "Reel describes it as 'free' without mentioning that the 3 on-device ML models require paid tiers for commercial use.",
       "preferredStack": true,
+      "jobs": [
+        "ai-chat"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhI2acER___"
@@ -859,6 +1116,9 @@
       "description": "Fine-line / precision motion & UI detail TypeScript library.",
       "caveats": "Created Oct 2026; verify active maintenance before locking production stacks.",
       "preferredStack": false,
+      "jobs": [
+        "animated-components"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhNirg5qY40"
@@ -904,6 +1164,9 @@
       "description": "Zero-dependency HTML canvas / WebGL shader components for React and vanilla JS (mesh gradients, dot orbits, god rays, liquid metal, noise).",
       "caveats": "README warns to pin your dependency version because breaking changes ship under 0.0.x versioning. Paper's cloud editor is separate from the OSS npm packages.",
       "preferredStack": false,
+      "jobs": [
+        "hero-background"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhK22nRMFRY",
@@ -950,6 +1213,9 @@
       "description": "TypeScript handwriting / stroke-animation motion library.",
       "caveats": "Relatively new repo (created Mar 2026).",
       "preferredStack": false,
+      "jobs": [
+        "text-numbers"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhNirg5qY40"
@@ -977,10 +1243,11 @@
       "licenseGroup": "permissive",
       "stars": 3368,
       "install": "npx skills add xikhar/pixelcore",
-      "use_when": "You want an agent to generate pixel-art sprites or retro game worlds.",
-      "avoid_when": "The product needs a clean, modern UI style.",
+      "use_when": "You want original pixel art, a retro game or an animated pixel scene made for you.",
+      "avoid_when": "You only need a ready fire or explosion effect, or the product should look clean and modern.",
       "alternatives": [
-        "pixelfx"
+        "pixelfx",
+        "ascii-rest"
       ],
       "tags": [
         "skill",
@@ -990,9 +1257,35 @@
         "github",
         "reel"
       ],
-      "description": "AI coding-agent skill for generating pixel-art visuals, sprites, and retro game worlds.",
-      "caveats": "Created Dec 2026; targets coding agents (Claude Code/Codex/Cursor/etc.), not standard ChatGPT chat.",
+      "description": "Builds lit, layered pixel art: scenes, 2D games, loops, short films, posters, characters and UI screens, on a bundled WebGL2 engine with no dependencies. Starts from words, a photo, a sketch or existing pixel art.",
+      "caveats": "Still version 0.3.0. Everything is procedural, so it gives you no sprite sheets. Its reference files are very large, so expect high token use.",
       "preferredStack": false,
+      "jobs": [
+        "pixel-retro"
+      ],
+      "skill": {
+        "stage": [
+          "new"
+        ],
+        "gives": "A running WebGL2 page, plus stills, MP4 or GIF",
+        "needs": "Node 22+ and Chrome or Chromium; ffmpeg for MP4 and GIF",
+        "asks": [
+          "Make a rainy pixel-art city as a looping hero",
+          "Turn this photo into a pixel scene"
+        ],
+        "instead": [
+          {
+            "slug": "pixelfx",
+            "when": "you want ready-made effects from a library"
+          },
+          {
+            "slug": "ascii-rest",
+            "when": "you want ASCII instead of pixels"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 6100
+      },
       "source": "Instagram reel",
       "reels": [
         "DhNirg5qY40"
@@ -1037,6 +1330,10 @@
       "description": "Turns a one-sentence architecture description into a clean stack diagram using official tech logos fetched at build time.",
       "caveats": "Requires Python 3.9+ and network access to fetch logos (not bundled), plus Playwright/Chromium for PNG/draw.io export. Reel prompt omits 'GitHub Actions' even though the shown diagram reuses docs/hero.png which includes it.",
       "preferredStack": false,
+      "jobs": [
+        "diagrams",
+        "technical-art"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhNwQCwKPzW"
@@ -1081,6 +1378,9 @@
       "description": "Animated React chart components built on Recharts, Apache ECharts, shadcn/ui, and Tailwind CSS.",
       "caveats": "Appears in both DhI2acER___ and DhK22nRMFRY; only chart-focused library in either list that is completely free with no paid tier.",
       "preferredStack": false,
+      "jobs": [
+        "charts"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhI2acER___",
@@ -1126,6 +1426,9 @@
       "description": "Official Figma guide for connecting Figma design-to-code via Model Context Protocol (MCP).",
       "caveats": "No SPDX license listed on GitHub; source reel DerxrOmTkCt was processed from caption only.",
       "preferredStack": false,
+      "jobs": [
+        "figma"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DerxrOmTkCt"
@@ -1153,8 +1456,8 @@
       "licenseGroup": "permissive",
       "stars": 2453,
       "install": "npx skills add enesozturk/dimensional-drawing",
-      "use_when": "You want an agent to make isometric or dimensional technical illustrations.",
-      "avoid_when": "You need UI components.",
+      "use_when": "You want a redline, anatomy or spec sheet of a component or product, for documentation or as a visual.",
+      "avoid_when": "You need colour, real copy in the drawing, or a figure people can interact with.",
       "alternatives": [
         "anatomy",
         "stack-diagram"
@@ -1167,9 +1470,38 @@
         "github",
         "reel"
       ],
-      "description": "AI coding-agent skill for creating dimensional/isometric technical drawings and illustrations.",
-      "caveats": "Targets coding agents (Claude Code/Codex/etc.), not standard ChatGPT chat. Companion X status link (x.com/enesozturkdev/status/2114035471953326126) blocked automated check.",
+      "description": "Draws a UI component or a physical product as an Apple-style black-and-white spec sheet: several views, exploded layers and measurements as named variables, in one HTML file. A second skill turns the sheet into a film of about 10 seconds.",
+      "caveats": "Values missing from the source are marked [TBD], not guessed. Outside Claude, the film needs Node, Playwright and ffmpeg.",
       "preferredStack": false,
+      "jobs": [
+        "technical-art",
+        "product-video"
+      ],
+      "skill": {
+        "stage": [
+          "existing"
+        ],
+        "gives": "One self-contained HTML drawing sheet",
+        "asks": [
+          "Make a spec sheet of our Dialog component",
+          "Draw the anatomy of this card"
+        ],
+        "instead": [
+          {
+            "slug": "anatomy",
+            "when": "it should explain how something works and react to the reader"
+          },
+          {
+            "slug": "stack-diagram",
+            "when": "you want a system diagram"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens_range": [
+          1500,
+          2200
+        ]
+      },
       "source": "Instagram reel",
       "reels": [
         "DhNirg5qY40"
@@ -1214,6 +1546,9 @@
       "description": "1,000 animated GLSL shader studies (653 procedural + 347 Shader Skills showcases) for visual texture and effects.",
       "caveats": "Created Nov 2026; study/showcase repo rather than a versioned npm UI package.",
       "preferredStack": false,
+      "jobs": [
+        "hero-background"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhNirg5qY40"
@@ -1258,6 +1593,9 @@
       "description": "Creative animated React components (including 3D bookshelf with sound toggle) and companion React Native repo (beui-native).",
       "caveats": "Pro unlocks 300 blocks, 68 pages, and 89 React Native screens.",
       "preferredStack": false,
+      "jobs": [
+        "animated-components"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhI2acER___"
@@ -1303,6 +1641,9 @@
       "description": "Single-file, zero-dependency React 19 components built specifically for AI agents (agent trees, tool calls, traces, handoffs, approvals) with shadcn CLI & MCP.",
       "caveats": "Requires React 19. Only 75 of 320+ items are free/MIT; full Pro library is one-time $249 individual / $699 team.",
       "preferredStack": false,
+      "jobs": [
+        "ai-chat"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhK22nRMFRY"
@@ -1347,6 +1688,10 @@
       "description": "React design system for agentic interfaces and data-rich dashboards, including a working AI chat app example.",
       "caveats": "Exact Pro lifetime price renders dynamically client-side and was not directly readable in curl output.",
       "preferredStack": false,
+      "jobs": [
+        "product-ui",
+        "ai-chat"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhI2acER___",
@@ -1393,6 +1738,9 @@
       "description": "Curated React UI and motion component library with CLI and MCP support (145 motion components & 134 blocks in Pro).",
       "caveats": "Regional pricing varies by country (Slovakia pricing displayed lower than US list price).",
       "preferredStack": false,
+      "jobs": [
+        "animated-components"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhI2acER___"
@@ -1437,6 +1785,10 @@
       "description": "Collection of 245 interactive ASCII art / motion pieces in TypeScript.",
       "caveats": "Created Oct 2026.",
       "preferredStack": false,
+      "jobs": [
+        "hero-background",
+        "pixel-retro"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhNirg5qY40"
@@ -1480,6 +1832,9 @@
       "description": "Kubelka-Munk physics-based pigment/color mixing JavaScript library for realistic gradients and palettes.",
       "caveats": "Mature utility (created Apr 2023).",
       "preferredStack": false,
+      "jobs": [
+        "small-parts"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhNirg5qY40"
@@ -1524,6 +1879,9 @@
       "description": "Interactive WebGL/JS volumetric cloud & atmosphere simulation demo.",
       "caveats": "Created Dec 2026; creative demo repo rather than a general-purpose UI library.",
       "preferredStack": false,
+      "jobs": [
+        "hero-background"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhNirg5qY40"
@@ -1568,6 +1926,9 @@
       "description": "123 lightweight TypeScript UI components (MIT) hosted on GitHub Pages.",
       "caveats": "Smaller/newer repo (created Nov 2026, 858 stars).",
       "preferredStack": false,
+      "jobs": [
+        "components"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhNirg5qY40"
@@ -1595,11 +1956,11 @@
       "licenseGroup": "permissive",
       "stars": 671,
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-ux-animation",
-      "use_when": "You want an agent to apply concrete micro-interaction rules to UI animation.",
-      "avoid_when": "The job has no motion to design.",
+      "use_when": "You are animating a modal, menu, tooltip, button, list or page change and want exact values, or want an app's motion reviewed.",
+      "avoid_when": "The animation stutters rather than being badly timed, or nothing on the page moves.",
       "alternatives": [
         "emil-kowalski-skills-incl-apple-design",
-        "charles-skills-charles-design-laws"
+        "jakubkrehel-skills"
       ],
       "tags": [
         "skill",
@@ -1609,9 +1970,35 @@
         "github",
         "reel"
       ],
-      "description": "42.5 KB UI/UX animation skill covering 20 practical micro-interaction rules (origin-aware popovers, stagger, arcs, odometer rolls, easing curves, tap targets).",
-      "caveats": "Credits Emil Kowalski, Josh Puckett, Raphael Salaja, and Jon Yablonski. Reel omits prefers-reduced-motion (included in full SKILL.md), oversimplifies will-change: transform (MDN warns use sparingly), and states 44px tap target (HIG/WCAG AAA vs mandatory AA 24x24px). Creator's bio site charlesliu.io returned HTTP 503.",
+      "description": "Decides how an interface moves and responds: easing, timing, springs, stagger, arcs, number rolls, text morphs, press and hover states and tap targets, together with the laws of UX.",
+      "caveats": "The largest motion skill on the shelf at about 10,600 tokens. Frame-by-frame checks and jank fixes are left to charles-polish.",
       "preferredStack": false,
+      "jobs": [
+        "motion-craft"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "Edited motion code, or a motion review",
+        "asks": [
+          "Animate the add-to-cart flow",
+          "These menus feel stiff"
+        ],
+        "instead": [
+          {
+            "slug": "emil-kowalski-skills-incl-apple-design",
+            "when": "you want a small skill for one motion task, such as gestures or jank"
+          },
+          {
+            "slug": "jakubkrehel-skills",
+            "when": "you want the same kind of values for fewer tokens (better-motion)"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 10600
+      },
       "source": "Instagram reel",
       "reels": [
         "DgQVS1SR235"
@@ -1635,27 +2022,59 @@
       "maturity": "early",
       "pricing": "free — public GitHub repo (license unspecified/custom)",
       "tier": "free",
-      "license": "NOASSERTION",
-      "licenseGroup": "unclear",
+      "license": "MIT (LICENSE file; GitHub reports NOASSERTION)",
+      "licenseGroup": "permissive",
       "stars": 310,
-      "install": "npx skills add naplesblue/apple-design-skill",
-      "use_when": "You want an alternative take on an Apple design skill.",
-      "avoid_when": "You want the better-known option (dickwu or Emil Kowalski).",
+      "install": "git clone https://github.com/naplesblue/apple-design-skill.git ~/.claude/skills/apple-liquid-glass",
+      "use_when": "You want a landing page, article, comparison or app screen that reads as Apple at first glance.",
+      "avoid_when": "You need a check against Apple's guidelines, a native app, or a layout built from cards.",
       "alternatives": [
         "apple-design-skill-dickwu",
-        "emil-kowalski-skills-incl-apple-design"
+        "emil-kowalski-skills-incl-apple-design",
+        "liquid-glass-ui"
       ],
       "tags": [
         "skill",
         "free",
-        "unclear",
+        "permissive",
         "early",
         "github",
         "reel"
       ],
-      "description": "Alternative Apple design skill repo (surfaced during DgTFLQespZg research).",
-      "caveats": "GitHub reports NOASSERTION license; not the repo shown on screen in DgTFLQespZg.",
+      "description": "Builds web pages in the current apple.com and macOS look: open white canvas, full-width bands, one clear focal point, thin lines instead of cards, and frosted glass only where layers overlap. Ships tokens, components and a self-check.",
+      "caveats": "The skills CLI cannot install it because of a YAML error in its header (checked 25 Dec 2026), so clone it. Strict agents may also fail to load it. Bans text-only, KPI and FAQ cards.",
       "preferredStack": false,
+      "jobs": [
+        "new-page",
+        "apple-look"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "Page code plus its token and component files",
+        "asks": [
+          "Make this product page look like apple.com",
+          "Redesign this so it is not all cards"
+        ],
+        "instead": [
+          {
+            "slug": "apple-design-skill-dickwu",
+            "when": "you want a guideline review or a native app"
+          },
+          {
+            "slug": "emil-kowalski-skills-incl-apple-design",
+            "when": "you want the Apple feel, not the look"
+          },
+          {
+            "slug": "liquid-glass-ui",
+            "when": "you want ready React glass components"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 3900
+      },
       "source": "Instagram reel",
       "reels": [
         "DgTFLQespZg"
@@ -1699,6 +2118,9 @@
       "description": "Interactive micro-interaction React blocks (heat maps, huddles, stacks) paired with synthesized interface sound effects.",
       "caveats": "GitHub license field reports NOASSERTION despite README stating MIT. Forever one-time price renders dynamically on site.",
       "preferredStack": false,
+      "jobs": [
+        "animated-components"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhI2acER___",
@@ -1744,6 +2166,9 @@
       "description": "Audio-reactive React voice AI orb components with adapters for Vapi, ElevenLabs, LiveKit, Pipecat, OpenAI Realtime, and Gemini Live.",
       "caveats": "DISAMBIGUATION ONLY: Distinct, unrelated project from OrbUI (orbui.dev) shown in DhK22nRMFRY. Included here to prevent confusion.",
       "preferredStack": false,
+      "jobs": [
+        "ai-chat"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhK22nRMFRY"
@@ -1788,6 +2213,9 @@
       "description": "Animated web component library (React, Next.js, Vite, Framer) with live visual customization, templates, and MCP support. Note: linked GitHub repo is the MIT Vellum MCP plugin (35 stars, pushed 2026-07-31) indexing ~50 components.",
       "caveats": "SEO title & social testimonials still claim 'completely FREE' despite strict 3 copies/day free cap and $79–$99/yr paid plans. Stars shown are for vellum-ai/originkit plugin, not OriginKit itself.",
       "preferredStack": false,
+      "jobs": [
+        "animated-components"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhK22nRMFRY"
@@ -1831,6 +2259,9 @@
       "description": "Companion React Native animated component library from the creator of beUI (starc007).",
       "caveats": "Small/early repo (17 stars).",
       "preferredStack": false,
+      "jobs": [
+        "components"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhI2acER___"
@@ -1874,6 +2305,9 @@
       "description": "Screen recordings of UI animations (2,202 shots across 507 apps, 100 app sites, 199 motion bentos, 169 snippets, 67 storyboards).",
       "caveats": "Primarily iOS apps (not general web UI). MCP access is billed separately from PRO ($29/mo).",
       "preferredStack": false,
+      "jobs": [
+        "app-patterns"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhHOqdAOpnu"
@@ -1914,6 +2348,9 @@
       "description": "Multiplayer AI IDE for macOS (Claude Code / Codex) co-founded by @bendoescareer (creator of DhHOqdAOpnu).",
       "caveats": "Creator self-promotion shown on closing card of DhHOqdAOpnu.",
       "preferredStack": false,
+      "jobs": [
+        "agent-tools"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhHOqdAOpnu"
@@ -1957,6 +2394,9 @@
       "description": "Emil Kowalski's web animation course & reference cited across apple-design and charles-ux-animation skills.",
       "caveats": "Referenced as a primary source behind Emil Kowalski's and Charles Liu's animation skills.",
       "preferredStack": false,
+      "jobs": [
+        "learn-design"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DgQVS1SR235",
@@ -2002,6 +2442,10 @@
       "description": "Official Apple HIG and WWDC 2018 Session 803 ('Designing Fluid Interfaces') behind the apple-design skill.",
       "caveats": "Official Apple sources; web adaptations require adapting iOS/macOS conventions to CSS/JS and accessibility prefs.",
       "preferredStack": false,
+      "jobs": [
+        "apple-look",
+        "learn-design"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DgTFLQespZg"
@@ -2045,6 +2489,9 @@
       "description": "Animated React landing-page components, hero sections, blocks, gradients, and multi-page templates with source code and AI prompts; same studio as OrbUI (Aashish Kumar).",
       "caveats": "Closed-source. Launch prices claim limited spots ('10 of 20 taken'). Only 15 components are free; MCP requires All Access ($199 once).",
       "preferredStack": false,
+      "jobs": [
+        "templates"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhK22nRMFRY"
@@ -2088,6 +2535,9 @@
       "description": "Curated showcase of high-craft websites judged by 18+ jurors (Design 40%, Usability 30%, Creativity 20%, Content 10%).",
       "caveats": "Returned HTTP 403 to curl WAF (loads cleanly in browser). High-visual SOTD sites are not always accessibility/conversion baselines.",
       "preferredStack": false,
+      "jobs": [
+        "references"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhHOqdAOpnu"
@@ -2131,6 +2581,9 @@
       "description": "Visual inspiration and mood-board curation platform for brand/aesthetic direction.",
       "caveats": "Live /pricing page returned an empty SPA shell via curl; pricing figures come from third-party summaries.",
       "preferredStack": false,
+      "jobs": [
+        "references"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhHOqdAOpnu"
@@ -2173,6 +2626,9 @@
       "description": "Webflow/GSAP portfolio of Eloy Benoffi (Awwwards HM winner) shown as the opening visual example in DhHOqdAOpnu.",
       "caveats": "Human-designed portfolio, NOT AI-generated (creator credited in caption).",
       "preferredStack": false,
+      "jobs": [
+        "site-studies"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhHOqdAOpnu"
@@ -2216,6 +2672,9 @@
       "description": "Subscription library of UI templates, glass carousels, and shader backgrounds with Figma/MCP connector.",
       "caveats": "Paid subscription; not an open-source React library.",
       "preferredStack": false,
+      "jobs": [
+        "templates"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhI2acER___"
@@ -2259,6 +2718,9 @@
       "description": "Prebuilt animated UI components, micro-interactions, and templates for React, Tailwind CSS, and Framer Motion by @tomisloading.",
       "caveats": "Closed-source (no public GitHub repo). Site footer explicitly prohibits redistributing components without permission.",
       "preferredStack": false,
+      "jobs": [
+        "animated-components"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhK22nRMFRY"
@@ -2302,6 +2764,9 @@
       "description": "Josh Puckett's interaction design reference credited in charles-ux-animation (arcs, stagger, popLayout, odometer rolls).",
       "caveats": "Referenced source site credited by charles-skills README.",
       "preferredStack": false,
+      "jobs": [
+        "learn-design"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DgQVS1SR235"
@@ -2344,6 +2809,9 @@
       "description": "Interactive React UI components featuring click/interaction sound effects, MCP server, and agent skills.",
       "caveats": "Closed-source (no GitHub repo). Free tier strictly prohibits commercial use.",
       "preferredStack": false,
+      "jobs": [
+        "animated-components"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhI2acER___"
@@ -2386,6 +2854,10 @@
       "description": "Jon Yablonski's collection of UX psychology principles; credited by charles-skills.",
       "caveats": "Referenced source site credited by charles-skills README.",
       "preferredStack": false,
+      "jobs": [
+        "learn-design",
+        "ux-review"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DgQVS1SR235"
@@ -2429,6 +2901,9 @@
       "description": "600,000+ real-world mobile and web app screenshots, user flows, and UI patterns.",
       "caveats": "Most useful features (flows, animations, full search, MCP) require paid Pro/Team plans.",
       "preferredStack": false,
+      "jobs": [
+        "app-patterns"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhHOqdAOpnu"
@@ -2472,6 +2947,9 @@
       "description": "Catalog of 3D/animated website prompts and templates for AI coding agents.",
       "caveats": "Not a React component package (prompt/template catalog) despite reel grouping it under 'UI libraries'; no public GitHub repo.",
       "preferredStack": false,
+      "jobs": [
+        "templates"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhI2acER___"
@@ -2515,6 +2993,9 @@
       "description": "Motion components built for AI interfaces (chat, streaming text, reasoning, orbs, agent faces, shader backgrounds) with Studio & prompts; same studio as Awesmos (Aashish Kumar / Zcut / Ditther).",
       "caveats": "Closed-source; sign-in required even to copy free components. Do NOT confuse with unrelated MIT repo exprmntl/orb-ui (voice AI orbs, 105 stars).",
       "preferredStack": false,
+      "jobs": [
+        "ai-chat"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhK22nRMFRY"
@@ -2558,6 +3039,10 @@
       "description": "Curated Beta library of 2,000+ pre-extracted website design styles exportable as DESIGN.md, Tailwind v4, CSS variables, and design tokens.",
       "caveats": "Reel claims it 'turns any site into a design file' — actually a pre-extracted curated library, NOT an arbitrary URL converter. Copying exact tokens/brand styles carries IP/trade-dress risk.",
       "preferredStack": false,
+      "jobs": [
+        "references",
+        "capture-style"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhHOqdAOpnu"
@@ -2601,6 +3086,9 @@
       "description": "Raphael Salaja's UI engineering wiki adapting Disney's 12 principles of animation; credited by charles-skills.",
       "caveats": "Referenced source site credited by charles-skills README.",
       "preferredStack": false,
+      "jobs": [
+        "learn-design"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DgQVS1SR235"
@@ -2645,6 +3133,10 @@
       "description": "Preferred UI & motion primitives library for React/Next.js/Tailwind/shadcn projects (from team memory).",
       "caveats": "Added from team memory preferred stack; stars/license/pricing not re-checked in this run.",
       "preferredStack": true,
+      "jobs": [
+        "animated-components",
+        "text-numbers"
+      ],
       "source": "Instagram reel",
       "reels": [
         "Df0mrzht2q1"
@@ -2689,6 +3181,9 @@
       "description": "Preferred React/Next.js/Tailwind/shadcn component library (from team memory).",
       "caveats": "Added from team memory preferred stack; stars/license/pricing not re-checked in this run.",
       "preferredStack": true,
+      "jobs": [
+        "animated-components"
+      ],
       "source": "Instagram reel",
       "reels": [],
       "reelUrls": [],
@@ -2729,6 +3224,9 @@
       "description": "Preferred animated UI primitives library for React/Next.js/Tailwind/shadcn projects (from team memory).",
       "caveats": "Added from team memory preferred stack; stars/license/pricing not re-checked in this run.",
       "preferredStack": true,
+      "jobs": [
+        "animated-components"
+      ],
       "source": "Instagram reel",
       "reels": [],
       "reelUrls": [],
@@ -2769,6 +3267,10 @@
       "description": "Preferred interactive React UI & animation components (from team memory).",
       "caveats": "MIT + Commons Clause: free to use in commercial apps, sites and products, but you may not sell, sublicense or redistribute the components themselves, alone, bundled or ported. Stars and pricing not re-checked.",
       "preferredStack": true,
+      "jobs": [
+        "animated-components",
+        "hero-background"
+      ],
       "source": "Instagram reel",
       "reels": [],
       "reelUrls": [],
@@ -2808,6 +3310,9 @@
       "description": "Curated gallery of dark-themed websites, with an eye for lighting and gradients (228 site cards).",
       "caveats": "Homepage carries affiliate and sponsored links. The /submit page sits behind a JS/auth shell.",
       "preferredStack": false,
+      "jobs": [
+        "references"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhIcQdCoMKc"
@@ -2851,6 +3356,9 @@
       "description": "Curated gallery of web, app, UI and hero-section designs with ⌘K search (1,039 URLs: 834 apps, 164 templates, 23 websites).",
       "caveats": "The classic godly.website now redirects to recent.design, a separate site. Most entries are /app pages. Owner not named.",
       "preferredStack": false,
+      "jobs": [
+        "references"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhIcQdCoMKc"
@@ -2894,6 +3402,9 @@
       "description": "Hand-picked minimalist websites focused on typography and whitespace, running since 2013 (3,104+ posts, 212 templates, 107 tools).",
       "caveats": "Acquired in 2026 by an undisclosed buyer. Older linked sites may have changed or gone offline.",
       "preferredStack": false,
+      "jobs": [
+        "references"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhIcQdCoMKc"
@@ -2937,6 +3448,9 @@
       "description": "Large searchable archive of 5,143 websites, filterable by style, typeface, color, technology (gsap, threejs, lenis) and performance.",
       "caveats": "The reel pitches it for animations and components, but there are no animation or component tags; use the Technology filters instead. No operator listed.",
       "preferredStack": false,
+      "jobs": [
+        "references"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhIcQdCoMKc"
@@ -2981,6 +3495,10 @@
       "description": "Copy-paste React UI lab with 17 experiments. The reel highlights Scramble Text, Receipt Printer, Cassette Audio Player, Hold to Confirm, Magnetic Drop Zone and Dynamic Button, all with reduced-motion support.",
       "caveats": "Not an npm package or shadcn registry. /kitchen 308-redirects to /lab. Components rely on internal helpers and custom CSS tokens. License is ambiguous: verify commercial reuse rights.",
       "preferredStack": false,
+      "jobs": [
+        "animated-components",
+        "text-numbers"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhOZQAsqw8g"
@@ -3025,6 +3543,9 @@
       "description": "React animation library (motion/react), previously Framer Motion; used across dqnamo Lab.",
       "caveats": "dqnamo Lab pins ^12.40.0; npm latest is 15.0.3.",
       "preferredStack": false,
+      "jobs": [
+        "motion-library"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhOZQAsqw8g"
@@ -3068,6 +3589,9 @@
       "description": "Clean, flexible icon family for React; used by dqnamo Lab components.",
       "caveats": "React package at v2.1.10; last push January 2026.",
       "preferredStack": false,
+      "jobs": [
+        "small-parts"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhOZQAsqw8g"
@@ -3109,6 +3633,9 @@
       "description": "Fast drop-in cn classname helper; used by dqnamo Lab.",
       "caveats": "dqnamo Lab pins ^0.0.8 while npm latest is 0.2.0. Easy to swap for clsx or an existing cn.",
       "preferredStack": false,
+      "jobs": [
+        "small-parts"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhOZQAsqw8g"
@@ -3153,6 +3680,9 @@
       "description": "Open-source React 19 + Tailwind CSS 4 + Motion component platform and shadcn registry: animated UI, blocks, dashboards and templates, with MCP and llms.txt.",
       "caveats": "ui.watermelon.sh did not resolve (NXDOMAIN) when checked on 22 Dec 2026, though the GitHub repos are still active; preview is from the GitHub repo. The registry repo is spelled watermellon-registry (108 stars).",
       "preferredStack": false,
+      "jobs": [
+        "animated-components"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DgKmsp3xCkv",
@@ -3199,6 +3729,9 @@
       "description": "React components built with Tailwind CSS, Motion and shadcn/ui, focused on AI chat and agent UI plus cards, buttons, media and backgrounds; installs via shadcn CLI or MCP.",
       "caveats": "Pro components (kokonutui.pro/pricing) are paid, commercially licensed and non-refundable.",
       "preferredStack": false,
+      "jobs": [
+        "ai-chat"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DgKmsp3xCkv",
@@ -3245,6 +3778,9 @@
       "description": "Browser charting and data-visualization library on ZRender, rendering to Canvas or SVG (v6.1.0).",
       "caveats": "3D globes and bar3D need the separate echarts-gl package (2,714 stars), which is not under active development.",
       "preferredStack": false,
+      "jobs": [
+        "charts"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DgKmsp3xCkv"
@@ -3289,6 +3825,9 @@
       "description": "Lightweight JavaScript animation engine (v5.1.0) for CSS, SVG, HTML, WebGL, WebGPU and Canvas2D, with a companion visual editor.",
       "caveats": "The Editor Kit (animejs.com/animatorkit) is paid and commercially licensed; the core library stays MIT.",
       "preferredStack": false,
+      "jobs": [
+        "motion-library"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DgKmsp3xCkv",
@@ -3318,11 +3857,12 @@
       "licenseGroup": "permissive",
       "stars": 677,
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-design-laws",
-      "use_when": "You want an agent to build and review UI against 20 UX laws.",
-      "avoid_when": "You need visual art direction rather than UX rules.",
+      "use_when": "A form, settings page, dashboard, checkout or onboarding feels confusing, cluttered or hard to finish.",
+      "avoid_when": "It works well but looks generic, or you want visual art direction.",
       "alternatives": [
-        "laws-of-ux",
-        "impeccable"
+        "jakubkrehel-skills",
+        "impeccable",
+        "laws-of-ux"
       ],
       "tags": [
         "skill",
@@ -3332,9 +3872,51 @@
         "github",
         "reel"
       ],
-      "description": "Turns 20 UX laws into an 8-step build and review workflow with a severity table (broken, friction, polish); 392 installs on skills.sh.",
-      "caveats": "The reel gates it behind a comment-to-DM funnel, though the repo is public and MIT. No evals/ or helper scripts. Omits 6 laws, which charles-ux-animation covers. Paired skills charles-unslop (CC BY 4.0) and charles-polish (MIT) live in the same repo. charlesliu.io returned HTTP 503 on 22 Dec 2026.",
+      "description": "Turns 20 design laws into one procedure for designing or reviewing a screen or flow: cut, take work off people, group, point to one thing, carry people to the end, polish. Each law says what to build and how to check it.",
+      "caveats": "Written rules only, no scripts. The same repo has 29 more skills: see the skill index.",
       "preferredStack": false,
+      "jobs": [
+        "new-page",
+        "references",
+        "capture-style",
+        "product-ui",
+        "apple-look",
+        "3d-scene",
+        "pixel-retro",
+        "images",
+        "product-video",
+        "unslop",
+        "polish",
+        "ux-review",
+        "one-craft"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "A designed or reviewed screen or flow",
+        "asks": [
+          "Users get lost in this checkout",
+          "Review our onboarding for UX problems"
+        ],
+        "instead": [
+          {
+            "slug": "jakubkrehel-skills",
+            "when": "you want one ranked report that also covers accessibility and copy (better-interface)"
+          },
+          {
+            "slug": "impeccable",
+            "when": "you want a scored critique and commands to fix it"
+          },
+          {
+            "slug": "laws-of-ux",
+            "when": "you only want to read the principles"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 6500
+      },
       "source": "Instagram reel",
       "reels": [
         "DgDL0qsR_uD"
@@ -3379,6 +3961,9 @@
       "description": "Unstyled WAI-ARIA React UI primitives from the creators of Radix, Floating UI and MUI.",
       "caveats": "Install @base-ui/react, not the deprecated @mui/base. States are exposed as data-* attributes. Closed popups unmount unless keepMounted is set. Verified active by Scout research on 22 Dec 2026.",
       "preferredStack": false,
+      "jobs": [
+        "design-system"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -3418,6 +4003,9 @@
       "description": "Opinionated React toast component with smooth stacking and retargetable transitions.",
       "caveats": "Client-only: mount a single <Toaster /> at the root. React Strict Mode's double effects can duplicate toasts. Pass theme explicitly. Verified active by Scout research on 22 Dec 2026.",
       "preferredStack": false,
+      "jobs": [
+        "small-parts"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -3458,6 +4046,10 @@
       "description": "Zero-dependency animated, rolling number and currency component built on Intl.NumberFormat, for React, Vue, Svelte and plain JS.",
       "caveats": "Needs modern CSS (linear(), mod()/round(), @property). Set explicit locales for SSR and use tabular-nums. Verified active by Scout research on 22 Dec 2026.",
       "preferredStack": false,
+      "jobs": [
+        "charts",
+        "text-numbers"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -3497,6 +4089,9 @@
       "description": "Lightweight smooth-scroll engine for editorial and WebGL sites (JS, React, Vue).",
       "caveats": "With GSAP ScrollTrigger use scrub: true, not scrub: 1. Can feel unnatural on touch devices. Disable it for prefers-reduced-motion. Verified active by Scout research on 22 Dec 2026.",
       "preferredStack": false,
+      "jobs": [
+        "motion-library"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -3536,6 +4131,10 @@
       "description": "One-line, zero-config enter, exit and reorder animations for DOM lists; respects prefers-reduced-motion.",
       "caveats": "Animates direct children only and needs stable keys. Breaks on native HTML <table>/<tr> rows. Verified active by Scout research on 22 Dec 2026.",
       "preferredStack": false,
+      "jobs": [
+        "small-parts",
+        "motion-library"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -3575,6 +4174,10 @@
       "description": "Low-level positioning engine (Popper's successor) for tooltips, popovers, dropdowns and menus.",
       "caveats": "Keep the positioning wrapper separate from the animation wrapper. Use <FloatingPortal> inside transformed or filtered parents. Verified active by Scout research on 22 Dec 2026.",
       "preferredStack": false,
+      "jobs": [
+        "design-system",
+        "small-parts"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -3615,6 +4218,9 @@
       "description": "Declarative React renderer for Three.js and WebGL scenes.",
       "caveats": "v9 requires React 19; check drei and postprocessing peer deps. <Canvas> needs 'use client' in RSC/Next.js. Verified active by Scout research on 22 Dec 2026.",
       "preferredStack": false,
+      "jobs": [
+        "3d-scene"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -3655,6 +4261,10 @@
       "description": "Tiny (~5 kB) WebGL shader globe for JS and React.",
       "caveats": "Multiply size by devicePixelRatio for Retina. Keep markers under about 15–20. Always call globe.destroy(). Verified active by Scout research on 22 Dec 2026.",
       "preferredStack": false,
+      "jobs": [
+        "hero-background",
+        "3d-scene"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -3694,6 +4304,9 @@
       "description": "The standard node-based UI library for diagrams and workflow canvases (React, Svelte, Vue).",
       "caveats": "Some advanced templates and examples are Pro-only. Memoize custom nodes and edges for large graphs. Verified active by Scout research on 22 Dec 2026.",
       "preferredStack": false,
+      "jobs": [
+        "diagrams"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -3734,6 +4347,9 @@
       "description": "Concise grammar-of-graphics SVG charting library for editorial and exploratory charts.",
       "caveats": "Imperative DOM/SVG output: wrap it in useRef + useEffect in React. Best suited to small datasets. Verified active by Scout research on 22 Dec 2026.",
       "preferredStack": false,
+      "jobs": [
+        "charts"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -3773,6 +4389,9 @@
       "description": "Consistent set of 2,204+ SVG stroke icons; the shadcn/ui default.",
       "caveats": "Keep the Feather license notice in your bundle. Trademarks still apply to brand logos. Verified active by Scout research on 22 Dec 2026.",
       "preferredStack": false,
+      "jobs": [
+        "small-parts"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -3812,6 +4431,9 @@
       "description": "Zero-dependency CSS custom-property design tokens: scales, easings, gradients and transitions.",
       "caveats": "With Tailwind v4, map tokens into @theme and set an explicit @layer order. Don't mix its normalize blindly with Preflight. Verified active by Scout research on 22 Dec 2026.",
       "preferredStack": false,
+      "jobs": [
+        "design-system"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -3835,11 +4457,12 @@
       "licenseGroup": "permissive",
       "stars": 14447,
       "install": "npx skills add jakubkrehel/skills",
-      "use_when": "You want deep, domain-split UI polish, PR or viewport audits, or Figma-to-code with an agent.",
-      "avoid_when": "You need one tiny rule, or have no browser or Figma MCP available.",
+      "use_when": "You know which part is weak and want exact values for it, or you want a UI review of a branch or pull request.",
+      "avoid_when": "You want a new visual direction rather than better craft.",
       "alternatives": [
+        "impeccable",
         "ibelick-skills",
-        "impeccable"
+        "emil-kowalski-skills-incl-apple-design"
       ],
       "tags": [
         "skill",
@@ -3849,9 +4472,53 @@
         "github",
         "scout-research"
       ],
-      "description": "17 modular UI and craft skills split by domain: better-interface, better-ui, better-motion, better-typography, better-colors, better-accessibility, better-layout, better-writing, build-design, interface-review, viewport-audit, state-machine, break, variant and more. Companion site: interfaces.dev/skills.",
-      "caveats": "build-design needs a Figma MCP server for Figma links. viewport-audit, break and variant need a running app and browser. 2 extra skills are paid. Last commit 19 Dec 2026. Verified active by Scout research on 22 Dec 2026.",
+      "description": "Pack of 17 small skills, one per craft: accessibility, colour, layout, motion, type, UI polish and writing. Also reviews a whole screen or a pull request, checks every screen width, builds from Figma and shows component states.",
+      "caveats": "Install only the skill you need with --skill. build-design needs the Figma MCP server for Figma links. viewport-audit needs a browser and the app running. Two extra skills are paid.",
       "preferredStack": false,
+      "jobs": [
+        "site-studies",
+        "figma",
+        "motion-craft",
+        "polish",
+        "ux-review",
+        "one-craft",
+        "accessibility",
+        "responsive",
+        "stress-test",
+        "variants",
+        "find-skills"
+      ],
+      "skill": {
+        "stage": [
+          "existing"
+        ],
+        "gives": "Edited UI code, or a ranked report from the review skills",
+        "needs": "A browser and running app for viewport-audit",
+        "asks": [
+          "Review the UI in this pull request",
+          "Check this app at every screen width",
+          "Fix our colour tokens and contrast"
+        ],
+        "instead": [
+          {
+            "slug": "impeccable",
+            "when": "you want everything in one skill with commands"
+          },
+          {
+            "slug": "ibelick-skills",
+            "when": "you want an even smaller cleanup (baseline-ui)"
+          },
+          {
+            "slug": "emil-kowalski-skills-incl-apple-design",
+            "when": "the job is only motion"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens_range": [
+          1300,
+          3600
+        ]
+      },
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -3875,11 +4542,11 @@
       "licenseGroup": "permissive",
       "stars": 6202,
       "install": "npx skills add https://github.com/dammyjay93/interface-design --skill interface-design",
-      "use_when": "You are building dashboards, admin panels or SaaS tools and want consistent tokens across sessions.",
-      "avoid_when": "You are designing landing, marketing or brand pages.",
+      "use_when": "You are building an app or internal tool over many sessions and want the same spacing, colour and hierarchy each time.",
+      "avoid_when": "It is a landing page, marketing site or campaign.",
       "alternatives": [
-        "impeccable",
-        "jakubkrehel-skills"
+        "taste-skill-leonxlnx-taste-skill",
+        "impeccable"
       ],
       "tags": [
         "skill",
@@ -3889,9 +4556,36 @@
         "github",
         "scout-research"
       ],
-      "description": "Craft and visual-hierarchy skill that keeps a persistent .interface-design/system.md memory across sessions, for dashboards and product UI.",
-      "caveats": "About 6 months since the last commit (20 Jun 2026). The website copy is older than the repo SKILL.md. Slash commands (/design-review, /design-deslop) only install through the Claude Code plugin flow. Verified active by Scout research on 22 Dec 2026.",
+      "description": "Designs product UI such as dashboards, admin panels, SaaS tools and settings from the user and their task up. Saves its tokens and decisions in .interface-design/system.md so later sessions stay consistent.",
+      "caveats": "No commits since 20 June 2026. The review and cleanup slash commands only come with the Claude Code plugin, not the skills CLI.",
       "preferredStack": false,
+      "jobs": [
+        "capture-style",
+        "product-ui"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "Product UI code and a saved design system file",
+        "asks": [
+          "Design an admin panel for our orders",
+          "Keep this SaaS app visually consistent"
+        ],
+        "instead": [
+          {
+            "slug": "taste-skill-leonxlnx-taste-skill",
+            "when": "it is a marketing page"
+          },
+          {
+            "slug": "impeccable",
+            "when": "you also want separate audit and polish commands"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 7400
+      },
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -3932,6 +4626,9 @@
       "description": "Open registry, CLI and MCP server (https://www.ui-skills.com/mcp) indexing 906 design-engineering skills from 112 repos plus 18 DESIGN.md patterns.",
       "caveats": "This repo has 0 SKILL.md files; the actual skills moved to ibelick/skills. Requires Node.js 22.19.0 or newer. Third-party skills in the registry vary in quality. Verified active by Scout research on 22 Dec 2026.",
       "preferredStack": false,
+      "jobs": [
+        "find-skills"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -3955,11 +4652,12 @@
       "licenseGroup": "permissive",
       "stars": 3713,
       "install": "npx skills add ibelick/skills",
-      "use_when": "You want baseline UI, accessibility or motion-performance fixes, taste extraction, or a DESIGN.md.",
-      "avoid_when": "You want the full 906-skill catalog (use UI Skills).",
+      "use_when": "You want a small, quick fix to UI code, want to capture a look for agents to follow, or need product images and video.",
+      "avoid_when": "You want a deep redesign, or to search a much bigger skill catalog.",
       "alternatives": [
-        "ui-skills",
-        "jakubkrehel-skills"
+        "unslop",
+        "jakubkrehel-skills",
+        "ui-skills"
       ],
       "tags": [
         "skill",
@@ -3969,9 +4667,53 @@
         "github",
         "scout-research"
       ],
-      "description": "16 design-engineering skills by Julien Thibeaut: baseline-ui, fixing-motion-performance, fixing-accessibility, fixing-metadata, extract-taste, refine-taste, create-design-md, find-references, device-frames, improve-ui and more.",
-      "caveats": "refine-taste needs extract-taste installed too. Last commit 21 Dec 2026. Verified active by Scout research on 22 Dec 2026.",
+      "description": "Pack of 16 design-engineering skills: quick UI cleanup, accessibility, metadata and motion-performance fixes, a DESIGN.md from an existing product, a style extracted from a reference, device frames, and photo or film shots of software.",
+      "caveats": "Install only the skill you need with --skill. refine-taste only works on a canvas made by extract-taste.",
       "preferredStack": false,
+      "jobs": [
+        "references",
+        "capture-style",
+        "fix-motion",
+        "images",
+        "product-video",
+        "unslop",
+        "polish",
+        "ux-review",
+        "one-craft",
+        "accessibility",
+        "variants"
+      ],
+      "skill": {
+        "stage": [
+          "existing"
+        ],
+        "gives": "Edited UI code, a DESIGN.md, or images and video",
+        "needs": "A browser and ffmpeg for the photo and film skills",
+        "asks": [
+          "Quickly clean up this page",
+          "Write a DESIGN.md for our app",
+          "Show our app on a phone for the launch post"
+        ],
+        "instead": [
+          {
+            "slug": "unslop",
+            "when": "the screen needs a real redesign"
+          },
+          {
+            "slug": "jakubkrehel-skills",
+            "when": "you want deeper rules per craft"
+          },
+          {
+            "slug": "ui-skills",
+            "when": "you want to search a larger catalog"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens_range": [
+          400,
+          4400
+        ]
+      },
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -4013,6 +4755,9 @@
       "description": "AI-ready reference archive of 2,711 UI interaction recordings from 500+ apps (shots, motion, 169 SwiftUI snippets, 99 app sites, 67 storyboards) with MP4 clips and DESIGN.md guides (AI.md + guides/index.json).",
       "caveats": "No license. Contains third-party commercial app recordings and icons (ChatGPT, Instagram, Spotify, Apple, Linear, etc.). tools/README.md says a corner mark was painted out without naming the original source. Hosted on openui.ar9999.chatgpt.site, which is likely temporary. A full clone is huge (~19,604 objects, 2160px MP4s), so use a sparse checkout. Keyframes use a 96×96 grid and a few IDs are missing. Repo created 21 Dec 2026, 6 commits, 0 releases; verified by Scout research on 22 Dec 2026.",
       "preferredStack": false,
+      "jobs": [
+        "app-patterns"
+      ],
       "source": "User link",
       "reels": [],
       "reelUrls": [],
@@ -4036,12 +4781,11 @@
       "licenseGroup": "proprietary",
       "stars": null,
       "install": "unzip atlas-stripe-motion.zip && python3 atlas-stripe-motion/scripts/build.py --out film.html",
-      "use_when": "Building or remixing a short 12.5s animated product launch video, kinetic typography film, or animated checkout/sellout sequence with offline HTML and MP4 export.",
-      "avoid_when": "Looking for React UI components, real payment processing, or MIT-licensed commercial brand assets (Stripe wordmark is illustrative only).",
+      "use_when": "You want a short animated launch film and a ticket or checkout story is a good starting point.",
+      "avoid_when": "You want to film your real interface, or need React components or real payments.",
       "alternatives": [
-        "charles-skills-charles-ux-animation",
-        "gsap",
-        "motionsites"
+        "ibelick-skills",
+        "gsap"
       ],
       "tags": [
         "skill",
@@ -4050,9 +4794,35 @@
         "early",
         "user-link"
       ],
-      "description": "Editable 12.5s animated product-launch commercial skill (Afterhours concert ticket example) with Three.js WebGL2 motion, kinetic type, simulated checkout, sellout sweep, 125 BPM audio, offline HTML builder, and MP4 renderer.",
-      "caveats": "User-uploaded ZIP with no separate license for the Atlas animation/score (keep three-license.txt and inter-license.txt when redistributing); Stripe wordmark belongs to Stripe and is illustrative only; ticket sales/checkout are simulated; MP4 export requires Node 22.13+, Chrome/Chromium WebGL2, and FFmpeg.",
+      "description": "An editable 12.5-second product film: a concert ticket sale with animated checkout, sell-out and music, built with Three.js. Change the event in a JSON brief, or edit the scene for another product.",
+      "caveats": "No license for the animation or music, so ask before publishing it commercially. The Stripe name is only illustrative. Keep the bundled font and Three.js license files.",
       "preferredStack": false,
+      "jobs": [
+        "product-video"
+      ],
+      "skill": {
+        "stage": [
+          "new"
+        ],
+        "gives": "One offline HTML film, or an MP4",
+        "needs": "Python 3 for HTML; Node 22.13+, Chrome and ffmpeg for MP4",
+        "asks": [
+          "Make a ticket launch film for our Berlin show",
+          "Remix this checkout animation for our brand"
+        ],
+        "instead": [
+          {
+            "slug": "ibelick-skills",
+            "when": "you want your own app filmed (filming-software)"
+          },
+          {
+            "slug": "gsap",
+            "when": "you want to build the timeline yourself"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 800
+      },
       "source": "User link",
       "reels": [],
       "reelUrls": [],
@@ -4093,6 +4863,9 @@
       "description": "Open-source library of 24 composable animated React chart components (plus 12 React Native/Expo beta charts) built on d3, Motion and Tailwind v4 via the shadcn registry, with an Agent Skill.",
       "caveats": "The reel caption misspells it \"Backlit UI\". Web charts are SVG/d3, not WebGL. React Native charts are in beta (Android not yet tested).",
       "preferredStack": false,
+      "jobs": [
+        "charts"
+      ],
       "source": "Instagram reel",
       "reels": [
         "Df0mrzht2q1"
@@ -4120,12 +4893,12 @@
       "licenseGroup": "permissive",
       "stars": 681,
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-hero-effects",
-      "use_when": "You want layered, mobile-checked hero background effects staged in plain HTML/WebGL2.",
-      "avoid_when": "You want a lightweight npm-only dependency, or the overlay would hurt the readability of finished photography.",
+      "use_when": "The hero is designed but looks flat, and you want depth or shaders on top of the real photo or headline.",
+      "avoid_when": "The page itself still needs designing, or you want a small npm component.",
       "alternatives": [
-        "shader-gradient",
         "paper-shaders",
-        "charles-skills-charles-ux-animation"
+        "shader-gradient",
+        "react-three-fiber"
       ],
       "tags": [
         "skill",
@@ -4135,9 +4908,39 @@
         "github",
         "reel"
       ],
-      "description": "AI coding agent skill for stacking live hero background effects (grainy gradients, fluted/prism glass, 3D parallax, clouds, god rays, halftone, dithering, water caustics) in HTML/WebGL2.",
-      "caveats": "Companion match: the reel names 22 techniques but no library. Requires WebGL2, Node 20+, Chrome with playwright-core, and uv/Python for depth maps (about 240 MB PyTorch, or about 1.3 GB rembg off macOS).",
+      "description": "Adds live coded effects to a landing-page hero one at a time, so they stack: grainy gradient, prism glass, 3D parallax from a depth map, background text, 3D bend, brush stroke, clouds and god rays.",
+      "caveats": "Visitors need WebGL2. Depth and cut-out steps download AI models (about 240 MB, or about 1.3 GB for cut-outs off macOS). Check that text stays readable.",
       "preferredStack": false,
+      "jobs": [
+        "hero-background"
+      ],
+      "skill": {
+        "stage": [
+          "existing"
+        ],
+        "gives": "Effect code in your hero",
+        "needs": "Node 20+ and Chrome to check; Python through uv for the image scripts",
+        "asks": [
+          "Make this hero pop",
+          "Add clouds and god rays behind the headline"
+        ],
+        "instead": [
+          {
+            "slug": "paper-shaders",
+            "when": "a ready shader background is enough"
+          },
+          {
+            "slug": "shader-gradient",
+            "when": "you want one 3D gradient shared with Figma or Framer"
+          },
+          {
+            "slug": "react-three-fiber",
+            "when": "you need a real 3D scene"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 3600
+      },
       "source": "Instagram reel",
       "reels": [
         "DffEWqKhKWo"
@@ -4183,6 +4986,9 @@
       "description": "Customizable 3D moving mesh and shader gradients for React, Framer and Figma.",
       "caveats": "Companion match to the reel. Heavy peer dependencies (three, @react-three/fiber). Next.js 15 App Router needs React 19, R3F v9 and Three 0.158 or later. GitHub shows no standalone LICENSE file.",
       "preferredStack": false,
+      "jobs": [
+        "hero-background"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DffEWqKhKWo"
@@ -4227,6 +5033,9 @@
       "description": "Commercial library of 2,729 website/UI templates and browser micro-tools (text animation, ASCII, background remover, upscale, glass/relight) packaged as AI prompts and Vite + React projects.",
       "caveats": "Undisclosed self-promotion by the reel creator (@seanaiux). Only 116 of 2,729 (about 4.2%) are free, for personal use only. Only 26 Figma files. Every copied prompt embeds an invisible account-linked watermark. The 14-day refund is voided on the first Pro copy or download. /tools/background-remover is still labeled \"soon\" in the nav.",
       "preferredStack": false,
+      "jobs": [
+        "templates"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhQpVdHR1M9"
@@ -4271,6 +5080,10 @@
       "description": "Open-source plugin bundling the hosted uberdesigner MCP server (ui_morph, template lookup) plus deploy-stack and agent-swarm-build skills.",
       "caveats": "Requires an uberdesigner browser sign-in. Minimal adoption (1 star). The README still quotes \"200+\" templates. agent-swarm-build needs Node and ffmpeg.",
       "preferredStack": false,
+      "jobs": [
+        "templates",
+        "product-video"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhQpVdHR1M9"
@@ -4298,11 +5111,11 @@
       "licenseGroup": "conditions",
       "stars": 181,
       "install": "git clone https://github.com/bogdan239/uberdesigner-studio ~/.claude/skills/uberdesigner-studio",
-      "use_when": "You do frontend work in Claude Code and want click-to-edit styling and scoped component prompts instead of full-file rewrites.",
-      "avoid_when": "You do not use Claude Code, or your team restricts AGPL-3.0 tooling.",
+      "use_when": "You build sites in Claude Code and want to point and tweak instead of describing every change.",
+      "avoid_when": "Your site uses Next.js, Astro, Nuxt, SvelteKit, Remix or webpack: they are not supported yet.",
       "alternatives": [
         "impeccable",
-        "uberdesigner-skills"
+        "emil-kowalski-skills-incl-apple-design"
       ],
       "tags": [
         "skill",
@@ -4312,9 +5125,35 @@
         "github",
         "reel"
       ],
-      "description": "Local browser-based visual layer editor skill for Claude Code that tweaks CSS, text and spacing live and sends isolated component edits back to Claude.",
-      "caveats": "AGPL-3.0 strong copyleft. \"3–5× fewer tokens\" is creator-reported and unverified. Requires local Node.js and Claude Code.",
+      "description": "Installs a visual editor for your site on localhost. Click a part, see its prompt and tokens, change it live, and have Claude edit only that part, with history and restore.",
+      "caveats": "Only works with Vite + React + TypeScript, or sites with no build step. AGPL-3.0. Setup loads about 9,600 tokens. The token savings it claims are not independently checked.",
       "preferredStack": false,
+      "jobs": [
+        "variants"
+      ],
+      "skill": {
+        "stage": [
+          "existing"
+        ],
+        "gives": "A local editor and a map of the site's parts",
+        "needs": "Claude Code and Node.js",
+        "asks": [
+          "Let me click and edit this page",
+          "Set up a visual inspector for this site"
+        ],
+        "instead": [
+          {
+            "slug": "impeccable",
+            "when": "you want to pick elements in the browser on another stack (live)"
+          },
+          {
+            "slug": "emil-kowalski-skills-incl-apple-design",
+            "when": "you want to compare several versions of one part (prototype)"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 9600
+      },
       "source": "Instagram reel",
       "reels": [
         "DhQpVdHR1M9"
@@ -4358,6 +5197,9 @@
       "description": "Interactive 2.5D digital flip-book guide by Hello Monday/DEPT® helping white families discuss bias and equity with kids.",
       "caveats": "Monolithic 1.15 MB inline HTML. Archived 2021 campaign.",
       "preferredStack": false,
+      "jobs": [
+        "site-studies"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DgXC7sHOYju"
@@ -4401,6 +5243,9 @@
       "description": "Playful London/Vancouver design studio portfolio with floating 3D object collages.",
       "caveats": "Shop says \"Coming soon\". A client site won Awwwards SOTD.",
       "preferredStack": false,
+      "jobs": [
+        "site-studies"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DgXC7sHOYju"
@@ -4444,6 +5289,9 @@
       "description": "Indonesian UI/UX agency portfolio with retro 3D console hero and Full/Quick/Machine UX mode switcher.",
       "caveats": "Heavy WebGL by default.",
       "preferredStack": false,
+      "jobs": [
+        "site-studies"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DgXC7sHOYju"
@@ -4487,6 +5335,9 @@
       "description": "Interactive WebGL & 3D experiment showcase with refractive glass jellyfish (Awwwards SOTD 2024).",
       "caveats": "GPU-heavy on low-end mobile.",
       "preferredStack": false,
+      "jobs": [
+        "site-studies"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DgXC7sHOYju"
@@ -4530,6 +5381,9 @@
       "description": "Flagship Renaissance-themed release microsite with 150+ AI/commerce updates (Awwwards Site of the Month Feb 2026).",
       "caveats": "Newer Spring and Fall '26 editions exist.",
       "preferredStack": false,
+      "jobs": [
+        "site-studies"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DgXC7sHOYju"
@@ -4573,6 +5427,9 @@
       "description": "Brazilian creative studio portfolio blending 3D, video, motion, and floating collage art.",
       "caveats": "Minimal meta description. Showcase only.",
       "preferredStack": false,
+      "jobs": [
+        "site-studies"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DgXC7sHOYju"
@@ -4616,6 +5473,9 @@
       "description": "Paris freelance creative developer's 2026 portfolio featuring 01 CLARTÉ (Awwwards SOTD Oct 2026).",
       "caveats": "Closed source. 01 CLARTÉ lives inside his site.",
       "preferredStack": false,
+      "jobs": [
+        "site-studies"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DgXC7sHOYju"
@@ -4659,6 +5519,9 @@
       "description": "Italian brand/digital studio portfolio with royal-blue 3D spatial work grid.",
       "caveats": "Opens in Italian by default (IT / EN toggle).",
       "preferredStack": false,
+      "jobs": [
+        "site-studies"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DgXC7sHOYju"
@@ -4703,6 +5566,9 @@
       "description": "Commercial library of web templates, 3D WebGL scenes, motion sections, video backgrounds, and gradients as AI prompts (plus Next.js source on Full Stack).",
       "caveats": "None of the reel's 11 named micro-interactions have dedicated pages. Studio credits expire in 3 months and are non-refundable. Annual Full Stack plan discontinued.",
       "preferredStack": false,
+      "jobs": [
+        "templates"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhLe7ZJpwJT"
@@ -4747,6 +5613,9 @@
       "description": "Official Claude Code plugin and remote HTTP MCP server connecting agents to GetLayers assets, tools, Figma matches, and Studio generators.",
       "caveats": "Manifest and SKILL.md shell only (no local source). Needs OAuth login on a paid plan (401 when signed out).",
       "preferredStack": false,
+      "jobs": [
+        "templates"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhLe7ZJpwJT"
@@ -4791,6 +5660,9 @@
       "description": "Suite of 32 free browser-based visual/motion generators (custom cursors, spring text, shaders, ASCII, dither) exporting copyable AI prompts.",
       "caveats": "Exports prompts, not React or CSS code. /docs still says 13 tools while /tools has 32.",
       "preferredStack": false,
+      "jobs": [
+        "hero-background"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhLe7ZJpwJT"
@@ -4836,6 +5708,9 @@
       "description": "Scroll-aware React component splitting text and inline SVGs into letter/word/line slots driven by @react-spring/web springs.",
       "caveats": "No standalone LICENSE file. Last pushed Apr 2026 (about 8 months quiet).",
       "preferredStack": false,
+      "jobs": [
+        "text-numbers"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhLe7ZJpwJT"
@@ -4860,11 +5735,11 @@
       "pricing": "free",
       "tier": "free",
       "license": "Unlicense",
-      "licenseGroup": "unclear",
+      "licenseGroup": "permissive",
       "stars": 165,
       "install": "git clone https://github.com/textura-agency/next16-claude-starter.git my-project",
-      "use_when": "You start a new Next.js 16 site with Claude Code and want motion, QA and design rules wired from day one.",
-      "avoid_when": "You have a small token budget or an existing app you do not want to restructure.",
+      "use_when": "You are starting a new Next.js marketing site with Claude Code and want motion and quality rules in place from day one.",
+      "avoid_when": "You have an existing app, another framework or a small token budget.",
       "alternatives": [
         "ai-design-vault",
         "taste-skill-leonxlnx-taste-skill"
@@ -4872,14 +5747,38 @@
       "tags": [
         "skill",
         "free",
-        "unclear",
+        "permissive",
         "growing",
         "github",
         "reel"
       ],
-      "description": "AI-first Next.js 16 + React 19 starter pre-wired with @react-spring/web, spring-text-engine, Lenis, QA probes, Obsidian vault, and Claude Code hooks.",
-      "caveats": "README warns it is token-intensive (recommends Claude Max 5× minimum). Requires Node >=20.19.",
+      "description": "A Next.js 16 and React 19 starter for animated marketing sites, with spring motion, text animation, Lenis, Tailwind v4, a vault of conventions, and hooks that make the agent read and update it.",
+      "caveats": "Token-heavy by design: its hooks add context on every turn, and the README recommends at least Claude Max 5x. Needs Node 22.13+ (20.19+ also works).",
       "preferredStack": false,
+      "jobs": [
+        "new-page"
+      ],
+      "skill": {
+        "stage": [
+          "new"
+        ],
+        "gives": "A new project with rules, hooks and components",
+        "needs": "Node 22.13+ and Yarn",
+        "asks": [
+          "Start an animated Next.js landing page"
+        ],
+        "instead": [
+          {
+            "slug": "ai-design-vault",
+            "when": "you want the same rules in another framework or an existing project"
+          },
+          {
+            "slug": "taste-skill-leonxlnx-taste-skill",
+            "when": "you only want the design skill, not a starter"
+          }
+        ],
+        "checked": "2026-12-25"
+      },
       "source": "Instagram reel",
       "reels": [
         "DhLe7ZJpwJT"
@@ -4904,26 +5803,55 @@
       "pricing": "free",
       "tier": "free",
       "license": "Unlicense",
-      "licenseGroup": "unclear",
+      "licenseGroup": "permissive",
       "stars": 48,
       "install": "git clone https://github.com/textura-agency/ai-design-vault",
-      "use_when": "You want agents to follow one shared design-token and spring-motion system across a project.",
-      "avoid_when": "Your project relies on CSS keyframes or GSAP timelines.",
+      "use_when": "You want every agent on a project to follow the same tokens and motion rules, whatever the framework.",
+      "avoid_when": "Your project uses CSS keyframes, GSAP or a second animation library: its rules forbid them.",
       "alternatives": [
         "next16-claude-starter",
-        "impeccable"
+        "ibelick-skills",
+        "interface-design"
       ],
       "tags": [
         "skill",
         "free",
-        "unclear",
+        "permissive",
         "early",
         "github",
         "reel"
       ],
-      "description": "Framework-agnostic Obsidian vault, .claude/ rules, 13 skills, 4 subagents, and /adapt command enforcing spring-only motion and three-tier design tokens.",
-      "caveats": "Single initial commit (Aug 2026). Strict \"one spring library, no keyframes\" rules may clash with existing setups.",
+      "description": "Drops a design rulebook into any web project: conventions, path-scoped rules, 13 skills, 4 subagents and hooks. Run /adapt and it fits itself to your framework. Enforces spring motion and three-tier design tokens.",
+      "caveats": "Merge its AGENTS.md and CLAUDE.md with yours instead of overwriting them. Early project: one commit, August 2026. Hooks run on every session, prompt and turn end.",
       "preferredStack": false,
+      "jobs": [
+        "capture-style"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "Rules, hooks and skills inside your repo",
+        "asks": [
+          "Make agents follow our design system in this Astro site"
+        ],
+        "instead": [
+          {
+            "slug": "next16-claude-starter",
+            "when": "you are starting fresh on Next.js 16"
+          },
+          {
+            "slug": "ibelick-skills",
+            "when": "one DESIGN.md is enough (create-design-md)"
+          },
+          {
+            "slug": "interface-design",
+            "when": "it is a dashboard or SaaS app"
+          }
+        ],
+        "checked": "2026-12-25"
+      },
       "source": "Instagram reel",
       "reels": [
         "DhLe7ZJpwJT"
@@ -4967,6 +5895,9 @@
       "description": "Figma plugin importing GetLayers templates, live-tuned gradients, 3D scenes, and backgrounds into Figma.",
       "caveats": "The full Figma-to-code flow pairs with the paid GetLayers MCP plus Figma MCP.",
       "preferredStack": false,
+      "jobs": [
+        "templates"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DhLe7ZJpwJT"
@@ -4994,11 +5925,12 @@
       "licenseGroup": "permissive",
       "stars": 343216,
       "install": "/plugin install superpowers@claude-plugins-official",
-      "use_when": "You want an agent to plan, test and debug methodically on larger features.",
-      "avoid_when": "You mostly make quick edits and do not want the extra process.",
+      "use_when": "You are building a larger feature and want one enforced process from idea to merge.",
+      "avoid_when": "You mostly make quick edits, or want to pick single practices.",
       "alternatives": [
         "mattpocock-skills",
-        "addyosmani-agent-skills"
+        "addyosmani-agent-skills",
+        "andrej-karpathy-skills"
       ],
       "tags": [
         "skill",
@@ -5008,9 +5940,41 @@
         "github",
         "reel"
       ],
-      "description": "Agent plugin that runs coding work through a plan, test and debug workflow.",
-      "caveats": "Heavy process for small tasks. The optional visual companion sends its version through a logo load; this can be disabled.",
+      "description": "Plugin that takes an agent through a full process: work out the idea, write a plan, build test-first, debug by cause, get a review, and prove it works before saying it is done. Its skills start by themselves.",
+      "caveats": "Checks for a matching skill before every reply, so small tasks take longer. Its optional visual companion loads a logo that reports the version; this can be turned off.",
       "preferredStack": false,
+      "jobs": [
+        "coding-process"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "A process: plan, tests, reviews",
+        "asks": [
+          "Build this feature properly, with a plan and tests"
+        ],
+        "instead": [
+          {
+            "slug": "mattpocock-skills",
+            "when": "you want to choose small skills one by one"
+          },
+          {
+            "slug": "addyosmani-agent-skills",
+            "when": "you want coverage up to launch and security"
+          },
+          {
+            "slug": "andrej-karpathy-skills",
+            "when": "you want a few rules, not a process"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens_range": [
+          600,
+          5000
+        ]
+      },
       "source": "Instagram reel",
       "reels": [
         "DeumR-AE7Xy"
@@ -5038,8 +6002,8 @@
       "licenseGroup": "permissive",
       "stars": 356778,
       "install": "npx skills@latest add mattpocock/skills",
-      "use_when": "You want small engineering skills you can pick one by one.",
-      "avoid_when": "You want one enforced end-to-end workflow.",
+      "use_when": "You want to stay in charge and pull in one engineering practice at a time.",
+      "avoid_when": "You want one process that runs by itself, or visual design help.",
       "alternatives": [
         "superpowers",
         "addyosmani-agent-skills"
@@ -5052,9 +6016,39 @@
         "github",
         "reel"
       ],
-      "description": "Collection of small, focused engineering skills for coding agents.",
-      "caveats": "Include setup-matt-pocock-skills when installing and run it first.",
+      "description": "Pack of small engineering skills you call when you need them: question a plan, write a spec, split tickets, test first, find hard bugs, review code, improve architecture and hand work over.",
+      "caveats": "Install setup-matt-pocock-skills with your picks and run it first. Some skills are marked in progress.",
       "preferredStack": false,
+      "jobs": [
+        "coding-process",
+        "find-skills"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "Specs, tickets, reviews or fixes, depending on the skill",
+        "asks": [
+          "Grill me on this plan",
+          "Turn this chat into tickets"
+        ],
+        "instead": [
+          {
+            "slug": "superpowers",
+            "when": "you want the whole process enforced"
+          },
+          {
+            "slug": "addyosmani-agent-skills",
+            "when": "you want security, performance and launch checklists"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens_range": [
+          300,
+          2700
+        ]
+      },
       "source": "Instagram reel",
       "reels": [
         "DeumR-AE7Xy"
@@ -5081,12 +6075,12 @@
       "license": "MIT (claimed in README; no license file)",
       "licenseGroup": "unclear",
       "stars": 242995,
-      "install": "/plugin marketplace add multica-ai/andrej-karpathy-skills",
-      "use_when": "You want a short set of coding rules to drop into a project.",
-      "avoid_when": "You need task-specific skills or an actively updated project.",
+      "install": "npx skills add multica-ai/andrej-karpathy-skills",
+      "use_when": "You want better coding habits in any project for about 600 tokens.",
+      "avoid_when": "You need a skill for a specific task, or a project that is still updated.",
       "alternatives": [
         "ponytail",
-        "mattpocock-skills"
+        "superpowers"
       ],
       "tags": [
         "skill",
@@ -5096,9 +6090,35 @@
         "github",
         "reel"
       ],
-      "description": "A single CLAUDE.md of coding rules, derived from Andrej Karpathy's observations on how LLMs go wrong when coding.",
-      "caveats": "Not Karpathy's own repo. No license file. Last push was April 2026.",
+      "description": "One short set of coding rules based on Andrej Karpathy's notes on how LLMs go wrong: think first, keep it simple, change only what is needed, and define what done means.",
+      "caveats": "Not Karpathy's own repo. No license file, and no update since April 2026.",
       "preferredStack": false,
+      "jobs": [
+        "coding-process",
+        "less-code"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "Rules that apply to every coding task",
+        "asks": [
+          "Stop the agent from making big, unrelated changes"
+        ],
+        "instead": [
+          {
+            "slug": "ponytail",
+            "when": "you want less code and it to be measured and maintained"
+          },
+          {
+            "slug": "superpowers",
+            "when": "you want a full process"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 600
+      },
       "source": "Instagram reel",
       "reels": [
         "DeumR-AE7Xy"
@@ -5125,12 +6145,12 @@
       "license": "Apache-2.0 (per README)",
       "licenseGroup": "permissive",
       "stars": 211677,
-      "install": "/plugin marketplace add anthropics/skills",
-      "use_when": "You want official document or design skills, or a model for writing your own.",
-      "avoid_when": "You need a supported, production-guaranteed package.",
+      "install": "npx skills add anthropics/skills --skill frontend-design",
+      "use_when": "You want an official, simple starting point, need office files, or want to write your own skill.",
+      "avoid_when": "You want deep design work: frontend-design is short guidance with no checks.",
       "alternatives": [
-        "impeccable",
-        "mattpocock-skills"
+        "taste-skill-leonxlnx-taste-skill",
+        "playwright-mcp"
       ],
       "tags": [
         "skill",
@@ -5140,9 +6160,40 @@
         "github",
         "reel"
       ],
-      "description": "Anthropic's official document and design skills, with examples of how to build your own.",
-      "caveats": "Meant for demonstration and education, so test before relying on them. Claude usage is billed separately.",
+      "description": "Anthropic's own example skills: frontend design, posters, generative art, web app testing, Word, Excel, PowerPoint and PDF files, MCP servers, and a skill for writing skills.",
+      "caveats": "Published as examples, so test before relying on them. Several are already built into Claude's own apps.",
       "preferredStack": false,
+      "jobs": [
+        "new-page",
+        "images",
+        "see-the-page",
+        "find-skills"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "Depends on the skill: UI code, images, files or a new skill",
+        "needs": "Python for the file and testing skills",
+        "asks": [
+          "Make a poster as a PDF",
+          "Test this local web app",
+          "Help me write a skill"
+        ],
+        "instead": [
+          {
+            "slug": "taste-skill-leonxlnx-taste-skill",
+            "when": "you want a full page designed and checked"
+          },
+          {
+            "slug": "playwright-mcp",
+            "when": "you want live browser control instead of test scripts"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 2300
+      },
       "source": "Instagram reel",
       "reels": [
         "DeumR-AE7Xy"
@@ -5169,8 +6220,8 @@
       "license": "MIT",
       "licenseGroup": "permissive",
       "stars": 219204,
-      "install": "/plugin marketplace add DietrichGebert/ponytail",
-      "use_when": "Your agent over-builds and you want smaller diffs.",
+      "install": "npx skills add DietrichGebert/ponytail",
+      "use_when": "Your agent over-builds, adds things nobody asked for, or leaves large diffs.",
       "avoid_when": "You want detailed scaffolding or a full development process.",
       "alternatives": [
         "caveman",
@@ -5184,9 +6235,34 @@
         "github",
         "reel"
       ],
-      "description": "Skill that pushes a coding agent to write less code and avoid needless additions.",
-      "caveats": "The savings figures are the author's own benchmarks.",
+      "description": "Makes a coding agent find the smallest change that fully solves the task and reply briefly. Also has skills to review a change or audit a whole repo for bugs, bloat and code to delete.",
+      "caveats": "Stays on for the whole session until you say stop. The savings figures are the author's own benchmarks. ponytail-task-to-pr pushes and posts on GitHub.",
       "preferredStack": false,
+      "jobs": [
+        "less-code"
+      ],
+      "skill": {
+        "stage": [
+          "existing"
+        ],
+        "gives": "Smaller diffs and shorter replies",
+        "asks": [
+          "Keep this simple",
+          "What can I delete from this repo?"
+        ],
+        "instead": [
+          {
+            "slug": "caveman",
+            "when": "the cost comes from long replies and tool output"
+          },
+          {
+            "slug": "andrej-karpathy-skills",
+            "when": "you want a lighter set of rules"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 900
+      },
       "source": "Instagram reel",
       "reels": [
         "DeumR-AE7Xy"
@@ -5231,6 +6307,10 @@
       "description": "Turns a codebase and its docs into a knowledge graph that a coding agent can query.",
       "caveats": "Docs and images are sent to your model. The package name is graphifyy, with two y's.",
       "preferredStack": false,
+      "jobs": [
+        "less-code",
+        "agent-tools"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DeumR-AE7Xy"
@@ -5258,11 +6338,11 @@
       "licenseGroup": "permissive",
       "stars": 128576,
       "install": "npx skills add JuliusBrussee/caveman -g",
-      "use_when": "Long agent sessions cost too much and terse replies are fine.",
-      "avoid_when": "You need full explanations, or cannot allow default usage tracking.",
+      "use_when": "Long agent sessions cost too much and short replies are fine.",
+      "avoid_when": "You want explained answers, or your policy forbids a proxy or usage tracking.",
       "alternatives": [
         "ponytail",
-        "andrej-karpathy-skills"
+        "graphify"
       ],
       "tags": [
         "skill",
@@ -5272,9 +6352,35 @@
         "github",
         "reel"
       ],
-      "description": "Skill and local proxy that cut tokens by shortening agent answers and tool output.",
-      "caveats": "The CLI sends usage stats, including your IP address, by default.",
+      "description": "Cuts tokens by making an agent answer in very few words while keeping the technical facts. An optional local proxy also shrinks tool output.",
+      "caveats": "The skill alone needs no proxy. The CLI sends usage stats by default, including your IP address, and this can be turned off.",
       "preferredStack": false,
+      "jobs": [
+        "less-code"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "Shorter replies; less tool output with the proxy",
+        "asks": [
+          "Use fewer tokens",
+          "Be brief from now on"
+        ],
+        "instead": [
+          {
+            "slug": "ponytail",
+            "when": "the problem is too much code, not too many words"
+          },
+          {
+            "slug": "graphify",
+            "when": "tokens go to exploring a big codebase"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens": 1200
+      },
       "source": "Instagram reel",
       "reels": [
         "DeumR-AE7Xy"
@@ -5302,8 +6408,8 @@
       "licenseGroup": "permissive",
       "stars": 126593,
       "install": "npx skills add addyosmani/agent-skills",
-      "use_when": "You want review, testing and shipping practices as ready-made skills.",
-      "avoid_when": "You only need visual design guidance.",
+      "use_when": "You want production checklists for security, performance, accessibility or launch, one at a time.",
+      "avoid_when": "You only need visual design help.",
       "alternatives": [
         "superpowers",
         "mattpocock-skills"
@@ -5316,9 +6422,42 @@
         "github",
         "reel"
       ],
-      "description": "Production engineering skills that cover the path from spec to shipping.",
-      "caveats": "If the install fails with an SSH error, the README has a fix.",
+      "description": "26 engineering skills that cover a project from idea to launch: spec, plan, build, frontend, accessibility, testing, review, security, performance, deployment and monitoring. Each ends with proof that the work is done.",
+      "caveats": "Install single skills with --skill. If the install fails with an SSH error, the README has a fix.",
       "preferredStack": false,
+      "jobs": [
+        "product-ui",
+        "accessibility",
+        "see-the-page",
+        "coding-process"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "Working code with evidence, or a completed checklist",
+        "needs": "The Chrome DevTools MCP server for its browser skill",
+        "asks": [
+          "Is this ready to launch?",
+          "Harden this login flow"
+        ],
+        "instead": [
+          {
+            "slug": "superpowers",
+            "when": "you want the process to run by itself"
+          },
+          {
+            "slug": "mattpocock-skills",
+            "when": "you want smaller skills"
+          }
+        ],
+        "checked": "2026-12-25",
+        "tokens_range": [
+          2000,
+          5400
+        ]
+      },
       "source": "Instagram reel",
       "reels": [
         "DeumR-AE7Xy"
@@ -5363,6 +6502,9 @@
       "description": "Animated components for shadcn/ui projects, installed through the shadcn CLI.",
       "caveats": "No official repo. The iPhone demo (skiper76) needs a Pro key. The terms conflict on commercial use, so ask them before client work.",
       "preferredStack": false,
+      "jobs": [
+        "animated-components"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DfaFIoNBU39"
@@ -5408,6 +6550,9 @@
       "description": "Animated React components and effects for landing pages, built with Tailwind CSS and Motion.",
       "caveats": "Pro templates and blocks are a separate, non-refundable purchase.",
       "preferredStack": false,
+      "jobs": [
+        "animated-components"
+      ],
       "source": "Instagram reel",
       "reels": [
         "DfaFIoNBU39"
@@ -5453,6 +6598,10 @@
       "description": "Unstyled React components and hooks from Adobe, with very deep accessibility and internationalization support.",
       "caveats": "More verbose API than most; you style everything yourself.",
       "preferredStack": false,
+      "jobs": [
+        "design-system",
+        "accessibility"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -5494,6 +6643,9 @@
       "description": "Unstyled, accessible React primitives for dialogs, menus, popovers, tabs and more.",
       "caveats": "Now maintained by WorkOS. Overlaps with Base UI, so pick one of the two.",
       "preferredStack": false,
+      "jobs": [
+        "design-system"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -5535,6 +6687,10 @@
       "description": "Full styled React library with 120+ components and 70 hooks, for apps and dashboards.",
       "caveats": "Uses its own styling system, and major versions need migration. Version 9 requires React 19.2 or newer.",
       "preferredStack": false,
+      "jobs": [
+        "components",
+        "product-ui"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -5576,6 +6732,9 @@
       "description": "Headless engine for tables and data grids: sorting, filtering, grouping, pinning and pagination.",
       "caveats": "Ships no UI at all. Version 9 is recent, and many older examples target version 8.",
       "preferredStack": false,
+      "jobs": [
+        "product-ui"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -5617,6 +6776,9 @@
       "description": "Headless library of 45+ accessible components with the same API across four frameworks.",
       "caveats": "Unstyled, with a smaller community than Radix. Some of the advanced examples are sold separately as Ark Plus.",
       "preferredStack": false,
+      "jobs": [
+        "design-system"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -5658,6 +6820,9 @@
       "description": "Copy-paste React components from the Cal.com team, built on Base UI and Tailwind CSS. Successor of Origin UI.",
       "caveats": "Still young, so expect API changes.",
       "preferredStack": false,
+      "jobs": [
+        "components"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -5699,6 +6864,9 @@
       "description": "Polished, styled React components (formerly NextUI), with a separate React Native library.",
       "caveats": "Version 3 differs a lot from version 2 and NextUI, and needs React 19 and Tailwind CSS 4.",
       "preferredStack": false,
+      "jobs": [
+        "components"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -5740,6 +6908,9 @@
       "description": "Mature React component library that implements Material Design.",
       "caveats": "Looks recognisably Material unless heavily themed. Advanced data grid, chart and date features need a paid MUI X plan.",
       "preferredStack": false,
+      "jobs": [
+        "components"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -5781,6 +6952,9 @@
       "description": "Unstyled, accessible primitives for Vue (formerly Radix Vue).",
       "caveats": "Version 3 is in alpha; use version 2 for production.",
       "preferredStack": false,
+      "jobs": [
+        "design-system"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -5822,6 +6996,9 @@
       "description": "Headless, accessible components for Svelte.",
       "caveats": "Svelte only; the current version needs Svelte 5.",
       "preferredStack": false,
+      "jobs": [
+        "design-system"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -5863,6 +7040,9 @@
       "description": "Low-level toolkit of accessible, unstyled React components, with many worked examples.",
       "caveats": "Smaller ecosystem, and the packages are still pre-1.0. Some examples on the site need Ariakit Plus.",
       "preferredStack": false,
+      "jobs": [
+        "design-system"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],
@@ -5904,6 +7084,9 @@
       "description": "Tailwind CSS plugin that adds component class names such as btn and card, for any framework.",
       "caveats": "CSS only: it adds no behaviour or accessibility logic.",
       "preferredStack": false,
+      "jobs": [
+        "components"
+      ],
       "source": "Scout research",
       "reels": [],
       "reelUrls": [],

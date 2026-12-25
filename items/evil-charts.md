@@ -6,7 +6,7 @@
 - **Framework:** React, Tailwind CSS, shadcn/ui
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — 100% free & open-source; no paid tier detected
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 3,311 (as of 2026-12-24)
 - **Website:** https://evilcharts.com/
 - **Repository:** https://github.com/legions-developer/evilcharts
@@ -32,6 +32,10 @@ Appears in both DhI2acER___ and DhK22nRMFRY; only chart-focused library in eithe
 
 - [Apache ECharts](https://design.oryks.org/items/apache-echarts.md): You need powerful charts that handle large datasets in any framework.
 - [Observable Plot](https://design.oryks.org/items/observable-plot.md): You want concise editorial or exploratory charts.
+
+## Jobs it is a candidate for
+
+- [Show data in charts](https://design.oryks.org/jobs/charts.md)
 
 ## In stacks
 

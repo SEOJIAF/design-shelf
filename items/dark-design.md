@@ -31,5 +31,9 @@ Homepage carries affiliate and sponsored links. The /submit page sits behind a J
 - [Godly](https://design.oryks.org/items/godly.md): You want curated hero and web design inspiration with fast search.
 - [Awwwards](https://design.oryks.org/items/awwwards.md): You want high-craft website inspiration judged by experts.
 
+## Jobs it is a candidate for
+
+- [Find inspiration](https://design.oryks.org/jobs/references.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=dark-design). Full catalog: https://design.oryks.org/catalog.json

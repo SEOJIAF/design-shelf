@@ -1,6 +1,6 @@
 # Atlas Stripe Motion
 
-> Editable 12.5s animated product-launch commercial skill (Afterhours concert ticket example) with Three.js WebGL2 motion, kinetic type, simulated checkout, sellout sweep, 125 BPM audio, offline HTML builder, and MP4 renderer.
+> An editable 12.5-second product film: a concert ticket sale with animated checkout, sell-out and music, built with Three.js. Change the event in a JSON brief, or edit the scene for another product.
 
 - **Type:** Agent skill
 - **Framework:** Agent skill (Three.js, Python 3, Puppeteer/FFmpeg)
@@ -8,6 +8,10 @@
 - **Pricing:** free: free — user-uploaded skill ZIP (no paywall)
 - **License:** Proprietary / Unclear (bundled Three.js r187 MIT; Inter SIL OFL 1.1) (proprietary or reference only: do not copy code or assets)
 - **Download:** https://design.oryks.org/downloads/atlas-stripe-motion.zip
+- **Works on:** new work
+- **Gives you:** One offline HTML film, or an MP4
+- **Needs:** Python 3 for HTML; Node 22.13+, Chrome and ffmpeg for MP4
+- **Context cost:** about 800 tokens to load, plus any reference files
 - **Added:** 2026-12-22 · **Source:** User link
 
 ## Install
@@ -18,21 +22,26 @@ unzip atlas-stripe-motion.zip && python3 atlas-stripe-motion/scripts/build.py --
 
 ## Use when
 
-Building or remixing a short 12.5s animated product launch video, kinetic typography film, or animated checkout/sellout sequence with offline HTML and MP4 export.
+You want a short animated launch film and a ticket or checkout story is a good starting point.
+
+Suits requests like: "Make a ticket launch film for our Berlin show", "Remix this checkout animation for our brand"
 
 ## Avoid when
 
-Looking for React UI components, real payment processing, or MIT-licensed commercial brand assets (Stripe wordmark is illustrative only).
+You want to film your real interface, or need React components or real payments.
 
 ## Caveats
 
-User-uploaded ZIP with no separate license for the Atlas animation/score (keep three-license.txt and inter-license.txt when redistributing); Stripe wordmark belongs to Stripe and is illustrative only; ticket sales/checkout are simulated; MP4 export requires Node 22.13+, Chrome/Chromium WebGL2, and FFmpeg.
+No license for the animation or music, so ask before publishing it commercially. The Stripe name is only illustrative. Keep the bundled font and Three.js license files.
 
-## Alternatives
+## Choose something else when
 
-- [Charles Skills (charles-ux-animation)](https://design.oryks.org/items/charles-skills-charles-ux-animation.md): You want an agent to apply concrete micro-interaction rules to UI animation.
-- [GSAP](https://design.oryks.org/items/gsap.md): You need timelines, scroll-driven choreography or SVG morphing at production quality.
-- [MotionSites](https://design.oryks.org/items/motionsites.md): You want prompts and templates for 3D or animated sites built by AI agents.
+- [ibelick Skills (ibelick/skills)](https://design.oryks.org/items/ibelick-skills.md): you want your own app filmed (filming-software)
+- [GSAP](https://design.oryks.org/items/gsap.md): you want to build the timeline yourself
+
+## Jobs it is a candidate for
+
+- [Make a product or launch video](https://design.oryks.org/jobs/product-video.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=atlas-stripe-motion). Full catalog: https://design.oryks.org/catalog.json

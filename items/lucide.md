@@ -6,7 +6,7 @@
 - **Framework:** React, Vue, Svelte, JavaScript
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source ISC
-- **License:** ISC (Feather-derived icons MIT) (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** ISC (Feather-derived icons MIT) (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 26,676 (as of 2026-12-24)
 - **Website:** https://lucide.dev
 - **Repository:** https://github.com/lucide-icons/lucide
@@ -33,6 +33,10 @@ Keep the Feather license notice in your bundle. Trademarks still apply to brand 
 ## Alternatives
 
 - [Phosphor Icons](https://design.oryks.org/items/phosphor-icons.md): You want a flexible icon family with several weights.
+
+## Jobs it is a candidate for
+
+- [Add icons, toasts or another small part](https://design.oryks.org/jobs/small-parts.md)
 
 ## In stacks
 

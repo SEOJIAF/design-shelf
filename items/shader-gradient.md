@@ -33,8 +33,12 @@ Companion match to the reel. Heavy peer dependencies (three, @react-three/fiber)
 ## Alternatives
 
 - [Paper Shaders](https://design.oryks.org/items/paper-shaders.md): You need lightweight shader backgrounds such as mesh gradients without a 3D library.
-- [Charles Skills (charles-hero-effects)](https://design.oryks.org/items/charles-skills-charles-hero-effects.md): You want layered, mobile-checked hero background effects staged in plain HTML/WebGL2.
+- [Charles Skills (charles-hero-effects)](https://design.oryks.org/items/charles-skills-charles-hero-effects.md): The hero is designed but looks flat, and you want depth or shaders on top of the real photo or headline.
 - [Three.js](https://design.oryks.org/items/three-js.md): You need full control over a 3D scene, shaders or WebGPU in plain JS.
+
+## Jobs it is a candidate for
+
+- [Give a hero a live background](https://design.oryks.org/jobs/hero-background.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=shader-gradient). Full catalog: https://design.oryks.org/catalog.json

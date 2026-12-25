@@ -6,7 +6,7 @@
 - **Framework:** React
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 13,575 (as of 2026-12-24)
 - **Website:** https://sonner.emilkowal.ski
 - **Repository:** https://github.com/emilkowalski/sonner
@@ -33,6 +33,10 @@ Client-only: mount a single <Toaster /> at the root. React Strict Mode's double 
 ## Alternatives
 
 - [shadcn/ui](https://design.oryks.org/items/shadcn-ui.md): You need accessible, editable base components you own in your repo.
+
+## Jobs it is a candidate for
+
+- [Add icons, toasts or another small part](https://design.oryks.org/jobs/small-parts.md)
 
 ## In stacks
 

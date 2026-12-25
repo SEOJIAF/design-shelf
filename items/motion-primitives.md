@@ -32,5 +32,10 @@ Added from team memory preferred stack; stars/license/pricing not re-checked in 
 - [Animate UI](https://design.oryks.org/items/animate-ui.md): You want animated versions of common primitives for a shadcn stack.
 - [Motion](https://design.oryks.org/items/motion.md): You need the standard React animation library for gestures, layout and exit animations.
 
+## Jobs it is a candidate for
+
+- [Use ready animated components](https://design.oryks.org/jobs/animated-components.md)
+- [Animate text or numbers](https://design.oryks.org/jobs/text-numbers.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=motion-primitives). Full catalog: https://design.oryks.org/catalog.json

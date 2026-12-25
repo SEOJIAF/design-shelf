@@ -31,5 +31,9 @@ Not a React component package (prompt/template catalog) despite reel grouping it
 - [Awesmos](https://design.oryks.org/items/awesmos.md): You need animated landing-page sections and hero blocks fast.
 - [React Bits](https://design.oryks.org/items/react-bits.md): You want eye-catching interactive React components and backgrounds.
 
+## Jobs it is a candidate for
+
+- [Start from a template, section or prompt](https://design.oryks.org/jobs/templates.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=motionsites). Full catalog: https://design.oryks.org/catalog.json

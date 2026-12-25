@@ -31,5 +31,9 @@ Live /pricing page returned an empty SPA shell via curl; pricing figures come fr
 - [Mobbin](https://design.oryks.org/items/mobbin.md): You need real-world mobile and web UI patterns and flows.
 - [Godly](https://design.oryks.org/items/godly.md): You want curated hero and web design inspiration with fast search.
 
+## Jobs it is a candidate for
+
+- [Find inspiration](https://design.oryks.org/jobs/references.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=cosmos). Full catalog: https://design.oryks.org/catalog.json

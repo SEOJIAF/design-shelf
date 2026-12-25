@@ -31,5 +31,9 @@ Closed-source. Launch prices claim limited spots ('10 of 20 taken'). Only 15 com
 - [Hover.dev](https://design.oryks.org/items/hover-dev.md): You want polished animated components and micro-interactions for React and Tailwind.
 - [React Bits](https://design.oryks.org/items/react-bits.md): You want eye-catching interactive React components and backgrounds.
 
+## Jobs it is a candidate for
+
+- [Start from a template, section or prompt](https://design.oryks.org/jobs/templates.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=awesmos). Full catalog: https://design.oryks.org/catalog.json

@@ -1,20 +1,38 @@
 {
   "schemaVersion": "1.0",
   "name": "The Design Shelf",
-  "description": "Catalog of 136 checked frontend libraries, components, references and agent design skills, with task-to-stack recommendations, for agents choosing the right tool.",
+  "description": "Catalog of 136 checked frontend libraries, components, references and agent design skills, with candidates ranked by fit for 40 jobs, for agents choosing the right tool.",
   "url": "https://design.oryks.org/",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "provider": {
     "name": "The Design Shelf",
     "url": "https://design.oryks.org/"
   },
   "capabilities": [
+    "jobs",
     "catalog",
     "recommendations",
+    "skill-index",
     "per-item-markdown",
     "agent-skill"
   ],
+  "start": "https://design.oryks.org/jobs.json",
   "endpoints": {
+    "jobs": {
+      "url": "https://design.oryks.org/jobs.json",
+      "type": "application/json",
+      "description": "Start here: 40 jobs, each with a page of candidates in order of fit"
+    },
+    "job": {
+      "urlTemplate": "https://design.oryks.org/jobs/{id}.md",
+      "type": "text/markdown",
+      "description": "Candidates for one job and when to pick each"
+    },
+    "skills": {
+      "url": "https://design.oryks.org/skills.json",
+      "type": "application/json",
+      "description": "All 157 agent skills, including each one inside a pack"
+    },
     "catalog": {
       "url": "https://design.oryks.org/catalog.json",
       "type": "application/json",
@@ -28,7 +46,12 @@
     "llms": {
       "url": "https://design.oryks.org/llms.txt",
       "type": "text/plain",
-      "description": "llms.txt: how to choose, and every entry in prose"
+      "description": "llms.txt: how to choose, and the job list"
+    },
+    "llmsFull": {
+      "url": "https://design.oryks.org/llms-full.txt",
+      "type": "text/plain",
+      "description": "Every entry in full prose"
     },
     "skill": {
       "url": "https://design.oryks.org/SKILL.md",

@@ -33,5 +33,9 @@ Pro unlocks 300 blocks, 68 pages, and 89 React Native screens.
 - [React Bits](https://design.oryks.org/items/react-bits.md): You want eye-catching interactive React components and backgrounds.
 - [Hover.dev](https://design.oryks.org/items/hover-dev.md): You want polished animated components and micro-interactions for React and Tailwind.
 
+## Jobs it is a candidate for
+
+- [Use ready animated components](https://design.oryks.org/jobs/animated-components.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=beui). Full catalog: https://design.oryks.org/catalog.json

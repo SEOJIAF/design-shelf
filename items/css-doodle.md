@@ -35,5 +35,9 @@ LICENSE ERROR IN REEL: video card falsely states 'MIT'; GitHub API, package.json
 - [ascii.rest](https://design.oryks.org/items/ascii-rest.md): You want ASCII-art motion pieces for a distinctive, playful look.
 - [Paper Shaders](https://design.oryks.org/items/paper-shaders.md): You need lightweight shader backgrounds such as mesh gradients without a 3D library.
 
+## Jobs it is a candidate for
+
+- [Give a hero a live background](https://design.oryks.org/jobs/hero-background.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=css-doodle). Full catalog: https://design.oryks.org/catalog.json

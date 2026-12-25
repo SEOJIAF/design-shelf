@@ -35,5 +35,9 @@ The Editor Kit (animejs.com/animatorkit) is paid and commercially licensed; the 
 - [GSAP](https://design.oryks.org/items/gsap.md): You need timelines, scroll-driven choreography or SVG morphing at production quality.
 - [Motion](https://design.oryks.org/items/motion.md): You need the standard React animation library for gestures, layout and exit animations.
 
+## Jobs it is a candidate for
+
+- [Choose an animation library](https://design.oryks.org/jobs/motion-library.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=anime-js). Full catalog: https://design.oryks.org/catalog.json

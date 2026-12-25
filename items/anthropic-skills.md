@@ -1,39 +1,70 @@
 # Anthropic Skills (anthropics/skills)
 
-> Anthropic's official document and design skills, with examples of how to build your own.
+> Anthropic's own example skills: frontend design, posters, generative art, web app testing, Word, Excel, PowerPoint and PDF files, MCP servers, and a skill for writing skills.
 
 - **Type:** Agent skill
 - **Framework:** Agent Skills (Claude Code, Claude.ai, API)
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — Claude usage costs extra
-- **License:** Apache-2.0 (per README) (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** Apache-2.0 (per README) (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 211,677 (as of 2026-12-24)
 - **Website:** https://github.com/anthropics/skills
 - **Repository:** https://github.com/anthropics/skills
+- **Works on:** new work and existing work
+- **Gives you:** Depends on the skill: UI code, images, files or a new skill
+- **Needs:** Python for the file and testing skills
+- **Context cost:** about 2,300 tokens to load, plus any reference files
 - **Added:** 2026-12-24 · **Source:** Instagram reel (reel DeumR-AE7Xy)
 
 ## Install
 
 ```sh
-/plugin marketplace add anthropics/skills
+npx skills add anthropics/skills --skill frontend-design
 ```
 
 ## Use when
 
-You want official document or design skills, or a model for writing your own.
+You want an official, simple starting point, need office files, or want to write your own skill.
+
+Suits requests like: "Make a poster as a PDF", "Test this local web app", "Help me write a skill"
 
 ## Avoid when
 
-You need a supported, production-guaranteed package.
+You want deep design work: frontend-design is short guidance with no checks.
 
 ## Caveats
 
-Meant for demonstration and education, so test before relying on them. Claude usage is billed separately.
+Published as examples, so test before relying on them. Several are already built into Claude's own apps.
 
-## Alternatives
+## Anthropic skills
 
-- [Impeccable](https://design.oryks.org/items/impeccable.md): You want an agent to polish layout, type and colour or audit a frontend.
-- [Matt Pocock Skills (mattpocock/skills)](https://design.oryks.org/items/mattpocock-skills.md): You want small engineering skills you can pick one by one.
+Install only the one you need: `npx skills add anthropics/skills --skill <name>`
+
+- `frontend-design`: Short guidance for distinctive UI: direction, type and choices that do not read as templates. No scripts. (2,300 tokens)
+- `canvas-design`: Makes posters and static art as PNG or PDF. (3,000 tokens)
+- `algorithmic-art`: Makes generative p5.js art with seeds and live parameters. (4,900 tokens)
+- `theme-factory`: Applies one of ten ready colour and font themes, or a new one, to slides, docs or pages. (800 tokens)
+- `webapp-testing`: Tests a local web app with Playwright: clicks, screenshots and console logs. Needs Python and Playwright. (1,000 tokens)
+- `web-artifacts-builder`: Builds multi-component claude.ai artifacts with React, Tailwind and shadcn/ui. Needs Node. (800 tokens)
+- `slack-gif-creator`: Makes animated GIFs that fit Slack's limits. Needs Python. (2,000 tokens)
+- `skill-creator`: Creates, tests and improves skills, including how reliably they trigger. (8,300 tokens)
+- `mcp-builder`: Guides building an MCP server in Python or TypeScript. (2,800 tokens)
+- `pptx`: Creates and edits PowerPoint decks. Needs Python and Node. (7,100 tokens)
+- `docx`: Creates and edits Word documents. Needs Python. (1,900 tokens)
+- `pdf`: Reads, fills, merges and creates PDFs. Needs Python. (2,000 tokens)
+- `xlsx`: Creates and edits spreadsheets. Needs Python. (2,400 tokens)
+
+## Choose something else when
+
+- [Taste Skill (Leonxlnx/taste-skill)](https://design.oryks.org/items/taste-skill-leonxlnx-taste-skill.md): you want a full page designed and checked
+- [Playwright MCP](https://design.oryks.org/items/playwright-mcp.md): you want live browser control instead of test scripts
+
+## Jobs it is a candidate for
+
+- [Design a new website or landing page](https://design.oryks.org/jobs/new-page.md)
+- [Make posters, mockups or store images](https://design.oryks.org/jobs/images.md)
+- [Let the agent see and test the page](https://design.oryks.org/jobs/see-the-page.md)
+- [Find or write a skill](https://design.oryks.org/jobs/find-skills.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=anthropic-skills). Full catalog: https://design.oryks.org/catalog.json

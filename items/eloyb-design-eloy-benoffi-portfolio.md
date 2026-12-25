@@ -30,5 +30,9 @@ Human-designed portfolio, NOT AI-generated (creator credited in caption).
 
 - [Awwwards](https://design.oryks.org/items/awwwards.md): You want high-craft website inspiration judged by experts.
 
+## Jobs it is a candidate for
+
+- [Study how a standout site is built](https://design.oryks.org/jobs/site-studies.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=eloyb-design-eloy-benoffi-portfolio). Full catalog: https://design.oryks.org/catalog.json

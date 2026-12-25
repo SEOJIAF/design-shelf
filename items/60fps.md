@@ -31,5 +31,9 @@ Primarily iOS apps (not general web UI). MCP access is billed separately from PR
 - [Mobbin](https://design.oryks.org/items/mobbin.md): You need real-world mobile and web UI patterns and flows.
 - [Interface Craft](https://design.oryks.org/items/interface-craft.md): You want interaction design principles (arcs, stagger) from a practitioner.
 
+## Jobs it is a candidate for
+
+- [See how real apps solve a screen or flow](https://design.oryks.org/jobs/app-patterns.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=60fps). Full catalog: https://design.oryks.org/catalog.json

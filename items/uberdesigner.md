@@ -32,5 +32,9 @@ Undisclosed self-promotion by the reel creator (@seanaiux). Only 116 of 2,729 (a
 - [MotionSites](https://design.oryks.org/items/motionsites.md): You want prompts and templates for 3D or animated sites built by AI agents.
 - [KokonutUI](https://design.oryks.org/items/kokonutui.md): You are building AI chat or agent UI on a shadcn stack.
 
+## Jobs it is a candidate for
+
+- [Start from a template, section or prompt](https://design.oryks.org/jobs/templates.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=uberdesigner). Full catalog: https://design.oryks.org/catalog.json

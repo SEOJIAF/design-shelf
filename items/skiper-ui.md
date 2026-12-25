@@ -34,5 +34,9 @@ No official repo. The iPhone demo (skiper76) needs a Pro key. The terms conflict
 - [React Bits](https://design.oryks.org/items/react-bits.md): You want eye-catching interactive React components and backgrounds.
 - [Cult UI](https://design.oryks.org/items/cult-ui.md): You want distinctive shadcn-compatible components.
 
+## Jobs it is a candidate for
+
+- [Use ready animated components](https://design.oryks.org/jobs/animated-components.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=skiper-ui). Full catalog: https://design.oryks.org/catalog.json

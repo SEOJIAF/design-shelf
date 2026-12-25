@@ -33,5 +33,9 @@ Regional pricing varies by country (Slovakia pricing displayed lower than US lis
 - [Motion-Primitives](https://design.oryks.org/items/motion-primitives.md): You want motion primitives that fit a shadcn and Tailwind stack.
 - [Animate UI](https://design.oryks.org/items/animate-ui.md): You want animated versions of common primitives for a shadcn stack.
 
+## Jobs it is a candidate for
+
+- [Use ready animated components](https://design.oryks.org/jobs/animated-components.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=uiarc). Full catalog: https://design.oryks.org/catalog.json

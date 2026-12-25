@@ -31,5 +31,9 @@ GPU-heavy on low-end mobile.
 - [Guillaume Colombel](https://design.oryks.org/items/guillaume-colombel.md): You want reference for a creative-developer portfolio with polished WebGL transitions.
 - [HTWKR](https://design.oryks.org/items/htwkr.md): You want reference for a narrative, page-turning 2.5D storytelling experience.
 
+## Jobs it is a candidate for
+
+- [Study how a standout site is built](https://design.oryks.org/jobs/site-studies.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=noomo-labs). Full catalog: https://design.oryks.org/catalog.json

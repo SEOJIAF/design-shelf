@@ -28,7 +28,12 @@ Referenced source site credited by charles-skills README.
 
 ## Alternatives
 
-- [Charles Skills (charles-design-laws)](https://design.oryks.org/items/charles-skills-charles-design-laws.md): You want an agent to build and review UI against 20 UX laws.
+- [Charles Skills (charles-design-laws)](https://design.oryks.org/items/charles-skills-charles-design-laws.md): A form, settings page, dashboard, checkout or onboarding feels confusing, cluttered or hard to finish.
+
+## Jobs it is a candidate for
+
+- [Learn the principles](https://design.oryks.org/jobs/learn-design.md)
+- [Review a design or flow](https://design.oryks.org/jobs/ux-review.md)
 
 ## In stacks
 

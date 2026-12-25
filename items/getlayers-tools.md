@@ -32,5 +32,9 @@ Exports prompts, not React or CSS code. /docs still says 13 tools while /tools h
 - [Paper Shaders](https://design.oryks.org/items/paper-shaders.md): You need lightweight shader backgrounds such as mesh gradients without a 3D library.
 - [spring-text-engine](https://design.oryks.org/items/spring-text-engine.md): You want spring-driven, scroll-aware letter, word or line text reveals in React.
 
+## Jobs it is a candidate for
+
+- [Give a hero a live background](https://design.oryks.org/jobs/hero-background.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=getlayers-tools). Full catalog: https://design.oryks.org/catalog.json

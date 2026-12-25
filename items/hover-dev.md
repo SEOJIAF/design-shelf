@@ -31,5 +31,9 @@ Closed-source (no public GitHub repo). Site footer explicitly prohibits redistri
 - [React Bits](https://design.oryks.org/items/react-bits.md): You want eye-catching interactive React components and backgrounds.
 - [Awesmos](https://design.oryks.org/items/awesmos.md): You need animated landing-page sections and hero blocks fast.
 
+## Jobs it is a candidate for
+
+- [Use ready animated components](https://design.oryks.org/jobs/animated-components.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=hover-dev). Full catalog: https://design.oryks.org/catalog.json

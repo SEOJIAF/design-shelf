@@ -31,6 +31,10 @@ Closed-source; sign-in required even to copy free components. Do NOT confuse wit
 - [AffectUI](https://design.oryks.org/items/affectui.md): You are building agent or AI chat interfaces and want single-file components.
 - [KokonutUI](https://design.oryks.org/items/kokonutui.md): You are building AI chat or agent UI on a shadcn stack.
 
+## Jobs it is a candidate for
+
+- [Build a chat, voice or agent interface](https://design.oryks.org/jobs/ai-chat.md)
+
 ## In stacks
 
 - AI app UI (ai-app-ui): Motion for AI

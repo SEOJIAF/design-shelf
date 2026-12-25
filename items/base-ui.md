@@ -6,7 +6,7 @@
 - **Framework:** React
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 11,700 (as of 2026-12-24)
 - **Website:** https://base-ui.com
 - **Repository:** https://github.com/mui/base-ui
@@ -34,6 +34,10 @@ Install @base-ui/react, not the deprecated @mui/base. States are exposed as data
 
 - [shadcn/ui](https://design.oryks.org/items/shadcn-ui.md): You need accessible, editable base components you own in your repo.
 - [Floating UI](https://design.oryks.org/items/floating-ui.md): You are building your own tooltips, popovers or menus and need positioning.
+
+## Jobs it is a candidate for
+
+- [Build your own design system](https://design.oryks.org/jobs/design-system.md)
 
 ## In stacks
 

@@ -6,7 +6,7 @@
 - **Framework:** React
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 34,570 (as of 2026-12-24)
 - **Website:** https://r3f.docs.pmnd.rs
 - **Repository:** https://github.com/pmndrs/react-three-fiber
@@ -34,6 +34,10 @@ v9 requires React 19; check drei and postprocessing peer deps. <Canvas> needs 'u
 
 - [Three.js](https://design.oryks.org/items/three-js.md): You need full control over a 3D scene, shaders or WebGPU in plain JS.
 - [Cobe](https://design.oryks.org/items/cobe.md): You want a light rotating globe for a hero section.
+
+## Jobs it is a candidate for
+
+- [Build a 3D scene](https://design.oryks.org/jobs/3d-scene.md)
 
 ## In stacks
 

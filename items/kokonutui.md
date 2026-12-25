@@ -33,6 +33,10 @@ Pro components (kokonutui.pro/pricing) are paid, commercially licensed and non-r
 - [AffectUI](https://design.oryks.org/items/affectui.md): You are building agent or AI chat interfaces and want single-file components.
 - [Cult UI](https://design.oryks.org/items/cult-ui.md): You want distinctive shadcn-compatible components.
 
+## Jobs it is a candidate for
+
+- [Build a chat, voice or agent interface](https://design.oryks.org/jobs/ai-chat.md)
+
 ## In stacks
 
 - AI app UI (ai-app-ui): AI components

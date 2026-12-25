@@ -31,5 +31,9 @@ Newer Spring and Fall '26 editions exist.
 - [Noomo Labs](https://design.oryks.org/items/noomo-labs.md): You want reference for refractive glass materials and showcase-style WebGL experiments.
 - [HTWKR](https://design.oryks.org/items/htwkr.md): You want reference for a narrative, page-turning 2.5D storytelling experience.
 
+## Jobs it is a candidate for
+
+- [Study how a standout site is built](https://design.oryks.org/jobs/site-studies.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=shopify-editions-winter26). Full catalog: https://design.oryks.org/catalog.json

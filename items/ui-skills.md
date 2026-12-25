@@ -6,7 +6,7 @@
 - **Framework:** CLI and MCP server (Node.js 22.19+)
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 12,551 (as of 2026-12-24)
 - **Website:** https://www.ui-skills.com/
 - **Repository:** https://github.com/ibelick/ui-skills
@@ -32,8 +32,12 @@ This repo has 0 SKILL.md files; the actual skills moved to ibelick/skills. Requi
 
 ## Alternatives
 
-- [ibelick Skills (ibelick/skills)](https://design.oryks.org/items/ibelick-skills.md): You want baseline UI, accessibility or motion-performance fixes, taste extraction, or a DESIGN.md.
-- [Jakub Krehel Skills (jakubkrehel/skills)](https://design.oryks.org/items/jakubkrehel-skills.md): You want deep, domain-split UI polish, PR or viewport audits, or Figma-to-code with an agent.
+- [ibelick Skills (ibelick/skills)](https://design.oryks.org/items/ibelick-skills.md): You want a small, quick fix to UI code, want to capture a look for agents to follow, or need product images and video.
+- [Jakub Krehel Skills (jakubkrehel/skills)](https://design.oryks.org/items/jakubkrehel-skills.md): You know which part is weak and want exact values for it, or you want a UI review of a branch or pull request.
+
+## Jobs it is a candidate for
+
+- [Find or write a skill](https://design.oryks.org/jobs/find-skills.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=ui-skills). Full catalog: https://design.oryks.org/catalog.json

@@ -33,5 +33,9 @@ Reel describes it as 'free' without mentioning that the 3 on-device ML models re
 - [Paper Shaders](https://design.oryks.org/items/paper-shaders.md): You need lightweight shader backgrounds such as mesh gradients without a 3D library.
 - [Transitions.dev](https://design.oryks.org/items/transitions-dev.md): You want copy-paste UI transitions plus an agent skill to apply them.
 
+## Jobs it is a candidate for
+
+- [Build a chat, voice or agent interface](https://design.oryks.org/jobs/ai-chat.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=libraries-dev). Full catalog: https://design.oryks.org/catalog.json

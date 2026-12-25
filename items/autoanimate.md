@@ -6,7 +6,7 @@
 - **Framework:** JavaScript, React, Vue, Svelte
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 14,024 (as of 2026-12-24)
 - **Website:** https://auto-animate.formkit.com
 - **Repository:** https://github.com/formkit/auto-animate
@@ -33,6 +33,11 @@ Animates direct children only and needs stable keys. Breaks on native HTML <tabl
 ## Alternatives
 
 - [Motion](https://design.oryks.org/items/motion.md): You need the standard React animation library for gestures, layout and exit animations.
+
+## Jobs it is a candidate for
+
+- [Add icons, toasts or another small part](https://design.oryks.org/jobs/small-parts.md)
+- [Choose an animation library](https://design.oryks.org/jobs/motion-library.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=autoanimate). Full catalog: https://design.oryks.org/catalog.json

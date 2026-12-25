@@ -30,5 +30,9 @@ Closed-source (no GitHub repo). Free tier strictly prohibits commercial use.
 
 - [Bencho](https://design.oryks.org/items/bencho.md): You want interactive micro-interaction blocks with sound.
 
+## Jobs it is a candidate for
+
+- [Use ready animated components](https://design.oryks.org/jobs/animated-components.md)
+
 ---
 From The Design Shelf (https://design.oryks.org/#item=kobra). Full catalog: https://design.oryks.org/catalog.json

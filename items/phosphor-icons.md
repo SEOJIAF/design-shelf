@@ -6,7 +6,7 @@
 - **Framework:** React (also web, Vue)
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open source
-- **License:** MIT (MIT, Apache, ISC or BSD: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 1,822 (as of 2026-12-24)
 - **Website:** https://phosphoricons.com/
 - **Repository:** https://github.com/phosphor-icons/react
@@ -33,6 +33,10 @@ React package at v2.1.10; last push January 2026.
 ## Alternatives
 
 - [Lucide](https://design.oryks.org/items/lucide.md): You need a consistent stroke icon set, especially with shadcn/ui.
+
+## Jobs it is a candidate for
+
+- [Add icons, toasts or another small part](https://design.oryks.org/jobs/small-parts.md)
 
 ---
 From The Design Shelf (https://design.oryks.org/#item=phosphor-icons). Full catalog: https://design.oryks.org/catalog.json
