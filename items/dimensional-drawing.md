@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open-source MIT coding-agent skill
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 2,453 (as of 2026-12-24)
+- **GitHub stars:** 2,453 (as of 2026-12-26)
 - **Website:** https://github.com/enesozturk/dimensional-drawing
 - **Repository:** https://github.com/enesozturk/dimensional-drawing
 - **Works on:** existing work

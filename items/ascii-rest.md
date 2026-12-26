@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open-source MIT (245 pieces verified in README)
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 1,401 (as of 2026-12-24)
+- **GitHub stars:** 1,401 (as of 2026-12-26)
 - **Website:** https://ascii.rest/
 - **Repository:** https://github.com/bas3line/ascii
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhNirg5qY40)

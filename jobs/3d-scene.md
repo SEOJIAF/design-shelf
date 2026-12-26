@@ -42,5 +42,22 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npx skills add LemonFace0309/charles-skills --skill charles-3d-explainers`
 - **Card:** https://design.oryks.org/items/charles-skills-charles-design-laws.md (covers the whole pack)
 
+## 5. Blender
+
+- **Pick when:** Make or edit the 3D model first
+- **What it does:** Open-source 3D creation suite: modelling, animation, rendering and video editing in one desktop app.
+- **Skip when:** You only need to show an existing model on a page, or want something that runs in the browser.
+- **Facts:** Tool; Desktop app (Windows, macOS, Linux); free; GPL-3.0 (Blender as a whole) (conditions); established
+- **Card:** https://design.oryks.org/items/blender.md
+
+## 6. LUME
+
+- **Pick when:** Experiments with 3D as HTML tags: still alpha
+- **What it does:** HTML elements for 3D scenes drawn by the GPU: you write tags such as <lume-box> instead of scene code.
+- **Skip when:** The site has to be stable, or you need a large community and many examples.
+- **Facts:** WebGL library; Web components (any framework); free; MIT; experimental
+- **Install:** `npm i lume`
+- **Card:** https://design.oryks.org/items/lume.md
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-25. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-26. All jobs: https://design.oryks.org/jobs.json

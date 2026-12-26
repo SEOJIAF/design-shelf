@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source SIL OFL 1.1
 - **License:** SIL OFL 1.1 (open with conditions (SIL OFL, MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first)
-- **GitHub stars:** 1,852 (as of 2026-12-24)
+- **GitHub stars:** 1,852 (as of 2026-12-26)
 - **Website:** https://fonts.google.com/specimen/Space+Grotesk
 - **Repository:** https://github.com/floriankarsten/space-grotesk
 - **Added:** 2026-12-25 · **Source:** Instagram reel (reel DhWE1SeOMu0)

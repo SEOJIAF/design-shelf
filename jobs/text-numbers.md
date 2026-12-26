@@ -46,5 +46,14 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Facts:** UI library; React; free; No LICENSE file; package.json says ISC with "private": true (unclear); early
 - **Card:** https://design.oryks.org/items/dqnamo-lab.md
 
+## 6. Ola
+
+- **Pick when:** Any number should glide to its new value and you draw it yourself
+- **What it does:** A tiny library that moves numbers smoothly to a new value: set the target and read the value on every frame.
+- **Skip when:** You want a finished counter (use NumberFlow), or springs, gestures and timelines.
+- **Facts:** Motion library; JavaScript (any framework); free; MIT; established
+- **Install:** `npm i ola`
+- **Card:** https://design.oryks.org/items/ola.md
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-25. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-26. All jobs: https://design.oryks.org/jobs.json

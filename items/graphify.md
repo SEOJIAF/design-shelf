@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** freemium: freemium — CLI free; hosted $0, Pro $10/mo, Teams $20/seat/mo billed yearly
 - **License:** Apache-2.0 (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 164,608 (as of 2026-12-24)
+- **GitHub stars:** 164,608 (as of 2026-12-26)
 - **Website:** https://graphify.com
 - **Repository:** https://github.com/Graphify-Labs/graphify
 - **Added:** 2026-12-24 · **Source:** Instagram reel (reel DeumR-AE7Xy)

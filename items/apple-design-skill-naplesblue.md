@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — public GitHub repo (license unspecified/custom)
 - **License:** MIT (LICENSE file; GitHub reports NOASSERTION) (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 310 (as of 2026-12-24)
+- **GitHub stars:** 310 (as of 2026-12-26)
 - **Website:** https://github.com/naplesblue/apple-design-skill
 - **Repository:** https://github.com/naplesblue/apple-design-skill
 - **Works on:** new work and existing work

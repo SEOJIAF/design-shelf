@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 356,778 (as of 2026-12-24)
+- **GitHub stars:** 356,778 (as of 2026-12-26)
 - **Website:** https://github.com/mattpocock/skills
 - **Repository:** https://github.com/mattpocock/skills
 - **Works on:** new work and existing work

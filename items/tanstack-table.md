@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 28,820 (as of 2026-12-24)
+- **GitHub stars:** 28,820 (as of 2026-12-26)
 - **Website:** https://tanstack.com/table/latest
 - **Repository:** https://github.com/TanStack/table
 - **Added:** 2026-12-24 · **Source:** Scout research

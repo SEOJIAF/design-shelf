@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — Claude usage costs extra
 - **License:** Apache-2.0 (per README) (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 211,677 (as of 2026-12-24)
+- **GitHub stars:** 211,677 (as of 2026-12-26)
 - **Website:** https://github.com/anthropics/skills
 - **Repository:** https://github.com/anthropics/skills
 - **Works on:** new work and existing work

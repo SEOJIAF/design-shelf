@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 19,869 (as of 2026-12-24)
+- **GitHub stars:** 19,869 (as of 2026-12-26)
 - **Website:** https://www.radix-ui.com/primitives
 - **Repository:** https://github.com/radix-ui/primitives
 - **Added:** 2026-12-24 · **Source:** Scout research

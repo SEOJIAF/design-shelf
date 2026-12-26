@@ -39,5 +39,14 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Facts:** Tool; Python CLI; free; MIT; growing
 - **Card:** https://design.oryks.org/items/maptoposter.md
 
+## 5. Two.js
+
+- **Pick when:** You draw flat shapes in code, as SVG, canvas or WebGL
+- **What it does:** One API for 2D shapes and animation that can draw to SVG, canvas or WebGL.
+- **Skip when:** People need to drag and edit the shapes (use Konva), or you need 3D.
+- **Facts:** Creative coding; JavaScript (any framework); free; MIT; established
+- **Install:** `npm i two.js`
+- **Card:** https://design.oryks.org/items/two-js.md
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-25. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-26. All jobs: https://design.oryks.org/jobs.json

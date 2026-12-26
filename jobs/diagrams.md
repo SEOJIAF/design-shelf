@@ -33,5 +33,14 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npx skills add wheresryan22/anatomy`
 - **Card:** https://design.oryks.org/items/anatomy.md
 
+## 4. Konva
+
+- **Pick when:** People draw, drag or resize shapes: a whiteboard or image editor
+- **What it does:** A 2D canvas framework with a scene graph, events, drag and drop, transforms and image export, for design editors and whiteboards.
+- **Skip when:** You need a node editor (use React Flow), or plain HTML and SVG can do it.
+- **Facts:** Creative coding; JavaScript / TypeScript (React through react-konva); free; MIT; established
+- **Install:** `npm i konva`
+- **Card:** https://design.oryks.org/items/konva.md
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-25. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-26. All jobs: https://design.oryks.org/jobs.json

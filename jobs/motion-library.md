@@ -51,5 +51,32 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npm i lenis`
 - **Card:** https://design.oryks.org/items/lenis.md
 
+## 6. Lottie for Web
+
+- **Pick when:** Play an animation made in After Effects
+- **What it does:** Plays Adobe After Effects animations on the web, exported as JSON with the Bodymovin plugin.
+- **Skip when:** Nobody uses After Effects, or the motion is simple enough to write in code.
+- **Facts:** Motion library; JavaScript (any framework); free; MIT; established
+- **Install:** `npm i lottie-web`
+- **Card:** https://design.oryks.org/items/lottie-web.md
+
+## 7. Shifty
+
+- **Pick when:** Only a tween engine, to build your own tool on
+- **What it does:** A small tweening engine in TypeScript with promises and playback control, meant as a base for your own animation tools.
+- **Skip when:** You want ready DOM, scroll or layout animation (use Motion, GSAP or Anime.js).
+- **Facts:** Motion library; TypeScript / JavaScript (any framework); free; MIT; established
+- **Install:** `npm i shifty`
+- **Card:** https://design.oryks.org/items/shifty.md
+
+## 8. TweenJS
+
+- **Pick when:** Only for an existing CreateJS project: no longer maintained
+- **What it does:** The tweening library of the CreateJS suite: chained tweens for object properties and CSS, made to work with EaselJS.
+- **Skip when:** You are starting something new: choose Anime.js, GSAP or Motion.
+- **Facts:** Motion library; JavaScript (CreateJS); free; MIT; established
+- **Install:** `npm i tweenjs`
+- **Card:** https://design.oryks.org/items/tweenjs.md
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-25. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-26. All jobs: https://design.oryks.org/jobs.json

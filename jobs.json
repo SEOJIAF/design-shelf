@@ -2,7 +2,7 @@
   "name": "The Design Shelf: jobs",
   "description": "Start here. Match the request to a job, then read its page: candidates in order of fit, with when to pick each.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "groups": [
     {
       "id": "look",
@@ -179,7 +179,7 @@
             "flowchart in my app"
           ],
           "first": "XYFlow (React Flow)",
-          "candidates": 3,
+          "candidates": 4,
           "url": "https://design.oryks.org/jobs/diagrams.md"
         },
         {
@@ -209,7 +209,7 @@
             "which animation library"
           ],
           "first": "Motion",
-          "candidates": 5,
+          "candidates": 8,
           "url": "https://design.oryks.org/jobs/motion-library.md"
         },
         {
@@ -257,7 +257,7 @@
             "handwriting effect"
           ],
           "first": "NumberFlow",
-          "candidates": 5,
+          "candidates": 6,
           "url": "https://design.oryks.org/jobs/text-numbers.md"
         },
         {
@@ -311,7 +311,7 @@
             "WebGL scene"
           ],
           "first": "React Three Fiber",
-          "candidates": 4,
+          "candidates": 6,
           "url": "https://design.oryks.org/jobs/3d-scene.md"
         },
         {
@@ -335,7 +335,7 @@
             "spec sheet of this component"
           ],
           "first": "Anatomy",
-          "candidates": 4,
+          "candidates": 5,
           "url": "https://design.oryks.org/jobs/technical-art.md"
         },
         {
@@ -359,7 +359,7 @@
             "animated promo"
           ],
           "first": "filming-software",
-          "candidates": 5,
+          "candidates": 9,
           "url": "https://design.oryks.org/jobs/product-video.md"
         }
       ]

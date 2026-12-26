@@ -2,8 +2,8 @@
   "name": "The Design Shelf: every skill",
   "description": "All agent skills on the shelf, including each one inside a pack, with what it does, what it needs and how to install only that one.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-25",
-  "count": 158,
+  "updated": "2026-12-26",
+  "count": 159,
   "skills": [
     {
       "name": "Unslop",
@@ -206,6 +206,20 @@
       "install": "npx skills add mankidev/antialgorithm",
       "run": null,
       "card": "https://design.oryks.org/items/antialgorithm.md"
+    },
+    {
+      "name": "Remotion Agent Skills",
+      "pack": null,
+      "does": "The official skills for making videos with Remotion, where a video is React code: new projects, animation, captions, maps and rendering.",
+      "jobs": [
+        "product-video"
+      ],
+      "needs": "Node.js; the skill sets up Remotion for a new project",
+      "tokens": 1300,
+      "license": "Proprietary — custom source-available Remotion License; no license file in the skills repo",
+      "install": "npx skills add remotion-dev/skills",
+      "run": null,
+      "card": "https://design.oryks.org/items/remotion-skills.md"
     },
     {
       "name": "animate",

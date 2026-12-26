@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open-source MIT skill repo (npx skills add LemonFace0309/charles-skills --skill charles-ux-animation)
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 671 (as of 2026-12-24)
+- **GitHub stars:** 671 (as of 2026-12-26)
 - **Website:** https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-ux-animation
 - **Repository:** https://github.com/LemonFace0309/charles-skills
 - **Works on:** new work and existing work

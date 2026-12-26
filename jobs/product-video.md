@@ -50,5 +50,42 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `claude mcp add --transport http uberdesigner https://uberdesigner.ai/api/mcp`
 - **Card:** https://design.oryks.org/items/uberdesigner-skills.md
 
+## 6. Remotion Agent Skills
+
+- **Pick when:** Any video built in React; larger companies pay for Remotion
+- **What it does:** The official skills for making videos with Remotion, where a video is React code: new projects, animation, captions, maps and rendering.
+- **Skip when:** You need a fully open-source tool, or a larger company does not want to pay.
+- **Facts:** Agent skill; freemium; Proprietary — custom source-available Remotion License; no license file in the skills repo (proprietary); established; about 1,300 tokens to load
+- **Needs:** Node.js; the skill sets up Remotion for a new project
+- **Install:** `npx skills add remotion-dev/skills`
+- **Card:** https://design.oryks.org/items/remotion-skills.md
+
+## 7. Motion Canvas
+
+- **Pick when:** An explainer with a voice-over, in TypeScript
+- **What it does:** Write explainer videos in TypeScript and watch them in a live editor, where you can time them to a voice-over.
+- **Skip when:** You want to build videos from React components, or need animation inside a web interface.
+- **Facts:** Motion library; TypeScript (Vite); free; MIT; established
+- **Install:** `npm init @motion-canvas@latest`
+- **Card:** https://design.oryks.org/items/motion-canvas.md
+
+## 8. Manim Community
+
+- **Pick when:** A maths or algorithm explainer, in Python
+- **What it does:** A Python framework for precise animations of maths, graphs and diagrams, rendered as video.
+- **Skip when:** The animation has to run or react on a web page, or you do not want to write Python.
+- **Facts:** Motion library; Python 3.11+; free; MIT; established
+- **Install:** `pip install manim`
+- **Card:** https://design.oryks.org/items/manim.md
+
+## 9. gifenc
+
+- **Pick when:** Export a canvas animation as a GIF
+- **What it does:** A small, fast GIF encoder in plain JavaScript, for the browser and Node.js.
+- **Skip when:** You are converting existing video, or want something that works without code.
+- **Facts:** Utility; JavaScript (browser, Node.js); free; MIT; established
+- **Install:** `npm i gifenc`
+- **Card:** https://design.oryks.org/items/gifenc.md
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-25. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-26. All jobs: https://design.oryks.org/jobs.json

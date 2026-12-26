@@ -2,8 +2,8 @@
   "name": "The Design Shelf",
   "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, fonts, design references and agent design skills, each with pricing, license, caveats and when to use it.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-25",
-  "count": 153,
+  "updated": "2026-12-26",
+  "count": 165,
   "schemaVersion": 2,
   "files": {
     "jobs": "https://design.oryks.org/jobs.json",
@@ -49,7 +49,7 @@
       "instead": "when a different entry is the better pick",
       "checked": "date these fields were checked against the skill itself"
     },
-    "stars": "GitHub stars as of 2026-12-24; null when there is no public repo",
+    "stars": "GitHub stars as of 2026-12-26; null when there is no public repo",
     "caveats": "the catch: setup traps, limits, license or pricing gotchas. Apply them in code",
     "preferredStack": "true when it fits the shelf owner's React, Tailwind and shadcn/ui stack",
     "source": "Instagram reel (reels lists the reel ids), Scout research, or User link (submitted by the owner, verified by Scout)",
@@ -59,15 +59,15 @@
     "ui-library": "UI library",
     "skill": "Agent skill",
     "reference": "Reference",
-    "font": "Font",
     "motion-library": "Motion library",
+    "font": "Font",
     "tool": "Tool",
+    "creative-coding": "Creative coding",
     "mcp-server": "MCP server",
     "shader-library": "Shader library",
-    "creative-coding": "Creative coding",
     "utility": "Utility",
-    "dataviz-library": "Data viz library",
     "webgl-library": "WebGL library",
+    "dataviz-library": "Data viz library",
     "icon-library": "Icon library",
     "vfx-library": "VFX library",
     "color-library": "Color library",
@@ -7934,6 +7934,556 @@
       "image": "https://design.oryks.org/assets/unbounded.webp",
       "page": "https://design.oryks.org/#item=unbounded",
       "markdown": "https://design.oryks.org/items/unbounded.md"
+    },
+    {
+      "slug": "blender",
+      "name": "Blender",
+      "url": "https://www.blender.org/",
+      "repo": "https://github.com/blender/blender",
+      "type": "tool",
+      "typeLabel": "Tool",
+      "framework": "Desktop app (Windows, macOS, Linux)",
+      "maturity": "established",
+      "pricing": "free — open-source GPL desktop app",
+      "tier": "free",
+      "license": "GPL-3.0 (Blender as a whole)",
+      "licenseGroup": "conditions",
+      "stars": 24389,
+      "install": null,
+      "use_when": "You need to make or edit 3D models, renders or animations before they go on a site or into a video.",
+      "avoid_when": "You only need to show an existing model on a page, or want something that runs in the browser.",
+      "alternatives": [
+        "three-js",
+        "react-three-fiber"
+      ],
+      "tags": [
+        "tool",
+        "free",
+        "conditions",
+        "established",
+        "github",
+        "user-link"
+      ],
+      "description": "Open-source 3D creation suite: modelling, animation, rendering and video editing in one desktop app.",
+      "caveats": "A large desktop app, not a web library: export your models (for example as glTF) to use them on a page. The GitHub repo is a read-only mirror. The GPL covers the program, not the artwork you make with it.",
+      "preferredStack": false,
+      "jobs": [
+        "3d-scene"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-26",
+      "image": "https://design.oryks.org/assets/blender.webp",
+      "page": "https://design.oryks.org/#item=blender",
+      "markdown": "https://design.oryks.org/items/blender.md"
+    },
+    {
+      "slug": "lottie-web",
+      "name": "Lottie for Web",
+      "url": "https://lottie.airbnb.tech/",
+      "repo": "https://github.com/airbnb/lottie-web",
+      "type": "motion-library",
+      "typeLabel": "Motion library",
+      "framework": "JavaScript (any framework)",
+      "maturity": "established",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 33416,
+      "install": "npm i lottie-web",
+      "use_when": "A designer already has an After Effects animation and you want it on the page as it is.",
+      "avoid_when": "Nobody uses After Effects, or the motion is simple enough to write in code.",
+      "alternatives": [
+        "motion",
+        "gsap",
+        "anime-js"
+      ],
+      "tags": [
+        "motion-library",
+        "free",
+        "permissive",
+        "established",
+        "github",
+        "user-link"
+      ],
+      "description": "Plays Adobe After Effects animations on the web, exported as JSON with the Bodymovin plugin.",
+      "caveats": "Not every After Effects feature is supported, so check the list before you design. Maintenance is slow: the last commit on the main branch is from November 2024, the last npm release from May 2025.",
+      "preferredStack": false,
+      "jobs": [
+        "motion-library"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-26",
+      "image": "https://design.oryks.org/assets/lottie-web.webp",
+      "page": "https://design.oryks.org/#item=lottie-web",
+      "markdown": "https://design.oryks.org/items/lottie-web.md"
+    },
+    {
+      "slug": "konva",
+      "name": "Konva",
+      "url": "https://konvajs.org/",
+      "repo": "https://github.com/konvajs/konva",
+      "type": "creative-coding",
+      "typeLabel": "Creative coding",
+      "framework": "JavaScript / TypeScript (React through react-konva)",
+      "maturity": "established",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 15532,
+      "install": "npm i konva",
+      "use_when": "People move, resize or draw shapes on a canvas: an image editor, whiteboard or seating plan.",
+      "avoid_when": "You need a node editor (use React Flow), or plain HTML and SVG can do it.",
+      "alternatives": [
+        "xyflow",
+        "two-js"
+      ],
+      "tags": [
+        "creative-coding",
+        "free",
+        "permissive",
+        "established",
+        "github",
+        "user-link"
+      ],
+      "description": "A 2D canvas framework with a scene graph, events, drag and drop, transforms and image export, for design editors and whiteboards.",
+      "caveats": "Screen readers cannot see what is drawn on a canvas, so accessibility needs its own work.",
+      "preferredStack": false,
+      "jobs": [
+        "diagrams"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-26",
+      "image": "https://design.oryks.org/assets/konva.webp",
+      "page": "https://design.oryks.org/#item=konva",
+      "markdown": "https://design.oryks.org/items/konva.md"
+    },
+    {
+      "slug": "lume",
+      "name": "LUME",
+      "url": "https://lume.io/",
+      "repo": "https://github.com/lume/lume",
+      "type": "webgl-library",
+      "typeLabel": "WebGL library",
+      "framework": "Web components (any framework)",
+      "maturity": "experimental",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 1976,
+      "install": "npm i lume",
+      "use_when": "You are experimenting and like the idea of writing a 3D scene in plain HTML.",
+      "avoid_when": "The site has to be stable, or you need a large community and many examples.",
+      "alternatives": [
+        "three-js",
+        "react-three-fiber"
+      ],
+      "tags": [
+        "webgl-library",
+        "free",
+        "permissive",
+        "experimental",
+        "github",
+        "user-link"
+      ],
+      "description": "HTML elements for 3D scenes drawn by the GPU: you write tags such as <lume-box> instead of scene code.",
+      "caveats": "Still an alpha after many releases: npm has 0.3.0-alpha.46 from June 2025, and the last commit on the main branch is from October 2025. Small community. For a production site, choose Three.js or React Three Fiber.",
+      "preferredStack": false,
+      "jobs": [
+        "3d-scene"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-26",
+      "image": "https://design.oryks.org/assets/lume.webp",
+      "page": "https://design.oryks.org/#item=lume",
+      "markdown": "https://design.oryks.org/items/lume.md"
+    },
+    {
+      "slug": "manim",
+      "name": "Manim Community",
+      "url": "https://www.manim.community/",
+      "repo": "https://github.com/ManimCommunity/manim",
+      "type": "motion-library",
+      "typeLabel": "Motion library",
+      "framework": "Python 3.11+",
+      "maturity": "established",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 44956,
+      "install": "pip install manim",
+      "use_when": "You explain maths, an algorithm or a diagram in a video and want exact control from code.",
+      "avoid_when": "The animation has to run or react on a web page, or you do not want to write Python.",
+      "alternatives": [
+        "motion-canvas",
+        "remotion-skills"
+      ],
+      "tags": [
+        "motion-library",
+        "free",
+        "permissive",
+        "established",
+        "github",
+        "user-link"
+      ],
+      "description": "A Python framework for precise animations of maths, graphs and diagrams, rendered as video.",
+      "caveats": "Makes video files, not live web animation. Needs Python 3.11 or newer. This is the community version: code and install steps for 3Blue1Brown's own version (ManimGL) do not mix with it.",
+      "preferredStack": false,
+      "jobs": [
+        "product-video"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-26",
+      "image": "https://design.oryks.org/assets/manim.webp",
+      "page": "https://design.oryks.org/#item=manim",
+      "markdown": "https://design.oryks.org/items/manim.md"
+    },
+    {
+      "slug": "gifenc",
+      "name": "gifenc",
+      "url": "https://github.com/mattdesl/gifenc",
+      "repo": "https://github.com/mattdesl/gifenc",
+      "type": "utility",
+      "typeLabel": "Utility",
+      "framework": "JavaScript (browser, Node.js)",
+      "maturity": "established",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 746,
+      "install": "npm i gifenc",
+      "use_when": "Your canvas tool needs an \"Export as GIF\" button.",
+      "avoid_when": "You are converting existing video, or want something that works without code.",
+      "alternatives": [
+        "konva",
+        "two-js"
+      ],
+      "tags": [
+        "utility",
+        "free",
+        "permissive",
+        "established",
+        "github",
+        "user-link"
+      ],
+      "description": "A small, fast GIF encoder in plain JavaScript, for the browser and Node.js.",
+      "caveats": "Low-level: you pass it pixels, a palette and each frame yourself. No dithering, so flat graphics come out better than photos or video. No release since March 2021.",
+      "preferredStack": false,
+      "jobs": [
+        "product-video"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-26",
+      "image": "https://design.oryks.org/assets/gifenc.webp",
+      "page": "https://design.oryks.org/#item=gifenc",
+      "markdown": "https://design.oryks.org/items/gifenc.md"
+    },
+    {
+      "slug": "remotion-skills",
+      "name": "Remotion Agent Skills",
+      "url": "https://www.remotion.dev/docs/agents/skills",
+      "repo": "https://github.com/remotion-dev/skills",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, OpenCode)",
+      "maturity": "established",
+      "pricing": "freemium — free for individuals, companies of up to 3 people and non-profits; larger companies pay $25 per seat/month, or $0.01 per render with a $100/month minimum",
+      "tier": "freemium",
+      "license": "Proprietary — custom source-available Remotion License; no license file in the skills repo",
+      "licenseGroup": "proprietary",
+      "stars": 10298,
+      "install": "npx skills add remotion-dev/skills",
+      "use_when": "You want your agent to build or edit a video in Remotion and your company fits the free license, or pays for one.",
+      "avoid_when": "You need a fully open-source tool, or a larger company does not want to pay.",
+      "alternatives": [
+        "motion-canvas",
+        "manim",
+        "atlas-stripe-motion"
+      ],
+      "tags": [
+        "skill",
+        "freemium",
+        "proprietary",
+        "established",
+        "github",
+        "user-link"
+      ],
+      "description": "The official skills for making videos with Remotion, where a video is React code: new projects, animation, captions, maps and rendering.",
+      "caveats": "Not open source. Remotion is free, also for commercial work, for individuals, companies of up to 3 people and non-profits. Larger companies must buy a license: $25 per seat a month to create videos, or $0.01 per render with a $100 monthly minimum for automated video. The skills repo has no license file of its own. Terms will change slightly in Remotion 5.0.",
+      "preferredStack": false,
+      "jobs": [
+        "product-video"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "A Remotion project you can preview and edit, and an MP4 when you ask for it",
+        "needs": "Node.js; the skill sets up Remotion for a new project",
+        "asks": [
+          "Make a promo video for a record store",
+          "Add captions to this screen recording"
+        ],
+        "instead": [
+          {
+            "slug": "motion-canvas",
+            "when": "you want an MIT tool and will write the animation yourself"
+          },
+          {
+            "slug": "manim",
+            "when": "the video explains maths and Python is fine"
+          },
+          {
+            "slug": "atlas-stripe-motion",
+            "when": "a ready checkout film is a good starting point"
+          }
+        ],
+        "checked": "2026-12-26",
+        "tokens": 1300
+      },
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-26",
+      "image": "https://design.oryks.org/assets/remotion-skills.webp",
+      "page": "https://design.oryks.org/#item=remotion-skills",
+      "markdown": "https://design.oryks.org/items/remotion-skills.md"
+    },
+    {
+      "slug": "ola",
+      "name": "Ola",
+      "url": "https://github.com/franciscop/ola",
+      "repo": "https://github.com/franciscop/ola",
+      "type": "motion-library",
+      "typeLabel": "Motion library",
+      "framework": "JavaScript (any framework)",
+      "maturity": "established",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 2300,
+      "install": "npm i ola",
+      "use_when": "A position, chart value or canvas shape should glide when its number changes.",
+      "avoid_when": "You want a finished counter (use NumberFlow), or springs, gestures and timelines.",
+      "alternatives": [
+        "shifty",
+        "numberflow",
+        "motion"
+      ],
+      "tags": [
+        "motion-library",
+        "free",
+        "permissive",
+        "established",
+        "github",
+        "user-link"
+      ],
+      "description": "A tiny library that moves numbers smoothly to a new value: set the target and read the value on every frame.",
+      "caveats": "Only numbers: no DOM, timelines or scroll. You draw the result yourself.",
+      "preferredStack": false,
+      "jobs": [
+        "text-numbers"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-26",
+      "image": "https://design.oryks.org/assets/ola.webp",
+      "page": "https://design.oryks.org/#item=ola",
+      "markdown": "https://design.oryks.org/items/ola.md"
+    },
+    {
+      "slug": "two-js",
+      "name": "Two.js",
+      "url": "https://two.js.org/",
+      "repo": "https://github.com/jonobr1/two.js",
+      "type": "creative-coding",
+      "typeLabel": "Creative coding",
+      "framework": "JavaScript (any framework)",
+      "maturity": "established",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 9190,
+      "install": "npm i two.js",
+      "use_when": "You draw flat shapes, icons or generative graphics in code and want to choose or switch the renderer.",
+      "avoid_when": "People need to drag and edit the shapes (use Konva), or you need 3D.",
+      "alternatives": [
+        "konva",
+        "css-doodle",
+        "three-js"
+      ],
+      "tags": [
+        "creative-coding",
+        "free",
+        "permissive",
+        "established",
+        "github",
+        "user-link"
+      ],
+      "description": "One API for 2D shapes and animation that can draw to SVG, canvas or WebGL.",
+      "caveats": "Still before version 1.0, so check the changelog before you update.",
+      "preferredStack": false,
+      "jobs": [
+        "technical-art"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-26",
+      "image": "https://design.oryks.org/assets/two-js.webp",
+      "page": "https://design.oryks.org/#item=two-js",
+      "markdown": "https://design.oryks.org/items/two-js.md"
+    },
+    {
+      "slug": "motion-canvas",
+      "name": "Motion Canvas",
+      "url": "https://motion-canvas.io/",
+      "repo": "https://github.com/motion-canvas/motion-canvas",
+      "type": "motion-library",
+      "typeLabel": "Motion library",
+      "framework": "TypeScript (Vite)",
+      "maturity": "established",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 21679,
+      "install": "npm init @motion-canvas@latest",
+      "use_when": "You make vector explainer videos with a voice-over and want an MIT-licensed tool.",
+      "avoid_when": "You want to build videos from React components, or need animation inside a web interface.",
+      "alternatives": [
+        "manim",
+        "remotion-skills"
+      ],
+      "tags": [
+        "motion-library",
+        "free",
+        "permissive",
+        "established",
+        "github",
+        "user-link"
+      ],
+      "description": "Write explainer videos in TypeScript and watch them in a live editor, where you can time them to a voice-over.",
+      "caveats": "The last stable release (3.17.2) is from December 2024, although the repo had commits until July 2026.",
+      "preferredStack": false,
+      "jobs": [
+        "product-video"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-26",
+      "image": "https://design.oryks.org/assets/motion-canvas.webp",
+      "page": "https://design.oryks.org/#item=motion-canvas",
+      "markdown": "https://design.oryks.org/items/motion-canvas.md"
+    },
+    {
+      "slug": "shifty",
+      "name": "Shifty",
+      "url": "https://jeremyckahn.github.io/shifty/doc/",
+      "repo": "https://github.com/jeremyckahn/shifty",
+      "type": "motion-library",
+      "typeLabel": "Motion library",
+      "framework": "TypeScript / JavaScript (any framework)",
+      "maturity": "established",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 1969,
+      "install": "npm i shifty",
+      "use_when": "You are building your own animation helper and need only the tween engine.",
+      "avoid_when": "You want ready DOM, scroll or layout animation (use Motion, GSAP or Anime.js).",
+      "alternatives": [
+        "anime-js",
+        "ola",
+        "motion"
+      ],
+      "tags": [
+        "motion-library",
+        "free",
+        "permissive",
+        "established",
+        "github",
+        "user-link"
+      ],
+      "description": "A small tweening engine in TypeScript with promises and playback control, meant as a base for your own animation tools.",
+      "caveats": "Low-level: you apply each value to the page yourself. It calls itself the fastest TypeScript engine; we have not tested that.",
+      "preferredStack": false,
+      "jobs": [
+        "motion-library"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-26",
+      "image": "https://design.oryks.org/assets/shifty.webp",
+      "page": "https://design.oryks.org/#item=shifty",
+      "markdown": "https://design.oryks.org/items/shifty.md"
+    },
+    {
+      "slug": "tweenjs",
+      "name": "TweenJS",
+      "url": "https://createjs.com/tweenjs",
+      "repo": "https://github.com/CreateJS/TweenJS",
+      "type": "motion-library",
+      "typeLabel": "Motion library",
+      "framework": "JavaScript (CreateJS)",
+      "maturity": "established",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 3910,
+      "install": "npm i tweenjs",
+      "use_when": "You look after an older CreateJS or EaselJS project that already uses it.",
+      "avoid_when": "You are starting something new: choose Anime.js, GSAP or Motion.",
+      "alternatives": [
+        "anime-js",
+        "gsap",
+        "shifty"
+      ],
+      "tags": [
+        "motion-library",
+        "free",
+        "permissive",
+        "established",
+        "github",
+        "user-link"
+      ],
+      "description": "The tweening library of the CreateJS suite: chained tweens for object properties and CSS, made to work with EaselJS.",
+      "caveats": "No longer maintained in practice: the last GitHub release is from 2017 and the last commit from 2021. Use it for existing CreateJS projects, not new ones. A different library from tween.js (@tweenjs/tween.js).",
+      "preferredStack": false,
+      "jobs": [
+        "motion-library"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-26",
+      "image": "https://design.oryks.org/assets/tweenjs.webp",
+      "page": "https://design.oryks.org/#item=tweenjs",
+      "markdown": "https://design.oryks.org/items/tweenjs.md"
     }
   ]
 }

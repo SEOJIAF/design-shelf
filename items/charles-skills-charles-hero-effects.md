@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open source
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 681 (as of 2026-12-24)
+- **GitHub stars:** 681 (as of 2026-12-26)
 - **Website:** https://skills.sh/LemonFace0309/charles-skills
 - **Repository:** https://github.com/LemonFace0309/charles-skills
 - **Works on:** existing work

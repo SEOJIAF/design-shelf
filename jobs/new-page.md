@@ -80,4 +80,4 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Card:** https://design.oryks.org/items/charles-skills-charles-design-laws.md (covers the whole pack)
 
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-25. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-26. All jobs: https://design.oryks.org/jobs.json
