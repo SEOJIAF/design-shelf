@@ -87,5 +87,32 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npm i gifenc`
 - **Card:** https://design.oryks.org/items/gifenc.md
 
+## 10. Raylight
+
+- **Pick when:** Your screenshots in a ready template, no code; free exports carry a badge
+- **What it does:** A browser editor for product and launch videos: start from a template, drop in your own screenshots, or let your agent edit through its MCP server.
+- **Skip when:** You need an open-source tool, or free videos without a badge.
+- **Facts:** Tool; Web app, MCP server and API; freemium; Proprietary (Frames of Motion Inc.) (proprietary); growing
+- **Install:** `claude mcp add --transport http raylight https://api.raylight.app/mcp`
+- **Card:** https://design.oryks.org/items/raylight.md
+
+## 11. Shotbase
+
+- **Pick when:** A screen recording with automatic zooms; Mac only, paid after 7 days
+- **What it does:** A Mac app for screenshots and screen recordings, with automatic zooms, 3D moves, backgrounds and share links. Agents can record and edit through its MCP server.
+- **Skip when:** You use Windows or Linux, or need a free tool.
+- **Facts:** Tool; macOS app, MCP server and agent skills; paid; Proprietary (closed-source app; the skills repo has no license file) (proprietary); early
+- **Card:** https://design.oryks.org/items/shotbase.md
+
+## 12. AutoAE
+
+- **Pick when:** A short template clip; free ones are watermarked and non-commercial
+- **What it does:** Lets your agent find a motion graphics template, fill it with your text, images or video, and return an MP4: intros, titles, logo reveals, charts.
+- **Skip when:** You need free commercial use, custom animation or a full video editor.
+- **Facts:** Agent skill; freemium; Proprietary service (its command-line tool is MIT) (proprietary); early; about 1,200 tokens to load
+- **Needs:** Node.js 24+, an AutoAE account and credits (100 per download)
+- **Install:** `npx skills add https://autoae.online`
+- **Card:** https://design.oryks.org/items/autoae.md
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-26. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-27. All jobs: https://design.oryks.org/jobs.json

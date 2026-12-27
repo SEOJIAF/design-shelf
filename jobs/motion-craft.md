@@ -71,5 +71,13 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npx impeccable install`, then `/impeccable animate`
 - **Card:** https://design.oryks.org/items/impeccable.md
 
+## 9. microinteractions (from Wondel.ai Skills)
+
+- **Pick when:** How one control responds: loading, errors, undo
+- **What it does:** Designs how one control responds: loading, errors, undo and feedback, after Dan Saffer.
+- **Facts:** Agent skill; free; MIT; established; about 5,600 tokens to load
+- **Install:** `npx skills add wondelai/skills --skill microinteractions`
+- **Card:** https://design.oryks.org/items/wondelai-skills.md (covers the whole pack)
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-26. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-27. All jobs: https://design.oryks.org/jobs.json

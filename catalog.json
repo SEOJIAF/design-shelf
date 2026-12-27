@@ -2,8 +2,8 @@
   "name": "The Design Shelf",
   "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, fonts, design references and agent design skills, each with pricing, license, caveats and when to use it.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-26",
-  "count": 165,
+  "updated": "2026-12-27",
+  "count": 170,
   "schemaVersion": 2,
   "files": {
     "jobs": "https://design.oryks.org/jobs.json",
@@ -49,7 +49,7 @@
       "instead": "when a different entry is the better pick",
       "checked": "date these fields were checked against the skill itself"
     },
-    "stars": "GitHub stars as of 2026-12-26; null when there is no public repo",
+    "stars": "GitHub stars as of 2026-12-27; null when there is no public repo",
     "caveats": "the catch: setup traps, limits, license or pricing gotchas. Apply them in code",
     "preferredStack": "true when it fits the shelf owner's React, Tailwind and shadcn/ui stack",
     "source": "Instagram reel (reels lists the reel ids), Scout research, or User link (submitted by the owner, verified by Scout)",
@@ -8484,6 +8484,326 @@
       "image": "https://design.oryks.org/assets/tweenjs.webp",
       "page": "https://design.oryks.org/#item=tweenjs",
       "markdown": "https://design.oryks.org/items/tweenjs.md"
+    },
+    {
+      "slug": "raylight",
+      "name": "Raylight",
+      "url": "https://www.raylight.app/",
+      "repo": null,
+      "type": "tool",
+      "typeLabel": "Tool",
+      "framework": "Web app, MCP server and API",
+      "maturity": "growing",
+      "pricing": "freemium — free plan exports 1080p at 60 fps with a \"Made in Raylight\" badge; billed yearly, Hobby $12/mo, Pro $24 and Max $49 per editor/mo (40% off the first year until January 7, 2027)",
+      "tier": "freemium",
+      "license": "Proprietary (Frames of Motion Inc.)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": "claude mcp add --transport http raylight https://api.raylight.app/mcp",
+      "use_when": "You want a polished product video quickly from your own screenshots, by hand or with your agent.",
+      "avoid_when": "You need an open-source tool, or free videos without a badge.",
+      "alternatives": [
+        "remotion-skills",
+        "motion-canvas",
+        "autoae",
+        "shotbase"
+      ],
+      "tags": [
+        "tool",
+        "freemium",
+        "proprietary",
+        "growing",
+        "reel"
+      ],
+      "description": "A browser editor for product and launch videos: start from a template, drop in your own screenshots, or let your agent edit through its MCP server.",
+      "caveats": "4K and exports without the badge need a paid plan, and exports started by your agent need Pro. Sound, voice, music and API videos cost credits. You may not use Raylight's own templates to promote a competing product, or pass them on as templates.",
+      "preferredStack": false,
+      "jobs": [
+        "product-video"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "Dhctaf3giQ3"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/Dhctaf3giQ3/"
+      ],
+      "added": "2026-12-27",
+      "image": "https://design.oryks.org/assets/raylight.webp",
+      "page": "https://design.oryks.org/#item=raylight",
+      "markdown": "https://design.oryks.org/items/raylight.md"
+    },
+    {
+      "slug": "shotbase",
+      "name": "Shotbase",
+      "url": "https://shotbase.com/",
+      "repo": "https://github.com/Shotbase/shotbase-skills",
+      "type": "tool",
+      "typeLabel": "Tool",
+      "framework": "macOS app, MCP server and agent skills",
+      "maturity": "early",
+      "pricing": "paid — 7-day free trial without a card, then Pro €14/mo or €87.35/yr (€7.28/mo)",
+      "tier": "paid",
+      "license": "Proprietary (closed-source app; the skills repo has no license file)",
+      "licenseGroup": "proprietary",
+      "stars": 1,
+      "install": null,
+      "use_when": "You record demos of your real app on a Mac and want the zooms and framing done for you.",
+      "avoid_when": "You use Windows or Linux, or need a free tool.",
+      "alternatives": [
+        "raylight",
+        "ibelick-skills",
+        "remotion-skills"
+      ],
+      "tags": [
+        "tool",
+        "paid",
+        "proprietary",
+        "early",
+        "github",
+        "reel"
+      ],
+      "description": "A Mac app for screenshots and screen recordings, with automatic zooms, 3D moves, backgrounds and share links. Agents can record and edit through its MCP server.",
+      "caveats": "Not free: after the trial you can still capture and edit, but exporting new work needs Pro. Mac only, and its local AI features need Apple silicon. The GitHub repo holds only the agent skills, not the app.",
+      "preferredStack": false,
+      "jobs": [
+        "product-video"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "Dhctaf3giQ3"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/Dhctaf3giQ3/"
+      ],
+      "added": "2026-12-27",
+      "image": "https://design.oryks.org/assets/shotbase.webp",
+      "page": "https://design.oryks.org/#item=shotbase",
+      "markdown": "https://design.oryks.org/items/shotbase.md"
+    },
+    {
+      "slug": "autoae",
+      "name": "AutoAE",
+      "url": "https://autoae.online/skill",
+      "repo": null,
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, Gemini CLI, Cursor), Node.js 24+",
+      "maturity": "early",
+      "pricing": "freemium — 500 one-time credits (5 downloads at 720p, watermarked, non-commercial use only); then $12/mo Starter, $39 Creator, $99 Agency, $299 Scale, or $2.90 for one download",
+      "tier": "freemium",
+      "license": "Proprietary service (its command-line tool is MIT)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": "npx skills add https://autoae.online",
+      "use_when": "You need a short animated clip for a video and a ready template is good enough.",
+      "avoid_when": "You need free commercial use, custom animation or a full video editor.",
+      "alternatives": [
+        "remotion-skills",
+        "raylight",
+        "atlas-stripe-motion"
+      ],
+      "tags": [
+        "skill",
+        "freemium",
+        "proprietary",
+        "early",
+        "reel"
+      ],
+      "description": "Lets your agent find a motion graphics template, fill it with your text, images or video, and return an MP4: intros, titles, logo reveals, charts.",
+      "caveats": "Free videos carry a watermark and may not be used commercially. It fills ready templates; it does not animate anything you describe. The skill loads its instructions from autoae.online each time, so they can change after you install it. Subscriptions are non-refundable.",
+      "preferredStack": false,
+      "jobs": [
+        "product-video"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "An MP4 clip made from an AutoAE template",
+        "needs": "Node.js 24+, an AutoAE account and credits (100 per download)",
+        "asks": [
+          "Turn this launch script into two 9:16 intro clips",
+          "Animate our logo for the end of the video"
+        ],
+        "instead": [
+          {
+            "slug": "remotion-skills",
+            "when": "you want custom animation that you can edit as code"
+          },
+          {
+            "slug": "raylight",
+            "when": "you want a full editor with free commercial exports and a badge is fine"
+          },
+          {
+            "slug": "atlas-stripe-motion",
+            "when": "a ready checkout film is a good starting point"
+          }
+        ],
+        "checked": "2026-12-27",
+        "tokens": 1200
+      },
+      "source": "Instagram reel",
+      "reels": [
+        "Dhctaf3giQ3"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/Dhctaf3giQ3/"
+      ],
+      "added": "2026-12-27",
+      "image": "https://design.oryks.org/assets/autoae.webp",
+      "page": "https://design.oryks.org/#item=autoae",
+      "markdown": "https://design.oryks.org/items/autoae.md"
+    },
+    {
+      "slug": "platform-design-skills",
+      "name": "Platform Design Skills (ehmo)",
+      "url": "https://github.com/ehmo/platform-design-skills",
+      "repo": "https://github.com/ehmo/platform-design-skills",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skills (Claude Code and other agents)",
+      "maturity": "growing",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 722,
+      "install": "npx skills add ehmo/platform-design-skills",
+      "use_when": "You build or review a native app and want the agent to follow that platform's own rules.",
+      "avoid_when": "You want a visual style or a finished look, not platform rules.",
+      "alternatives": [
+        "apple-design-skill-dickwu",
+        "emil-kowalski-skills-incl-apple-design",
+        "wondelai-skills"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "growing",
+        "github",
+        "user-link"
+      ],
+      "description": "Eight skills with the design rules of each platform: iPhone, iPad, Mac, Apple Watch, Vision Pro, Apple TV, Android (Material Design 3) and the web (WCAG 2.2).",
+      "caveats": "Unofficial: rules distilled from Apple, Google and W3C guidelines, not written by them, so check the original when it matters. The iPhone skill does not mention Liquid Glass. The repo also holds a PDF of Apple's guidelines, which the MIT license may not cover.",
+      "preferredStack": false,
+      "jobs": [
+        "product-ui",
+        "apple-look",
+        "accessibility"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "UI code or a review that follows the platform's guidelines",
+        "asks": [
+          "Review this SwiftUI view against Apple's guidelines",
+          "Check this Compose screen against Material Design"
+        ],
+        "instead": [
+          {
+            "slug": "apple-design-skill-dickwu",
+            "when": "you only design for Apple platforms"
+          },
+          {
+            "slug": "jakubkrehel-skills",
+            "when": "you build for the web and want rules per craft"
+          }
+        ],
+        "checked": "2026-12-27",
+        "tokens_range": [
+          4300,
+          9700
+        ]
+      },
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-27",
+      "image": "https://design.oryks.org/assets/platform-design-skills.webp",
+      "page": "https://design.oryks.org/#item=platform-design-skills",
+      "markdown": "https://design.oryks.org/items/platform-design-skills.md"
+    },
+    {
+      "slug": "wondelai-skills",
+      "name": "Wondel.ai Skills (wondelai/skills)",
+      "url": "https://skills.wondel.ai/",
+      "repo": "https://github.com/wondelai/skills",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skills (Claude Code, Codex, Cursor and others)",
+      "maturity": "established",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 4215,
+      "install": "npx skills add wondelai/skills",
+      "use_when": "You want a design review or a decision based on a known method, such as usability heuristics.",
+      "avoid_when": "You want the full book, or one small skill that only polishes a UI.",
+      "alternatives": [
+        "jakubkrehel-skills",
+        "impeccable",
+        "laws-of-ux"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "established",
+        "github",
+        "user-link"
+      ],
+      "description": "67 skills that apply the methods of well-known books and style guides. Eleven cover design and UX, such as Refactoring UI, usability heuristics, web typography and microinteractions; the rest cover product, marketing, business and code.",
+      "caveats": "Third-party summaries, not the books, and we found no sign that the authors wrote or approved them. Install only the skills you need: 67 is a lot for one agent. The book links in the repo are Amazon affiliate links.",
+      "preferredStack": false,
+      "jobs": [
+        "motion-craft",
+        "ux-review",
+        "one-craft"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "A scored review, or edited UI code and copy",
+        "asks": [
+          "Is this checkout easy to use?",
+          "Make this dashboard look less cluttered",
+          "What should this button do while it loads?"
+        ],
+        "instead": [
+          {
+            "slug": "jakubkrehel-skills",
+            "when": "you want only interface craft"
+          },
+          {
+            "slug": "impeccable",
+            "when": "you want one design skill with commands"
+          },
+          {
+            "slug": "laws-of-ux",
+            "when": "you want to read the principles yourself"
+          }
+        ],
+        "checked": "2026-12-27",
+        "tokens_range": [
+          4900,
+          7400
+        ]
+      },
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-27",
+      "image": "https://design.oryks.org/assets/wondelai-skills.webp",
+      "page": "https://design.oryks.org/#item=wondelai-skills",
+      "markdown": "https://design.oryks.org/items/wondelai-skills.md"
     }
   ]
 }

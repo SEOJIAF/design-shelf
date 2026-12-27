@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open-source MIT; model usage is billed by your AI provider
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 2,281 (as of 2026-12-26)
+- **GitHub stars:** 2,281 (as of 2026-12-27)
 - **Website:** https://github.com/mankidev/antialgorithm
 - **Repository:** https://github.com/mankidev/antialgorithm
 - **Works on:** new work and existing work

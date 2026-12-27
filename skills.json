@@ -2,8 +2,8 @@
   "name": "The Design Shelf: every skill",
   "description": "All agent skills on the shelf, including each one inside a pack, with what it does, what it needs and how to install only that one.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-26",
-  "count": 159,
+  "updated": "2026-12-27",
+  "count": 179,
   "skills": [
     {
       "name": "Unslop",
@@ -220,6 +220,20 @@
       "install": "npx skills add remotion-dev/skills",
       "run": null,
       "card": "https://design.oryks.org/items/remotion-skills.md"
+    },
+    {
+      "name": "AutoAE",
+      "pack": null,
+      "does": "Lets your agent find a motion graphics template, fill it with your text, images or video, and return an MP4: intros, titles, logo reveals, charts.",
+      "jobs": [
+        "product-video"
+      ],
+      "needs": "Node.js 24+, an AutoAE account and credits (100 per download)",
+      "tokens": 1200,
+      "license": "Proprietary service (its command-line tool is MIT)",
+      "install": "npx skills add https://autoae.online",
+      "run": null,
+      "card": "https://design.oryks.org/items/autoae.md"
     },
     {
       "name": "animate",
@@ -2142,6 +2156,246 @@
       "install": "npx skills add addyosmani/agent-skills --skill interview-me",
       "run": null,
       "card": "https://design.oryks.org/items/addyosmani-agent-skills.md"
+    },
+    {
+      "name": "ios-design-guidelines",
+      "pack": "Platform Design Skills",
+      "does": "Apple's rules for iPhone: navigation, sheets, gestures, Dynamic Type and Dark Mode in SwiftUI or UIKit.",
+      "jobs": [
+        "apple-look"
+      ],
+      "needs": null,
+      "tokens": 9000,
+      "license": "MIT",
+      "install": "npx skills add ehmo/platform-design-skills --skill ios-design-guidelines",
+      "run": null,
+      "card": "https://design.oryks.org/items/platform-design-skills.md"
+    },
+    {
+      "name": "ipados-design-guidelines",
+      "pack": "Platform Design Skills",
+      "does": "Apple's rules for iPad: multitasking, sidebars, pointer and keyboard.",
+      "jobs": [],
+      "needs": null,
+      "tokens": 6400,
+      "license": "MIT",
+      "install": "npx skills add ehmo/platform-design-skills --skill ipados-design-guidelines",
+      "run": null,
+      "card": "https://design.oryks.org/items/platform-design-skills.md"
+    },
+    {
+      "name": "macos-design-guidelines",
+      "pack": "Platform Design Skills",
+      "does": "Apple's rules for Mac apps: menu bar, windows, toolbars and shortcuts.",
+      "jobs": [],
+      "needs": null,
+      "tokens": 9400,
+      "license": "MIT",
+      "install": "npx skills add ehmo/platform-design-skills --skill macos-design-guidelines",
+      "run": null,
+      "card": "https://design.oryks.org/items/platform-design-skills.md"
+    },
+    {
+      "name": "watchos-design-guidelines",
+      "pack": "Platform Design Skills",
+      "does": "Apple's rules for Apple Watch: glanceable screens, Digital Crown and complications.",
+      "jobs": [],
+      "needs": null,
+      "tokens": 4300,
+      "license": "MIT",
+      "install": "npx skills add ehmo/platform-design-skills --skill watchos-design-guidelines",
+      "run": null,
+      "card": "https://design.oryks.org/items/platform-design-skills.md"
+    },
+    {
+      "name": "visionos-design-guidelines",
+      "pack": "Platform Design Skills",
+      "does": "Apple's rules for Vision Pro: windows, volumes, eye and hand input.",
+      "jobs": [],
+      "needs": null,
+      "tokens": 5700,
+      "license": "MIT",
+      "install": "npx skills add ehmo/platform-design-skills --skill visionos-design-guidelines",
+      "run": null,
+      "card": "https://design.oryks.org/items/platform-design-skills.md"
+    },
+    {
+      "name": "tvos-design-guidelines",
+      "pack": "Platform Design Skills",
+      "does": "Apple's rules for Apple TV: focus, Siri Remote and viewing from the sofa.",
+      "jobs": [],
+      "needs": null,
+      "tokens": 4900,
+      "license": "MIT",
+      "install": "npx skills add ehmo/platform-design-skills --skill tvos-design-guidelines",
+      "run": null,
+      "card": "https://design.oryks.org/items/platform-design-skills.md"
+    },
+    {
+      "name": "android-design-guidelines",
+      "pack": "Platform Design Skills",
+      "does": "Material Design 3 for Android: components, navigation and dynamic color in Compose or XML.",
+      "jobs": [
+        "product-ui"
+      ],
+      "needs": null,
+      "tokens": 9700,
+      "license": "MIT",
+      "install": "npx skills add ehmo/platform-design-skills --skill android-design-guidelines",
+      "run": null,
+      "card": "https://design.oryks.org/items/platform-design-skills.md"
+    },
+    {
+      "name": "web-design-guidelines",
+      "pack": "Platform Design Skills",
+      "does": "Web rules for accessibility (WCAG 2.2), responsive layout, forms and performance.",
+      "jobs": [
+        "accessibility"
+      ],
+      "needs": null,
+      "tokens": 9700,
+      "license": "MIT",
+      "install": "npx skills add ehmo/platform-design-skills --skill web-design-guidelines",
+      "run": null,
+      "card": "https://design.oryks.org/items/platform-design-skills.md"
+    },
+    {
+      "name": "refactoring-ui",
+      "pack": "Wondel.ai design skills",
+      "does": "Fixes hierarchy, spacing, color and clutter in a web screen, after the book Refactoring UI.",
+      "jobs": [
+        "one-craft"
+      ],
+      "needs": null,
+      "tokens": 4900,
+      "license": "MIT",
+      "install": "npx skills add wondelai/skills --skill refactoring-ui",
+      "run": null,
+      "card": "https://design.oryks.org/items/wondelai-skills.md"
+    },
+    {
+      "name": "ux-heuristics",
+      "pack": "Wondel.ai design skills",
+      "does": "Audits an interface for usability and ranks the problems, after Krug and Nielsen.",
+      "jobs": [
+        "ux-review"
+      ],
+      "needs": null,
+      "tokens": 5500,
+      "license": "MIT",
+      "install": "npx skills add wondelai/skills --skill ux-heuristics",
+      "run": null,
+      "card": "https://design.oryks.org/items/wondelai-skills.md"
+    },
+    {
+      "name": "microinteractions",
+      "pack": "Wondel.ai design skills",
+      "does": "Designs how one control responds: loading, errors, undo and feedback, after Dan Saffer.",
+      "jobs": [
+        "motion-craft"
+      ],
+      "needs": null,
+      "tokens": 5600,
+      "license": "MIT",
+      "install": "npx skills add wondelai/skills --skill microinteractions",
+      "run": null,
+      "card": "https://design.oryks.org/items/wondelai-skills.md"
+    },
+    {
+      "name": "web-typography",
+      "pack": "Wondel.ai design skills",
+      "does": "Chooses and pairs web fonts, sets size and line height, and fixes font loading.",
+      "jobs": [],
+      "needs": null,
+      "tokens": 5500,
+      "license": "MIT",
+      "install": "npx skills add wondelai/skills --skill web-typography",
+      "run": null,
+      "card": "https://design.oryks.org/items/wondelai-skills.md"
+    },
+    {
+      "name": "design-everyday-things",
+      "pack": "Wondel.ai design skills",
+      "does": "Explains why a control confuses people and redesigns it, after Don Norman.",
+      "jobs": [],
+      "needs": null,
+      "tokens": 5500,
+      "license": "MIT",
+      "install": "npx skills add wondelai/skills --skill design-everyday-things",
+      "run": null,
+      "card": "https://design.oryks.org/items/wondelai-skills.md"
+    },
+    {
+      "name": "top-design",
+      "pack": "Wondel.ai design skills",
+      "does": "Designs or reviews a showpiece website with scroll animation or 3D.",
+      "jobs": [],
+      "needs": null,
+      "tokens": 7400,
+      "license": "MIT",
+      "install": "npx skills add wondelai/skills --skill top-design",
+      "run": null,
+      "card": "https://design.oryks.org/items/wondelai-skills.md"
+    },
+    {
+      "name": "ios-hig-design",
+      "pack": "Wondel.ai design skills",
+      "does": "Designs or reviews native iPhone and iPad screens.",
+      "jobs": [],
+      "needs": null,
+      "tokens": 6100,
+      "license": "MIT",
+      "install": "npx skills add wondelai/skills --skill ios-hig-design",
+      "run": null,
+      "card": "https://design.oryks.org/items/wondelai-skills.md"
+    },
+    {
+      "name": "improve-retention",
+      "pack": "Wondel.ai design skills",
+      "does": "Finds why people quit and makes onboarding or a key step easier, after BJ Fogg.",
+      "jobs": [],
+      "needs": null,
+      "tokens": 5200,
+      "license": "MIT",
+      "install": "npx skills add wondelai/skills --skill improve-retention",
+      "run": null,
+      "card": "https://design.oryks.org/items/wondelai-skills.md"
+    },
+    {
+      "name": "hooked-ux",
+      "pack": "Wondel.ai design skills",
+      "does": "Designs habit loops and notifications, and checks if they manipulate people, after Nir Eyal.",
+      "jobs": [],
+      "needs": null,
+      "tokens": 5000,
+      "license": "MIT",
+      "install": "npx skills add wondelai/skills --skill hooked-ux",
+      "run": null,
+      "card": "https://design.oryks.org/items/wondelai-skills.md"
+    },
+    {
+      "name": "lean-ux",
+      "pack": "Wondel.ai design skills",
+      "does": "Turns a design debate into a quick test with users.",
+      "jobs": [],
+      "needs": null,
+      "tokens": 5600,
+      "license": "MIT",
+      "install": "npx skills add wondelai/skills --skill lean-ux",
+      "run": null,
+      "card": "https://design.oryks.org/items/wondelai-skills.md"
+    },
+    {
+      "name": "steve-jobs-design-review",
+      "pack": "Wondel.ai design skills",
+      "does": "A blunt review of what to cut and whether it is good enough to ship.",
+      "jobs": [],
+      "needs": null,
+      "tokens": 5600,
+      "license": "MIT",
+      "install": "npx skills add wondelai/skills --skill steve-jobs-design-review",
+      "run": null,
+      "card": "https://design.oryks.org/items/wondelai-skills.md"
     }
   ]
 }

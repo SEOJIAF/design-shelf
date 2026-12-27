@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open-source MIT JavaScript experiment
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 969 (as of 2026-12-26)
+- **GitHub stars:** 969 (as of 2026-12-27)
 - **Website:** https://cloud-lab-lovis.vercel.app/
 - **Repository:** https://github.com/lovisdotio/cloud-lab
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhNirg5qY40)

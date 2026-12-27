@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** freemium: freemium — library free; HeroUI Pro from $299 perpetual, optional update renewal $99/yr
 - **License:** Apache-2.0 (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 31,485 (as of 2026-12-26)
+- **GitHub stars:** 31,485 (as of 2026-12-27)
 - **Website:** https://heroui.com/
 - **Repository:** https://github.com/heroui-inc/heroui
 - **Added:** 2026-12-24 · **Source:** Scout research

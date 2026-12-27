@@ -64,5 +64,13 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Facts:** Reference; Website (browse only); free; Reference site (proprietary); established
 - **Card:** https://design.oryks.org/items/laws-of-ux.md
 
+## 8. ux-heuristics (from Wondel.ai Skills)
+
+- **Pick when:** A scored usability audit after Krug and Nielsen
+- **What it does:** Audits an interface for usability and ranks the problems, after Krug and Nielsen.
+- **Facts:** Agent skill; free; MIT; established; about 5,500 tokens to load
+- **Install:** `npx skills add wondelai/skills --skill ux-heuristics`
+- **Card:** https://design.oryks.org/items/wondelai-skills.md (covers the whole pack)
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-26. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-27. All jobs: https://design.oryks.org/jobs.json

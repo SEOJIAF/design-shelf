@@ -55,5 +55,13 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Facts:** Reference; Reference (Apple docs and video); free; Apple Developer Documentation (proprietary); established
 - **Card:** https://design.oryks.org/items/apple-human-interface-guidelines-wwdc-2018-803.md
 
+## 7. ios-design-guidelines (from Platform Design Skills)
+
+- **Pick when:** A native iPhone app that follows Apple's guidelines
+- **What it does:** Apple's rules for iPhone: navigation, sheets, gestures, Dynamic Type and Dark Mode in SwiftUI or UIKit.
+- **Facts:** Agent skill; free; MIT; growing; about 9,000 tokens to load
+- **Install:** `npx skills add ehmo/platform-design-skills --skill ios-design-guidelines`
+- **Card:** https://design.oryks.org/items/platform-design-skills.md (covers the whole pack)
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-26. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-27. All jobs: https://design.oryks.org/jobs.json

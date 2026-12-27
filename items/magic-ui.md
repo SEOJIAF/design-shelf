@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** freemium: freemium — library free; Pro $199 one-time for an individual, non-refundable
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 24,486 (as of 2026-12-26)
+- **GitHub stars:** 24,486 (as of 2026-12-27)
 - **Website:** https://magicui.design
 - **Repository:** https://github.com/magicuidesign/magicui
 - **Added:** 2026-12-24 · **Source:** Instagram reel (reel DfaFIoNBU39)

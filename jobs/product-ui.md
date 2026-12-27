@@ -66,5 +66,13 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npx skills add addyosmani/agent-skills --skill frontend-ui-engineering`
 - **Card:** https://design.oryks.org/items/addyosmani-agent-skills.md (covers the whole pack)
 
+## 8. android-design-guidelines (from Platform Design Skills)
+
+- **Pick when:** An Android app that follows Material Design 3
+- **What it does:** Material Design 3 for Android: components, navigation and dynamic color in Compose or XML.
+- **Facts:** Agent skill; free; MIT; growing; about 9,700 tokens to load
+- **Install:** `npx skills add ehmo/platform-design-skills --skill android-design-guidelines`
+- **Card:** https://design.oryks.org/items/platform-design-skills.md (covers the whole pack)
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-26. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-27. All jobs: https://design.oryks.org/jobs.json

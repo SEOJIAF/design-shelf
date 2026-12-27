@@ -63,5 +63,13 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npx skills add ibelick/skills --skill fixing-metadata`
 - **Card:** https://design.oryks.org/items/ibelick-skills.md (covers the whole pack)
 
+## 8. refactoring-ui (from Wondel.ai Skills)
+
+- **Pick when:** Hierarchy, spacing and clutter in one pass
+- **What it does:** Fixes hierarchy, spacing, color and clutter in a web screen, after the book Refactoring UI.
+- **Facts:** Agent skill; free; MIT; established; about 4,900 tokens to load
+- **Install:** `npx skills add wondelai/skills --skill refactoring-ui`
+- **Card:** https://design.oryks.org/items/wondelai-skills.md (covers the whole pack)
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-26. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-27. All jobs: https://design.oryks.org/jobs.json

@@ -45,5 +45,13 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npm install react-aria-components`
 - **Card:** https://design.oryks.org/items/react-aria.md
 
+## 6. web-design-guidelines (from Platform Design Skills)
+
+- **Pick when:** One broad set of web rules, with WCAG 2.2
+- **What it does:** Web rules for accessibility (WCAG 2.2), responsive layout, forms and performance.
+- **Facts:** Agent skill; free; MIT; growing; about 9,700 tokens to load
+- **Install:** `npx skills add ehmo/platform-design-skills --skill web-design-guidelines`
+- **Card:** https://design.oryks.org/items/platform-design-skills.md (covers the whole pack)
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-26. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-27. All jobs: https://design.oryks.org/jobs.json

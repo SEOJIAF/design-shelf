@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open source
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 1,172 (as of 2026-12-26)
+- **GitHub stars:** 1,172 (as of 2026-12-27)
 - **Website:** https://github.com/aidenybai/cnfast
 - **Repository:** https://github.com/aidenybai/cnfast
 - **Added:** 2026-12-22 · **Source:** Instagram reel (reel DhOZQAsqw8g)

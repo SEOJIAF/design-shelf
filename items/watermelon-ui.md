@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open source
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 351 (as of 2026-12-26)
+- **GitHub stars:** 351 (as of 2026-12-27)
 - **Website:** https://ui.watermelon.sh
 - **Repository:** https://github.com/WatermelonCorp/watermelon-platform
 - **Added:** 2026-12-22 · **Source:** Instagram reel (reel DgKmsp3xCkv, Df0mrzht2q1)
