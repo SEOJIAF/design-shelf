@@ -7,14 +7,14 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 4,215 (as of 2026-12-27)
+- **GitHub stars:** 4,215 (as of 2026-12-28)
 - **Website:** https://skills.wondel.ai/
 - **Repository:** https://github.com/wondelai/skills
 - **Works on:** new work and existing work
 - **Gives you:** A scored review, or edited UI code and copy
 - **Needs:** nothing beyond the agent
 - **Context cost:** 4,900 to 7,400 tokens to load, depending on the skill you pick, plus any reference files
-- **Added:** 2026-12-27 · **Source:** User link
+- **Added:** 2026-12-27 · **Source:** Instagram reel (reel Dhb9_eLBboO)
 
 ## Install
 

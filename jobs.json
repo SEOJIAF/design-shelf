@@ -2,7 +2,7 @@
   "name": "The Design Shelf: jobs",
   "description": "Start here. Match the request to a job, then read its page: candidates in order of fit, with when to pick each.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "groups": [
     {
       "id": "look",
@@ -29,7 +29,7 @@
             "sites like this"
           ],
           "first": "Godly",
-          "candidates": 9,
+          "candidates": 10,
           "url": "https://design.oryks.org/jobs/references.md"
         },
         {
@@ -377,7 +377,7 @@
             "too generic"
           ],
           "first": "Unslop",
-          "candidates": 6,
+          "candidates": 7,
           "url": "https://design.oryks.org/jobs/unslop.md"
         },
         {

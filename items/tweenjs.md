@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 3,910 (as of 2026-12-27)
+- **GitHub stars:** 3,910 (as of 2026-12-28)
 - **Website:** https://createjs.com/tweenjs
 - **Repository:** https://github.com/CreateJS/TweenJS
 - **Added:** 2026-12-26 · **Source:** User link

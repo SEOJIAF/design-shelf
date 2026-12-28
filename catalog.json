@@ -2,8 +2,8 @@
   "name": "The Design Shelf",
   "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, fonts, design references and agent design skills, each with pricing, license, caveats and when to use it.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-27",
-  "count": 170,
+  "updated": "2026-12-28",
+  "count": 171,
   "schemaVersion": 2,
   "files": {
     "jobs": "https://design.oryks.org/jobs.json",
@@ -49,7 +49,7 @@
       "instead": "when a different entry is the better pick",
       "checked": "date these fields were checked against the skill itself"
     },
-    "stars": "GitHub stars as of 2026-12-27; null when there is no public repo",
+    "stars": "GitHub stars as of 2026-12-28; null when there is no public repo",
     "caveats": "the catch: setup traps, limits, license or pricing gotchas. Apply them in code",
     "preferredStack": "true when it fits the shelf owner's React, Tailwind and shadcn/ui stack",
     "source": "Instagram reel (reels lists the reel ids), Scout research, or User link (submitted by the owner, verified by Scout)",
@@ -8684,7 +8684,7 @@
         "permissive",
         "growing",
         "github",
-        "user-link"
+        "reel"
       ],
       "description": "Eight skills with the design rules of each platform: iPhone, iPad, Mac, Apple Watch, Vision Pro, Apple TV, Android (Material Design 3) and the web (WCAG 2.2).",
       "caveats": "Unofficial: rules distilled from Apple, Google and W3C guidelines, not written by them, so check the original when it matters. The iPhone skill does not mention Liquid Glass. The repo also holds a PDF of Apple's guidelines, which the MIT license may not cover.",
@@ -8720,9 +8720,13 @@
           9700
         ]
       },
-      "source": "User link",
-      "reels": [],
-      "reelUrls": [],
+      "source": "Instagram reel",
+      "reels": [
+        "DhatIqkO-G_"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhatIqkO-G_/"
+      ],
       "added": "2026-12-27",
       "image": "https://design.oryks.org/assets/platform-design-skills.webp",
       "page": "https://design.oryks.org/#item=platform-design-skills",
@@ -8756,7 +8760,7 @@
         "permissive",
         "established",
         "github",
-        "user-link"
+        "reel"
       ],
       "description": "67 skills that apply the methods of well-known books and style guides. Eleven cover design and UX, such as Refactoring UI, usability heuristics, web typography and microinteractions; the rest cover product, marketing, business and code.",
       "caveats": "Third-party summaries, not the books, and we found no sign that the authors wrote or approved them. Install only the skills you need: 67 is a lot for one agent. The book links in the repo are Amazon affiliate links.",
@@ -8797,13 +8801,62 @@
           7400
         ]
       },
-      "source": "User link",
-      "reels": [],
-      "reelUrls": [],
+      "source": "Instagram reel",
+      "reels": [
+        "Dhb9_eLBboO"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/Dhb9_eLBboO/"
+      ],
       "added": "2026-12-27",
       "image": "https://design.oryks.org/assets/wondelai-skills.webp",
       "page": "https://design.oryks.org/#item=wondelai-skills",
       "markdown": "https://design.oryks.org/items/wondelai-skills.md"
+    },
+    {
+      "slug": "anti-web-slop",
+      "name": "Anti Web Slop",
+      "url": "https://antiwebslop.com/en",
+      "repo": null,
+      "type": "tool",
+      "typeLabel": "Tool",
+      "framework": "Web app and MCP server",
+      "maturity": "early",
+      "pricing": "freemium — first Slop Score scan free without sign-up, then 3 a week with a free account; part of the reference library is free; full access $9/mo or $99 once; full site report $5 per domain",
+      "tier": "freemium",
+      "license": "Proprietary (the separate Editor is MIT)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": null,
+      "use_when": "Your site is already online and you want a quick outside check of what looks AI-made, with prompts your agent can apply.",
+      "avoid_when": "The page is private or behind a login, or you want a free skill that makes the changes itself.",
+      "alternatives": [
+        "unslop",
+        "refero-styles",
+        "impeccable",
+        "ui-skills"
+      ],
+      "tags": [
+        "tool",
+        "freemium",
+        "proprietary",
+        "early",
+        "user-link"
+      ],
+      "description": "Paste a public URL and get a score for how AI-made the page looks, what gives it away, and a prompt for each fix. Also has a hand-picked library of websites and sections, each with a prompt to build it.",
+      "caveats": "The MCP server and the whole library need full access, although the home page FAQ says only consulting is paid. Scores are automatic and approximate, a free scan reads one page, and scan results are stored. The sites in the library belong to their owners.",
+      "preferredStack": false,
+      "jobs": [
+        "references",
+        "unslop"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-28",
+      "image": "https://design.oryks.org/assets/anti-web-slop.webp",
+      "page": "https://design.oryks.org/#item=anti-web-slop",
+      "markdown": "https://design.oryks.org/items/anti-web-slop.md"
     }
   ]
 }

@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** freemium: freemium — library free; Ariakit Plus $237 one-time for exclusive site examples
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 8,691 (as of 2026-12-27)
+- **GitHub stars:** 8,691 (as of 2026-12-28)
 - **Website:** https://ariakit.com/
 - **Repository:** https://github.com/ariakit/ariakit
 - **Added:** 2026-12-24 · **Source:** Scout research

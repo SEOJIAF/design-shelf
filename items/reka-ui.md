@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 7,024 (as of 2026-12-27)
+- **GitHub stars:** 7,024 (as of 2026-12-28)
 - **Website:** https://reka-ui.com/
 - **Repository:** https://github.com/unovue/reka-ui
 - **Added:** 2026-12-24 · **Source:** Scout research

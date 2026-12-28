@@ -60,5 +60,13 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npx skills add mankidev/antialgorithm`
 - **Card:** https://design.oryks.org/items/antialgorithm.md
 
+## 7. Anti Web Slop
+
+- **Pick when:** The site is online and you want a free score and fix prompts first
+- **What it does:** Paste a public URL and get a score for how AI-made the page looks, what gives it away, and a prompt for each fix. Also has a hand-picked library of websites and sections, each with a prompt to build it.
+- **Skip when:** The page is private or behind a login, or you want a free skill that makes the changes itself.
+- **Facts:** Tool; Web app and MCP server; freemium; Proprietary (the separate Editor is MIT) (proprietary); early
+- **Card:** https://design.oryks.org/items/anti-web-slop.md
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-27. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-28. All jobs: https://design.oryks.org/jobs.json

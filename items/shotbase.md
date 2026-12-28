@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** paid: paid — 7-day free trial without a card, then Pro €14/mo or €87.35/yr (€7.28/mo)
 - **License:** Proprietary (closed-source app; the skills repo has no license file) (proprietary or reference only: do not copy code or assets unless its own terms allow it)
-- **GitHub stars:** 1 (as of 2026-12-27)
+- **GitHub stars:** 1 (as of 2026-12-28)
 - **Website:** https://shotbase.com/
 - **Repository:** https://github.com/Shotbase/shotbase-skills
 - **Added:** 2026-12-27 · **Source:** Instagram reel (reel Dhctaf3giQ3)

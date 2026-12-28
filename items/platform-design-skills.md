@@ -7,14 +7,14 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 722 (as of 2026-12-27)
+- **GitHub stars:** 722 (as of 2026-12-28)
 - **Website:** https://github.com/ehmo/platform-design-skills
 - **Repository:** https://github.com/ehmo/platform-design-skills
 - **Works on:** new work and existing work
 - **Gives you:** UI code or a review that follows the platform's guidelines
 - **Needs:** nothing beyond the agent
 - **Context cost:** 4,300 to 9,700 tokens to load, depending on the skill you pick, plus any reference files
-- **Added:** 2026-12-27 · **Source:** User link
+- **Added:** 2026-12-27 · **Source:** Instagram reel (reel DhatIqkO-G_)
 
 ## Install
 

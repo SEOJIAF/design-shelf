@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source SIL OFL 1.1
 - **License:** SIL OFL 1.1 (open with conditions (SIL OFL, MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first)
-- **GitHub stars:** 23 (as of 2026-12-27)
+- **GitHub stars:** 23 (as of 2026-12-28)
 - **Website:** https://fonts.google.com/specimen/Chakra+Petch
 - **Repository:** https://github.com/cadsondemak/Chakra-Petch
 - **Added:** 2026-12-25 · **Source:** Instagram reel (reel DhWE1SeOMu0)

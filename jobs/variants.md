@@ -48,4 +48,4 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Card:** https://design.oryks.org/items/ibelick-skills.md (covers the whole pack)
 
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-27. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-28. All jobs: https://design.oryks.org/jobs.json
