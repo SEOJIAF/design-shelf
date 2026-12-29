@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** freemium: freemium — free for individuals, companies of up to 3 people and non-profits; larger companies pay $25 per seat/month, or $0.01 per render with a $100/month minimum
 - **License:** Proprietary — custom source-available Remotion License; no license file in the skills repo (proprietary or reference only: do not copy code or assets unless its own terms allow it)
-- **GitHub stars:** 10,298 (as of 2026-12-28)
+- **GitHub stars:** 10,298 (as of 2026-12-29)
 - **Website:** https://www.remotion.dev/docs/agents/skills
 - **Repository:** https://github.com/remotion-dev/skills
 - **Works on:** new work and existing work

@@ -2,8 +2,8 @@
   "name": "The Design Shelf",
   "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, fonts, design references and agent design skills, each with pricing, license, caveats and when to use it.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-28",
-  "count": 171,
+  "updated": "2026-12-29",
+  "count": 173,
   "schemaVersion": 2,
   "files": {
     "jobs": "https://design.oryks.org/jobs.json",
@@ -49,7 +49,7 @@
       "instead": "when a different entry is the better pick",
       "checked": "date these fields were checked against the skill itself"
     },
-    "stars": "GitHub stars as of 2026-12-28; null when there is no public repo",
+    "stars": "GitHub stars as of 2026-12-29; null when there is no public repo",
     "caveats": "the catch: setup traps, limits, license or pricing gotchas. Apply them in code",
     "preferredStack": "true when it fits the shelf owner's React, Tailwind and shadcn/ui stack",
     "source": "Instagram reel (reels lists the reel ids), Scout research, or User link (submitted by the owner, verified by Scout)",
@@ -8857,6 +8857,111 @@
       "image": "https://design.oryks.org/assets/anti-web-slop.webp",
       "page": "https://design.oryks.org/#item=anti-web-slop",
       "markdown": "https://design.oryks.org/items/anti-web-slop.md"
+    },
+    {
+      "slug": "stashbase-cli",
+      "name": "Stashbase CLI",
+      "url": "https://stashbase.dev/",
+      "repo": "https://github.com/stashbase/cli",
+      "type": "tool",
+      "typeLabel": "Tool",
+      "framework": "CLI (macOS on Apple silicon, Linux x64, Windows through WSL2)",
+      "maturity": "early",
+      "pricing": "freemium — running agents on your own machine is free without an account; Pro $25 and Scale $35 per member a month add more cloud sandbox hours, the remote proxy and team features",
+      "tier": "freemium",
+      "license": "Apache-2.0",
+      "licenseGroup": "permissive",
+      "stars": 18,
+      "install": "curl -fsSL https://stashbase.dev/cli/install.sh | bash",
+      "use_when": "You let a coding agent work on its own and want to limit which files, sites and keys it can reach.",
+      "avoid_when": "You use an Intel Mac, or need the isolation of a full virtual machine on your own computer.",
+      "alternatives": [
+        "stashbase-skills",
+        "amoeba"
+      ],
+      "tags": [
+        "tool",
+        "freemium",
+        "permissive",
+        "early",
+        "github",
+        "user-link"
+      ],
+      "description": "Runs Claude Code, Codex and other coding agents in a sandbox, with one profile for the files, sites, keys and MCP tools they may use. The agent gets placeholders for the keys you set up in the profile. Ready-made profiles for GitHub, Stripe, Linear and more are in stashbase/agent-profiles.",
+      "caveats": "Very few users so far. The default sandbox can read every file you can, except what the profile hides, and keys exported in your shell stay visible; the Docker option is stricter. Neither is a virtual machine. Sends usage telemetry for some commands unless you turn it off. No Intel Macs; on Windows, running agents needs WSL2.",
+      "preferredStack": false,
+      "jobs": [
+        "agent-tools"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-29",
+      "image": "https://design.oryks.org/assets/stashbase-cli.webp",
+      "page": "https://design.oryks.org/#item=stashbase-cli",
+      "markdown": "https://design.oryks.org/items/stashbase-cli.md"
+    },
+    {
+      "slug": "stashbase-skills",
+      "name": "Stashbase Skills",
+      "url": "https://github.com/stashbase/skills",
+      "repo": "https://github.com/stashbase/skills",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex and others)",
+      "maturity": "early",
+      "pricing": "free — open-source MIT; needs the Stashbase CLI, which is free on your own machine",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 3,
+      "install": "npx skills add stashbase/skills",
+      "use_when": "You use the Stashbase CLI and do not want to write its access rules by hand.",
+      "avoid_when": "You do not use the Stashbase CLI, or a ready-made profile already covers the job.",
+      "alternatives": [
+        "stashbase-cli"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "early",
+        "github",
+        "user-link"
+      ],
+      "description": "Two skills for the Stashbase CLI. One writes an access profile from a plain request, such as read-only access to Stripe customers. The other checks an existing profile for outdated or overly broad rules.",
+      "caveats": "Very few users so far. Does nothing useful without the Stashbase CLI. You run the check commands yourself, and should read each profile before you use it. It reads the current Stashbase docs online on every run.",
+      "preferredStack": false,
+      "jobs": [
+        "agent-tools"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "A Stashbase profile file, or a report on an existing one",
+        "needs": "The Stashbase CLI to check and run the profiles",
+        "asks": [
+          "Give Claude read-only access to our Stripe test customers",
+          "Check whether my Stashbase profile is still correct"
+        ],
+        "instead": [
+          {
+            "slug": "stashbase-cli",
+            "when": "you have not installed the CLI yet, or a ready-made profile is enough"
+          }
+        ],
+        "checked": "2026-12-29",
+        "tokens": 4200
+      },
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2026-12-29",
+      "image": "https://design.oryks.org/assets/stashbase-skills.webp",
+      "page": "https://design.oryks.org/#item=stashbase-skills",
+      "markdown": "https://design.oryks.org/items/stashbase-skills.md"
     }
   ]
 }

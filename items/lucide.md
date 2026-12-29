@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source ISC
 - **License:** ISC (Feather-derived icons MIT) (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 26,676 (as of 2026-12-28)
+- **GitHub stars:** 26,676 (as of 2026-12-29)
 - **Website:** https://lucide.dev
 - **Repository:** https://github.com/lucide-icons/lucide
 - **Added:** 2026-12-22 · **Source:** Scout research

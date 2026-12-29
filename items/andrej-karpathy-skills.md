@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free
 - **License:** MIT (claimed in README; no license file) (no clear license: ask before shipping anything from it)
-- **GitHub stars:** 242,995 (as of 2026-12-28)
+- **GitHub stars:** 242,995 (as of 2026-12-29)
 - **Website:** https://github.com/multica-ai/andrej-karpathy-skills
 - **Repository:** https://github.com/multica-ai/andrej-karpathy-skills
 - **Works on:** new work and existing work

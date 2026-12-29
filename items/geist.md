@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source SIL OFL 1.1
 - **License:** SIL OFL 1.1 (open with conditions (SIL OFL, MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first)
-- **GitHub stars:** 3,860 (as of 2026-12-28)
+- **GitHub stars:** 3,860 (as of 2026-12-29)
 - **Website:** https://fonts.google.com/specimen/Geist
 - **Repository:** https://github.com/vercel/geist-font
 - **Added:** 2026-12-25 · **Source:** Instagram reel (reel DhWE1SeOMu0)

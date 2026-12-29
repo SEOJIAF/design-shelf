@@ -2,8 +2,8 @@
   "name": "The Design Shelf: every skill",
   "description": "All agent skills on the shelf, including each one inside a pack, with what it does, what it needs and how to install only that one.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-28",
-  "count": 179,
+  "updated": "2026-12-29",
+  "count": 180,
   "skills": [
     {
       "name": "Unslop",
@@ -234,6 +234,20 @@
       "install": "npx skills add https://autoae.online",
       "run": null,
       "card": "https://design.oryks.org/items/autoae.md"
+    },
+    {
+      "name": "Stashbase Skills",
+      "pack": null,
+      "does": "Two skills for the Stashbase CLI. One writes an access profile from a plain request, such as read-only access to Stripe customers. The other checks an existing profile for outdated or overly broad rules.",
+      "jobs": [
+        "agent-tools"
+      ],
+      "needs": "The Stashbase CLI to check and run the profiles",
+      "tokens": 4200,
+      "license": "MIT",
+      "install": "npx skills add stashbase/skills",
+      "run": null,
+      "card": "https://design.oryks.org/items/stashbase-skills.md"
     },
     {
       "name": "animate",

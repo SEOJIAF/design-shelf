@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT copy-paste components
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 11,381 (as of 2026-12-28)
+- **GitHub stars:** 11,381 (as of 2026-12-29)
 - **Website:** https://coss.com/ui
 - **Repository:** https://github.com/cosscom/ui
 - **Added:** 2026-12-24 · **Source:** Scout research

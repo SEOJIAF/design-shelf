@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 11,700 (as of 2026-12-28)
+- **GitHub stars:** 11,700 (as of 2026-12-29)
 - **Website:** https://base-ui.com
 - **Repository:** https://github.com/mui/base-ui
 - **Added:** 2026-12-22 · **Source:** Scout research

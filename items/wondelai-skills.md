@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 4,215 (as of 2026-12-28)
+- **GitHub stars:** 4,215 (as of 2026-12-29)
 - **Website:** https://skills.wondel.ai/
 - **Repository:** https://github.com/wondelai/skills
 - **Works on:** new work and existing work

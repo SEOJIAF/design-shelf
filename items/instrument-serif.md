@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source SIL OFL 1.1
 - **License:** SIL OFL 1.1 (open with conditions (SIL OFL, MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first)
-- **GitHub stars:** 388 (as of 2026-12-28)
+- **GitHub stars:** 388 (as of 2026-12-29)
 - **Website:** https://fonts.google.com/specimen/Instrument+Serif
 - **Repository:** https://github.com/Instrument/instrument-serif
 - **Added:** 2026-12-25 · **Source:** Instagram reel (reel DhWE1SeOMu0)

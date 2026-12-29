@@ -2,7 +2,7 @@
   "name": "The Design Shelf: jobs",
   "description": "Start here. Match the request to a job, then read its page: candidates in order of fit, with when to pick each.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "groups": [
     {
       "id": "look",
@@ -523,10 +523,11 @@
           "title": "Work with agents in an app or team",
           "asks": [
             "multiplayer AI editor",
-            "understand this codebase"
+            "understand this codebase",
+            "limit what the agent can access"
           ],
           "first": "Graphify",
-          "candidates": 2,
+          "candidates": 4,
           "url": "https://design.oryks.org/jobs/agent-tools.md"
         }
       ]

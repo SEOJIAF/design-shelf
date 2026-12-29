@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 343,216 (as of 2026-12-28)
+- **GitHub stars:** 343,216 (as of 2026-12-29)
 - **Website:** https://github.com/obra/superpowers
 - **Repository:** https://github.com/obra/superpowers
 - **Works on:** new work and existing work

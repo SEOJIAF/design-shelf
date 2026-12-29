@@ -1,6 +1,6 @@
 # Work with agents in an app or team
 
-For requests like: "multiplayer AI editor", "understand this codebase".
+For requests like: "multiplayer AI editor", "understand this codebase", "limit what the agent can access".
 
 Listed by fit, not popularity. Compare each "Pick when" with this case and take the closest one that passes your stack, price, license and needs. "Default" is the pick when nothing else is closer.
 
@@ -21,5 +21,24 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Facts:** Tool; macOS app; free; Proprietary (proprietary); early
 - **Card:** https://design.oryks.org/items/amoeba.md
 
+## 3. Stashbase CLI
+
+- **Pick when:** Limit which files, sites and keys an agent can reach
+- **What it does:** Runs Claude Code, Codex and other coding agents in a sandbox, with one profile for the files, sites, keys and MCP tools they may use. The agent gets placeholders for the keys you set up in the profile. Ready-made profiles for GitHub, Stripe, Linear and more are in stashbase/agent-profiles.
+- **Skip when:** You use an Intel Mac, or need the isolation of a full virtual machine on your own computer.
+- **Facts:** Tool; CLI (macOS on Apple silicon, Linux x64, Windows through WSL2); freemium; Apache-2.0; early
+- **Install:** `curl -fsSL https://stashbase.dev/cli/install.sh | bash`
+- **Card:** https://design.oryks.org/items/stashbase-cli.md
+
+## 4. Stashbase Skills
+
+- **Pick when:** You use the Stashbase CLI and want the agent to write its access rules
+- **What it does:** Two skills for the Stashbase CLI. One writes an access profile from a plain request, such as read-only access to Stripe customers. The other checks an existing profile for outdated or overly broad rules.
+- **Skip when:** You do not use the Stashbase CLI, or a ready-made profile already covers the job.
+- **Facts:** Agent skill; free; MIT; early; about 4,200 tokens to load
+- **Needs:** The Stashbase CLI to check and run the profiles
+- **Install:** `npx skills add stashbase/skills`
+- **Card:** https://design.oryks.org/items/stashbase-skills.md
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-28. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-29. All jobs: https://design.oryks.org/jobs.json
