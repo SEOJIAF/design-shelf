@@ -72,5 +72,15 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Facts:** Tool; Figma; freemium; Proprietary (commercial license; no resale) (proprietary); growing
 - **Card:** https://design.oryks.org/items/getlayers-figma-plugin.md
 
+## 9. MotionSites Cinematic Web Builder
+
+- **Pick when:** You want Claude to adapt one of 39 free cinematic designs to your business
+- **What it does:** Four Claude Code skills that build a site from a finished MotionSites design: pages that play a film as you scroll, walk-in tours of a real place, live 3D pages, and landing pages. Comes with 39 designs and their full prompts, plus links to 76 free background videos.
+- **Skip when:** You want a fully original look, or a plain, light page with little motion.
+- **Facts:** Agent skill; free; MIT, except the Web Builder skill's example prompts and media (© MotionSites: fine in your own and client sites, no resale or redistribution); growing; about 2,300 tokens to load
+- **Needs:** Your own image and video tool or clips for film-style pages; Playwright helps with the screenshot check
+- **Install:** `/plugin marketplace add Motionsites-AI/claude-skill`, then `/plugin install motionsites-web-builder@motionsites`
+- **Card:** https://design.oryks.org/items/motionsites-web-builder.md
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-29. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-31. All jobs: https://design.oryks.org/jobs.json

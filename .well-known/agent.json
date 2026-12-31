@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
   "name": "The Design Shelf",
-  "description": "Catalog of 173 checked frontend libraries, components, references and agent design skills, with candidates ranked by fit for 41 jobs, for agents choosing the right tool.",
+  "description": "Catalog of 174 checked frontend libraries, components, references and agent design skills, with candidates ranked by fit for 41 jobs, for agents choosing the right tool.",
   "url": "https://design.oryks.org/",
-  "updated": "2026-12-25",
+  "updated": "2026-12-31",
   "provider": {
     "name": "The Design Shelf",
     "url": "https://design.oryks.org/"
@@ -31,12 +31,12 @@
     "skills": {
       "url": "https://design.oryks.org/skills.json",
       "type": "application/json",
-      "description": "All 157 agent skills, including each one inside a pack"
+      "description": "All 181 agent skills, including each one inside a pack"
     },
     "catalog": {
       "url": "https://design.oryks.org/catalog.json",
       "type": "application/json",
-      "description": "All 173 entries with the fields described in its \"fields\" key"
+      "description": "All 174 entries with the fields described in its \"fields\" key"
     },
     "recommend": {
       "url": "https://design.oryks.org/recommend.json",

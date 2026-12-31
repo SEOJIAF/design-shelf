@@ -2,7 +2,7 @@
   "name": "The Design Shelf: jobs",
   "description": "Start here. Match the request to a job, then read its page: candidates in order of fit, with when to pick each.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "groups": [
     {
       "id": "look",
@@ -14,10 +14,11 @@
           "asks": [
             "design a landing page",
             "build a portfolio",
-            "make it distinctive, not a template"
+            "make it distinctive, not a template",
+            "make a cinematic scroll website"
           ],
           "first": "Taste Skill (Leonxlnx/taste-skill)",
-          "candidates": 8,
+          "candidates": 9,
           "url": "https://design.oryks.org/jobs/new-page.md"
         },
         {
@@ -89,7 +90,7 @@
             "website prompts for AI"
           ],
           "first": "uberdesigner",
-          "candidates": 8,
+          "candidates": 9,
           "url": "https://design.oryks.org/jobs/templates.md"
         }
       ]

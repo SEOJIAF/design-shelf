@@ -1,6 +1,6 @@
 # Design a new website or landing page
 
-For requests like: "design a landing page", "build a portfolio", "make it distinctive, not a template".
+For requests like: "design a landing page", "build a portfolio", "make it distinctive, not a template", "make a cinematic scroll website".
 
 Wrong job? If it is a dashboard or app screen: [Design a dashboard or app screen](https://design.oryks.org/jobs/product-ui.md). If a ready template or prompt is enough: [Start from a template, section or prompt](https://design.oryks.org/jobs/templates.md).
 
@@ -79,5 +79,15 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npx skills add LemonFace0309/charles-skills --skill charles-hero-mockups`
 - **Card:** https://design.oryks.org/items/charles-skills-charles-design-laws.md (covers the whole pack)
 
+## 9. MotionSites Cinematic Web Builder
+
+- **Pick when:** You want a cinematic scroll, walk-in or 3D site based on a finished design
+- **What it does:** Four Claude Code skills that build a site from a finished MotionSites design: pages that play a film as you scroll, walk-in tours of a real place, live 3D pages, and landing pages. Comes with 39 designs and their full prompts, plus links to 76 free background videos.
+- **Skip when:** You want a fully original look, or a plain, light page with little motion.
+- **Facts:** Agent skill; free; MIT, except the Web Builder skill's example prompts and media (© MotionSites: fine in your own and client sites, no resale or redistribution); growing; about 2,300 tokens to load
+- **Needs:** Your own image and video tool or clips for film-style pages; Playwright helps with the screenshot check
+- **Install:** `/plugin marketplace add Motionsites-AI/claude-skill`, then `/plugin install motionsites-web-builder@motionsites`
+- **Card:** https://design.oryks.org/items/motionsites-web-builder.md
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-29. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-31. All jobs: https://design.oryks.org/jobs.json

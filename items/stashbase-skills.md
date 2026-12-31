@@ -7,7 +7,7 @@
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open-source MIT; needs the Stashbase CLI, which is free on your own machine
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 3 (as of 2026-12-29)
+- **GitHub stars:** 3 (as of 2026-12-31)
 - **Website:** https://github.com/stashbase/skills
 - **Repository:** https://github.com/stashbase/skills
 - **Works on:** new work and existing work

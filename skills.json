@@ -2,8 +2,8 @@
   "name": "The Design Shelf: every skill",
   "description": "All agent skills on the shelf, including each one inside a pack, with what it does, what it needs and how to install only that one.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-29",
-  "count": 180,
+  "updated": "2026-12-31",
+  "count": 181,
   "skills": [
     {
       "name": "Unslop",
@@ -248,6 +248,21 @@
       "install": "npx skills add stashbase/skills",
       "run": null,
       "card": "https://design.oryks.org/items/stashbase-skills.md"
+    },
+    {
+      "name": "MotionSites Cinematic Web Builder",
+      "pack": null,
+      "does": "Four Claude Code skills that build a site from a finished MotionSites design: pages that play a film as you scroll, walk-in tours of a real place, live 3D pages, and landing pages. Comes with 39 designs and their full prompts, plus links to 76 free background videos.",
+      "jobs": [
+        "new-page",
+        "templates"
+      ],
+      "needs": "Your own image and video tool or clips for film-style pages; Playwright helps with the screenshot check",
+      "tokens": 2300,
+      "license": "MIT, except the Web Builder skill's example prompts and media (© MotionSites: fine in your own and client sites, no resale or redistribution)",
+      "install": "/plugin marketplace add Motionsites-AI/claude-skill\n/plugin install motionsites-web-builder@motionsites",
+      "run": null,
+      "card": "https://design.oryks.org/items/motionsites-web-builder.md"
     },
     {
       "name": "animate",

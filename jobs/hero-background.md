@@ -93,4 +93,4 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Card:** https://design.oryks.org/items/glsl-studies.md
 
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-29. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-31. All jobs: https://design.oryks.org/jobs.json

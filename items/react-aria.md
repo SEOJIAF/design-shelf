@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source Apache-2.0
 - **License:** Apache-2.0 (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 16,173 (as of 2026-12-29)
+- **GitHub stars:** 16,173 (as of 2026-12-31)
 - **Website:** https://react-aria.adobe.com/
 - **Repository:** https://github.com/adobe/react-spectrum
 - **Added:** 2026-12-24 · **Source:** Scout research

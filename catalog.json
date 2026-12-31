@@ -2,8 +2,8 @@
   "name": "The Design Shelf",
   "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, fonts, design references and agent design skills, each with pricing, license, caveats and when to use it.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-29",
-  "count": 173,
+  "updated": "2026-12-31",
+  "count": 174,
   "schemaVersion": 2,
   "files": {
     "jobs": "https://design.oryks.org/jobs.json",
@@ -49,7 +49,7 @@
       "instead": "when a different entry is the better pick",
       "checked": "date these fields were checked against the skill itself"
     },
-    "stars": "GitHub stars as of 2026-12-29; null when there is no public repo",
+    "stars": "GitHub stars as of 2026-12-31; null when there is no public repo",
     "caveats": "the catch: setup traps, limits, license or pricing gotchas. Apply them in code",
     "preferredStack": "true when it fits the shelf owner's React, Tailwind and shadcn/ui stack",
     "source": "Instagram reel (reels lists the reel ids), Scout research, or User link (submitted by the owner, verified by Scout)",
@@ -8962,6 +8962,80 @@
       "image": "https://design.oryks.org/assets/stashbase-skills.webp",
       "page": "https://design.oryks.org/#item=stashbase-skills",
       "markdown": "https://design.oryks.org/items/stashbase-skills.md"
+    },
+    {
+      "slug": "motionsites-web-builder",
+      "name": "MotionSites Cinematic Web Builder",
+      "url": "https://github.com/Motionsites-AI/claude-skill",
+      "repo": "https://github.com/Motionsites-AI/claude-skill",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Claude Code plugin (also Claude.ai zips; other agents can read the files)",
+      "maturity": "growing",
+      "pricing": "free — all 4 skills and 39 designs; the full MotionSites library is a separate paid plan",
+      "tier": "free",
+      "license": "MIT, except the Web Builder skill's example prompts and media (© MotionSites: fine in your own and client sites, no resale or redistribution)",
+      "licenseGroup": "permissive",
+      "stars": 4604,
+      "install": "/plugin marketplace add Motionsites-AI/claude-skill\n/plugin install motionsites-web-builder@motionsites",
+      "use_when": "You want a cinematic, walk-in or 3D site for a business and would rather start from a finished design than a blank page.",
+      "avoid_when": "You want a fully original look, or a plain, light page with little motion.",
+      "alternatives": [
+        "motionsites",
+        "taste-skill-leonxlnx-taste-skill",
+        "uberdesigner-skills"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "growing",
+        "github",
+        "reel"
+      ],
+      "description": "Four Claude Code skills that build a site from a finished MotionSites design: pages that play a film as you scroll, walk-in tours of a real place, live 3D pages, and landing pages. Comes with 39 designs and their full prompts, plus links to 76 free background videos.",
+      "caveats": "The Web Builder skill ends its first delivery with a MotionSites credit line and a tracking link, in the chat and not in your code; ask it not to and it stops. The example videos and images are hosted elsewhere, so save copies of any you keep. Film-style pages need your own image and video tool or your own clips; without them you get drawn or coded scenes and a list of shots to make. Each design prompt adds roughly 2,000 to 10,000 tokens. Run the two install commands one at a time.",
+      "preferredStack": false,
+      "jobs": [
+        "new-page",
+        "templates"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "A finished page, as one HTML file or inside your project",
+        "needs": "Your own image and video tool or clips for film-style pages; Playwright helps with the screenshot check",
+        "asks": [
+          "Make a cinematic scroll website for my coffee roastery",
+          "Build a walk-in website for my barbershop",
+          "Make a 3D website for my perfume"
+        ],
+        "instead": [
+          {
+            "slug": "taste-skill-leonxlnx-taste-skill",
+            "when": "you want an original design, not one based on a finished example"
+          },
+          {
+            "slug": "motionsites",
+            "when": "you only want to browse designs and copy a prompt"
+          }
+        ],
+        "checked": "2026-12-31",
+        "tokens": 2300
+      },
+      "source": "Instagram reel",
+      "reels": [
+        "DhmG51UAdhj"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/DhmG51UAdhj/"
+      ],
+      "added": "2026-12-31",
+      "image": "https://design.oryks.org/assets/motionsites-web-builder.webp",
+      "page": "https://design.oryks.org/#item=motionsites-web-builder",
+      "markdown": "https://design.oryks.org/items/motionsites-web-builder.md"
     }
   ]
 }
