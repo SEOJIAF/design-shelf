@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** freemium: freemium — library free; official store templates from $19
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 43,257 (as of 2026-12-31)
+- **GitHub stars:** 43,257 (as of 2027-01-01)
 - **Website:** https://daisyui.com/
 - **Repository:** https://github.com/saadeghi/daisyui
 - **Added:** 2026-12-24 · **Source:** Scout research

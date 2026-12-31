@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 3,713 (as of 2026-12-31)
+- **GitHub stars:** 3,713 (as of 2027-01-01)
 - **Website:** https://github.com/ibelick/skills
 - **Repository:** https://github.com/ibelick/skills
 - **Works on:** existing work

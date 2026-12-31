@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 126,593 (as of 2026-12-31)
+- **GitHub stars:** 126,593 (as of 2027-01-01)
 - **Website:** https://skills.addy.ie
 - **Repository:** https://github.com/addyosmani/agent-skills
 - **Works on:** new work and existing work

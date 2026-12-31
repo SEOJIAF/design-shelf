@@ -2,7 +2,7 @@
   "name": "The Design Shelf: jobs",
   "description": "Start here. Match the request to a job, then read its page: candidates in order of fit, with when to pick each.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "groups": [
     {
       "id": "look",
@@ -108,7 +108,7 @@
             "component kit for my app"
           ],
           "first": "shadcn/ui",
-          "candidates": 8,
+          "candidates": 9,
           "url": "https://design.oryks.org/jobs/components.md"
         },
         {
@@ -129,10 +129,12 @@
           "asks": [
             "design an admin panel",
             "build a SaaS settings page",
-            "KPI dashboard"
+            "KPI dashboard",
+            "add streaks and badges",
+            "project timeline"
           ],
           "first": "Interface Design",
-          "candidates": 8,
+          "candidates": 10,
           "url": "https://design.oryks.org/jobs/product-ui.md"
         },
         {
@@ -141,10 +143,11 @@
           "asks": [
             "add graphs",
             "dashboard charts",
-            "visualise this dataset"
+            "visualise this dataset",
+            "add a map"
           ],
           "first": "Apache ECharts",
-          "candidates": 5,
+          "candidates": 6,
           "url": "https://design.oryks.org/jobs/charts.md"
         },
         {
@@ -156,7 +159,7 @@
             "voice assistant orb"
           ],
           "first": "KokonutUI",
-          "candidates": 6,
+          "candidates": 8,
           "url": "https://design.oryks.org/jobs/ai-chat.md"
         },
         {
@@ -246,7 +249,7 @@
             "fancy buttons and cards"
           ],
           "first": "Magic UI",
-          "candidates": 17,
+          "candidates": 19,
           "url": "https://design.oryks.org/jobs/animated-components.md"
         },
         {
@@ -258,7 +261,7 @@
             "handwriting effect"
           ],
           "first": "NumberFlow",
-          "candidates": 6,
+          "candidates": 7,
           "url": "https://design.oryks.org/jobs/text-numbers.md"
         },
         {

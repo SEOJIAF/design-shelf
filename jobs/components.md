@@ -76,5 +76,14 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Facts:** UI library; TypeScript; free; MIT; early
 - **Card:** https://design.oryks.org/items/looseleaf.md
 
+## 9. Kibo UI
+
+- **Pick when:** You have shadcn/ui and need the larger pieces it leaves out
+- **What it does:** Bigger components that shadcn/ui leaves out: Gantt charts, roadmaps, kanban boards, calendars, a text editor, a color picker and file drop zones.
+- **Skip when:** You need a library that is actively maintained, or you do not use shadcn/ui.
+- **Facts:** UI library; React 18+, Tailwind CSS, shadcn/ui; free; MIT; early
+- **Install:** `npx kibo-ui add gantt`
+- **Card:** https://design.oryks.org/items/kibo-ui.md
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-31. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json

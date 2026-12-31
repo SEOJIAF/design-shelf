@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source Apache-2.0 MCP server
 - **License:** Apache-2.0 (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 41,308 (as of 2026-12-31)
+- **GitHub stars:** 41,308 (as of 2027-01-01)
 - **Website:** https://github.com/microsoft/playwright-mcp
 - **Repository:** https://github.com/microsoft/playwright-mcp
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DerxrOmTkCt)

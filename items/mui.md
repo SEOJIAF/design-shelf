@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** freemium: freemium — core free; MUI X Pro $299, Premium $599 per developer per year
 - **License:** MIT (core); MUI X advanced is commercial (open core or partly restricted: check which parts are commercial)
-- **GitHub stars:** 99,567 (as of 2026-12-31)
+- **GitHub stars:** 99,567 (as of 2027-01-01)
 - **Website:** https://mui.com/material-ui/
 - **Repository:** https://github.com/mui/material-ui
 - **Added:** 2026-12-24 · **Source:** Scout research

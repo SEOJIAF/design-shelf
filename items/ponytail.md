@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 219,204 (as of 2026-12-31)
+- **GitHub stars:** 219,204 (as of 2027-01-01)
 - **Website:** https://ponytail.dev
 - **Repository:** https://github.com/DietrichGebert/ponytail
 - **Works on:** existing work

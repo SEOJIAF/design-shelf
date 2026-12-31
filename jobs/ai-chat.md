@@ -52,5 +52,23 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Facts:** UI library; React; freemium; MIT (free core); Commercial license (Pro) (open-core); early
 - **Card:** https://design.oryks.org/items/boardui.md
 
+## 7. assistant-ui
+
+- **Pick when:** You want a complete chat with streaming, threads and tool calls on your own backend
+- **What it does:** React library for AI chat. Handles streaming replies, threads, tool calls and approvals, with ready-made or unstyled components, and works with the AI SDK, LangGraph and other backends.
+- **Skip when:** You only need a few chat visuals.
+- **Facts:** UI library; React, Tailwind CSS, shadcn/ui; free; MIT; established
+- **Install:** `npx assistant-ui@latest init`
+- **Card:** https://design.oryks.org/items/assistant-ui.md
+
+## 8. ElevenLabs UI
+
+- **Pick when:** Voice agents, waveforms and audio players
+- **What it does:** React components for voice and audio apps: orbs, live waveforms, audio players, voice buttons and conversation views. Built on shadcn/ui.
+- **Skip when:** Your chat is text only, or you do not use React.
+- **Facts:** UI library; React (Next.js), Tailwind CSS, shadcn/ui; free; MIT; growing
+- **Install:** `npx @elevenlabs/cli@latest components add orb`
+- **Card:** https://design.oryks.org/items/elevenlabs-ui.md
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-31. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json

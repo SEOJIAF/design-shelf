@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — all 4 skills and 39 designs; the full MotionSites library is a separate paid plan
 - **License:** MIT, except the Web Builder skill's example prompts and media (© MotionSites: fine in your own and client sites, no resale or redistribution) (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 4,604 (as of 2026-12-31)
+- **GitHub stars:** 4,604 (as of 2027-01-01)
 - **Website:** https://github.com/Motionsites-AI/claude-skill
 - **Repository:** https://github.com/Motionsites-AI/claude-skill
 - **Works on:** new work and existing work

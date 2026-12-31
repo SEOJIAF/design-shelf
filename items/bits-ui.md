@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 3,724 (as of 2026-12-31)
+- **GitHub stars:** 3,724 (as of 2027-01-01)
 - **Website:** https://bits-ui.com/
 - **Repository:** https://github.com/huntabyte/bits-ui
 - **Added:** 2026-12-24 · **Source:** Scout research

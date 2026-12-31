@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — MIT-licensed registry delivering 38 copy-paste files + AI agent skill (llms.txt)
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 7,557 (as of 2026-12-31)
+- **GitHub stars:** 7,557 (as of 2027-01-01)
 - **Website:** https://liquidglass.onemorethink.dev/
 - **Repository:** https://github.com/bilalgursen/liquid-glass
 - **Added:** 2026-12-21 · **Source:** Instagram reel (reel DhK69Q-gd1P, DhNirg5qY40)

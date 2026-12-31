@@ -144,5 +144,22 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Facts:** UI library; React; free; No LICENSE file; package.json says ISC with "private": true (unclear); early
 - **Card:** https://design.oryks.org/items/dqnamo-lab.md
 
+## 18. Fancy Components
+
+- **Pick when:** Playful pieces such as falling objects and image trails
+- **What it does:** Playful animated React components: falling objects with real physics, image trails, text effects and marquees that follow a curve.
+- **Skip when:** You need everyday components such as forms and menus, or a calm business app.
+- **Facts:** UI library; React, TypeScript, Tailwind CSS, Motion; free; MIT; growing
+- **Install:** `npx shadcn@latest add @fancy/<component-name>`
+- **Card:** https://design.oryks.org/items/fancy-components.md
+
+## 19. Osmo
+
+- **Pick when:** Webflow or plain HTML, and you will pay for a membership
+- **What it does:** Members-only vault of about 245 website effects and interactions for Webflow or plain HTML, CSS and JavaScript: scroll animations, page transitions, sliders, menus and text effects. Also includes icons, easings and a page transition course.
+- **Skip when:** You work in React, want open-source code, or need only one or two effects.
+- **Facts:** UI library; Webflow, HTML/CSS/JavaScript; paid; Proprietary (use in your own and client projects during membership; no redistribution or resale) (proprietary); growing
+- **Card:** https://design.oryks.org/items/osmo.md
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-31. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json

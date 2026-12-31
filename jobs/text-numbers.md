@@ -55,5 +55,14 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npm i ola`
 - **Card:** https://design.oryks.org/items/ola.md
 
+## 7. Fancy Components
+
+- **Pick when:** Playful text effects for a portfolio or campaign
+- **What it does:** Playful animated React components: falling objects with real physics, image trails, text effects and marquees that follow a curve.
+- **Skip when:** You need everyday components such as forms and menus, or a calm business app.
+- **Facts:** UI library; React, TypeScript, Tailwind CSS, Motion; free; MIT; growing
+- **Install:** `npx shadcn@latest add @fancy/<component-name>`
+- **Card:** https://design.oryks.org/items/fancy-components.md
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-31. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json

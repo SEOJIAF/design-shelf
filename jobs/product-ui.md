@@ -1,6 +1,6 @@
 # Design a dashboard or app screen
 
-For requests like: "design an admin panel", "build a SaaS settings page", "KPI dashboard".
+For requests like: "design an admin panel", "build a SaaS settings page", "KPI dashboard", "add streaks and badges", "project timeline".
 
 Wrong job? If you only need the charts: [Show data in charts](https://design.oryks.org/jobs/charts.md). If it exists and confuses people: [Review a design or flow](https://design.oryks.org/jobs/ux-review.md).
 
@@ -74,5 +74,23 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npx skills add ehmo/platform-design-skills --skill android-design-guidelines`
 - **Card:** https://design.oryks.org/items/platform-design-skills.md (covers the whole pack)
 
+## 9. Trophy UI
+
+- **Pick when:** The screen shows streaks, badges or a leaderboard
+- **What it does:** Streaks, badges, milestones, points and leaderboards as React components. You copy the code into your app with the shadcn command.
+- **Skip when:** You want the tracking logic included for free, or your product has no reason to reward daily use.
+- **Facts:** UI library; React 18+, Tailwind CSS v4, shadcn/ui; free; MIT; early
+- **Install:** `npx shadcn@latest add https://ui.trophy.so/streak-badge`
+- **Card:** https://design.oryks.org/items/trophy-ui.md
+
+## 10. Kibo UI
+
+- **Pick when:** You need a Gantt chart, roadmap or kanban board on shadcn/ui
+- **What it does:** Bigger components that shadcn/ui leaves out: Gantt charts, roadmaps, kanban boards, calendars, a text editor, a color picker and file drop zones.
+- **Skip when:** You need a library that is actively maintained, or you do not use shadcn/ui.
+- **Facts:** UI library; React 18+, Tailwind CSS, shadcn/ui; free; MIT; early
+- **Install:** `npx kibo-ui add gantt`
+- **Card:** https://design.oryks.org/items/kibo-ui.md
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-31. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json

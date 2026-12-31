@@ -1,6 +1,6 @@
 # Show data in charts
 
-For requests like: "add graphs", "dashboard charts", "visualise this dataset".
+For requests like: "add graphs", "dashboard charts", "visualise this dataset", "add a map".
 
 Wrong job? If you want nodes and arrows: [Make a diagram or node editor](https://design.oryks.org/jobs/diagrams.md).
 
@@ -50,5 +50,14 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npm i @number-flow/react`
 - **Card:** https://design.oryks.org/items/numberflow.md
 
+## 6. mapcn
+
+- **Pick when:** The data belongs on a map: places, routes or regions
+- **What it does:** Map components for React with markers, popups, routes and controls, built on MapLibre and styled to match shadcn/ui. Also has a skill that teaches coding agents to use it (npx skills add AnmolSaini16/mapcn).
+- **Skip when:** You do not use React and Tailwind, or you need Google Maps data such as Street View.
+- **Facts:** UI library; React, Tailwind CSS, shadcn/ui; free; MIT; growing
+- **Install:** `npx shadcn@latest add @mapcn/map`
+- **Card:** https://design.oryks.org/items/mapcn.md
+
 ---
-Read the card of your pick before you recommend it: it has the caveats. Checked 2026-12-31. All jobs: https://design.oryks.org/jobs.json
+Read the card of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json

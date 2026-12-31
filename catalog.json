@@ -2,8 +2,8 @@
   "name": "The Design Shelf",
   "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, fonts, design references and agent design skills, each with pricing, license, caveats and when to use it.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2026-12-31",
-  "count": 174,
+  "updated": "2027-01-01",
+  "count": 181,
   "schemaVersion": 2,
   "files": {
     "jobs": "https://design.oryks.org/jobs.json",
@@ -49,7 +49,7 @@
       "instead": "when a different entry is the better pick",
       "checked": "date these fields were checked against the skill itself"
     },
-    "stars": "GitHub stars as of 2026-12-31; null when there is no public repo",
+    "stars": "GitHub stars as of 2027-01-01; null when there is no public repo",
     "caveats": "the catch: setup traps, limits, license or pricing gotchas. Apply them in code",
     "preferredStack": "true when it fits the shelf owner's React, Tailwind and shadcn/ui stack",
     "source": "Instagram reel (reels lists the reel ids), Scout research, or User link (submitted by the owner, verified by Scout)",
@@ -9036,6 +9036,341 @@
       "image": "https://design.oryks.org/assets/motionsites-web-builder.webp",
       "page": "https://design.oryks.org/#item=motionsites-web-builder",
       "markdown": "https://design.oryks.org/items/motionsites-web-builder.md"
+    },
+    {
+      "slug": "mapcn",
+      "name": "mapcn",
+      "url": "https://mapcn.dev",
+      "repo": "https://github.com/AnmolSaini16/mapcn",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "React, Tailwind CSS, shadcn/ui",
+      "maturity": "growing",
+      "pricing": "free — open-source MIT; the default CARTO map tiles are free up to 1 million requests a month for commercial use (5 million non-commercial), then from $500 a month",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 12514,
+      "install": "npx shadcn@latest add @mapcn/map",
+      "use_when": "You need a good-looking map in a React app, such as store locations, delivery routes or data by region.",
+      "avoid_when": "You do not use React and Tailwind, or you need Google Maps data such as Street View.",
+      "alternatives": [
+        "apache-echarts",
+        "bklit-ui"
+      ],
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "growing",
+        "github",
+        "reel"
+      ],
+      "description": "Map components for React with markers, popups, routes and controls, built on MapLibre and styled to match shadcn/ui. Also has a skill that teaches coding agents to use it (npx skills add AnmolSaini16/mapcn).",
+      "caveats": "The default map tiles come from CARTO, not mapcn. Before launch, get a free CARTO key and keep the CARTO and OpenStreetMap credit visible, or switch to another MapLibre-compatible provider.",
+      "preferredStack": false,
+      "jobs": [
+        "charts"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "Dhj-FMqt7mA"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/Dhj-FMqt7mA/"
+      ],
+      "added": "2027-01-01",
+      "image": "https://design.oryks.org/assets/mapcn.webp",
+      "page": "https://design.oryks.org/#item=mapcn",
+      "markdown": "https://design.oryks.org/items/mapcn.md"
+    },
+    {
+      "slug": "trophy-ui",
+      "name": "Trophy UI",
+      "url": "https://ui.trophy.so",
+      "repo": "https://github.com/trophyso/ui",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "React 18+, Tailwind CSS v4, shadcn/ui",
+      "maturity": "early",
+      "pricing": "free — open-source MIT components; the optional Trophy backend has no free plan and is priced at a demo",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 172,
+      "install": "npx shadcn@latest add https://ui.trophy.so/streak-badge",
+      "use_when": "Your app rewards habits or progress, such as fitness, learning or language apps.",
+      "avoid_when": "You want the tracking logic included for free, or your product has no reason to reward daily use.",
+      "alternatives": [
+        "shadcn-ui",
+        "kibo-ui"
+      ],
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "early",
+        "github",
+        "reel"
+      ],
+      "description": "Streaks, badges, milestones, points and leaderboards as React components. You copy the code into your app with the shadcn command.",
+      "caveats": "Small and young project. It only draws the interface: counting streaks and points is up to you, unless you pay for the Trophy backend.",
+      "preferredStack": false,
+      "jobs": [
+        "product-ui"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "Dhj-FMqt7mA"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/Dhj-FMqt7mA/"
+      ],
+      "added": "2027-01-01",
+      "image": "https://design.oryks.org/assets/trophy-ui.webp",
+      "page": "https://design.oryks.org/#item=trophy-ui",
+      "markdown": "https://design.oryks.org/items/trophy-ui.md"
+    },
+    {
+      "slug": "elevenlabs-ui",
+      "name": "ElevenLabs UI",
+      "url": "https://ui.elevenlabs.io",
+      "repo": "https://github.com/elevenlabs/ui",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "React (Next.js), Tailwind CSS, shadcn/ui",
+      "maturity": "growing",
+      "pricing": "free — open-source MIT components; the ElevenLabs voice API is separate: $0 tier without commercial use, commercial use from $6 a month",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 2529,
+      "install": "npx @elevenlabs/cli@latest components add orb",
+      "use_when": "You are building a voice agent, a transcription tool or an audio player.",
+      "avoid_when": "Your chat is text only, or you do not use React.",
+      "alternatives": [
+        "orb-ui-exprmntl-unrelated-voice-orb-library",
+        "orbui",
+        "assistant-ui"
+      ],
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "growing",
+        "github",
+        "reel"
+      ],
+      "description": "React components for voice and audio apps: orbs, live waveforms, audio players, voice buttons and conversation views. Built on shadcn/ui.",
+      "caveats": "The setup guide assumes Next.js. Components that listen or talk need an ElevenLabs account, and its free tier does not allow commercial use.",
+      "preferredStack": false,
+      "jobs": [
+        "ai-chat"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "Dhj-FMqt7mA"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/Dhj-FMqt7mA/"
+      ],
+      "added": "2027-01-01",
+      "image": "https://design.oryks.org/assets/elevenlabs-ui.webp",
+      "page": "https://design.oryks.org/#item=elevenlabs-ui",
+      "markdown": "https://design.oryks.org/items/elevenlabs-ui.md"
+    },
+    {
+      "slug": "assistant-ui",
+      "name": "assistant-ui",
+      "url": "https://www.assistant-ui.com",
+      "repo": "https://github.com/assistant-ui/assistant-ui",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "React, Tailwind CSS, shadcn/ui",
+      "maturity": "established",
+      "pricing": "free — open-source MIT library; optional hosted chat history is free to 200 monthly users, then Pro at $50 a month",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 13858,
+      "install": "npx assistant-ui@latest init",
+      "use_when": "You want a complete ChatGPT-style chat in your own React app.",
+      "avoid_when": "You only need a few chat visuals.",
+      "alternatives": [
+        "kokonutui",
+        "affectui",
+        "elevenlabs-ui"
+      ],
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "established",
+        "github",
+        "reel"
+      ],
+      "description": "React library for AI chat. Handles streaming replies, threads, tool calls and approvals, with ready-made or unstyled components, and works with the AI SDK, LangGraph and other backends.",
+      "caveats": "You bring and pay for your own AI model and backend. More to learn than a set of copy-paste chat bubbles.",
+      "preferredStack": false,
+      "jobs": [
+        "ai-chat"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "Dhj-FMqt7mA"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/Dhj-FMqt7mA/"
+      ],
+      "added": "2027-01-01",
+      "image": "https://design.oryks.org/assets/assistant-ui.webp",
+      "page": "https://design.oryks.org/#item=assistant-ui",
+      "markdown": "https://design.oryks.org/items/assistant-ui.md"
+    },
+    {
+      "slug": "kibo-ui",
+      "name": "Kibo UI",
+      "url": "https://www.kibo-ui.com",
+      "repo": "https://github.com/shadcnblocks/kibo",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "React 18+, Tailwind CSS, shadcn/ui",
+      "maturity": "early",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 4024,
+      "install": "npx kibo-ui add gantt",
+      "use_when": "You use shadcn/ui and need a project timeline, a kanban board or another large component.",
+      "avoid_when": "You need a library that is actively maintained, or you do not use shadcn/ui.",
+      "alternatives": [
+        "shadcn-ui",
+        "coss-ui",
+        "tanstack-table"
+      ],
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "early",
+        "github",
+        "reel"
+      ],
+      "description": "Bigger components that shadcn/ui leaves out: Gantt charts, roadmaps, kanban boards, calendars, a text editor, a color picker and file drop zones.",
+      "caveats": "No commits since May 4, 2026, so check that a component works with your versions before you rely on it. Needs shadcn/ui set up with CSS variables.",
+      "preferredStack": false,
+      "jobs": [
+        "components",
+        "product-ui"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "Dhj-FMqt7mA"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/Dhj-FMqt7mA/"
+      ],
+      "added": "2027-01-01",
+      "image": "https://design.oryks.org/assets/kibo-ui.webp",
+      "page": "https://design.oryks.org/#item=kibo-ui",
+      "markdown": "https://design.oryks.org/items/kibo-ui.md"
+    },
+    {
+      "slug": "fancy-components",
+      "name": "Fancy Components",
+      "url": "https://fancycomponents.dev",
+      "repo": "https://github.com/danielpetho/fancy",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "React, TypeScript, Tailwind CSS, Motion",
+      "maturity": "growing",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 3404,
+      "install": "npx shadcn@latest add @fancy/<component-name>",
+      "use_when": "A portfolio, launch page or campaign should feel playful.",
+      "avoid_when": "You need everyday components such as forms and menus, or a calm business app.",
+      "alternatives": [
+        "react-bits",
+        "magic-ui",
+        "beui"
+      ],
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "growing",
+        "github",
+        "reel"
+      ],
+      "description": "Playful animated React components: falling objects with real physics, image trails, text effects and marquees that follow a curve.",
+      "caveats": "Some pieces need extra packages, and you may have to run npm install yourself after adding one. Easy to overdo on a serious product.",
+      "preferredStack": false,
+      "jobs": [
+        "animated-components",
+        "text-numbers"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "Dhj-FMqt7mA"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/Dhj-FMqt7mA/"
+      ],
+      "added": "2027-01-01",
+      "image": "https://design.oryks.org/assets/fancy-components.webp",
+      "page": "https://design.oryks.org/#item=fancy-components",
+      "markdown": "https://design.oryks.org/items/fancy-components.md"
+    },
+    {
+      "slug": "osmo",
+      "name": "Osmo",
+      "url": "https://www.osmo.supply",
+      "repo": null,
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "Webflow, HTML/CSS/JavaScript",
+      "maturity": "growing",
+      "pricing": "paid — €25 a month billed quarterly, or €20 a month billed annually; teams from €16 per person billed annually; small free demo",
+      "tier": "paid",
+      "license": "Proprietary (use in your own and client projects during membership; no redistribution or resale)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": null,
+      "use_when": "You build animated marketing sites in Webflow or plain HTML and will pay for polished effects.",
+      "avoid_when": "You work in React, want open-source code, or need only one or two effects.",
+      "alternatives": [
+        "gsap",
+        "hover-dev",
+        "react-bits"
+      ],
+      "tags": [
+        "ui-library",
+        "paid",
+        "proprietary",
+        "growing",
+        "reel"
+      ],
+      "description": "Members-only vault of about 245 website effects and interactions for Webflow or plain HTML, CSS and JavaScript: scroll animations, page transitions, sliders, menus and text effects. Also includes icons, easings and a page transition course.",
+      "caveats": "The vault is locked without a membership. You may not redistribute, resell or stockpile the code, or use it in a competing product. The lifetime plan was removed in July 2026. Not React: using it in React or Framer means rewriting it.",
+      "preferredStack": false,
+      "jobs": [
+        "animated-components"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "Dg0mIEvtMoC"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/Dg0mIEvtMoC/"
+      ],
+      "added": "2027-01-01",
+      "image": "https://design.oryks.org/assets/osmo.webp",
+      "page": "https://design.oryks.org/#item=osmo",
+      "markdown": "https://design.oryks.org/items/osmo.md"
     }
   ]
 }

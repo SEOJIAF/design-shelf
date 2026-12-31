@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 9,190 (as of 2026-12-31)
+- **GitHub stars:** 9,190 (as of 2027-01-01)
 - **Website:** https://two.js.org/
 - **Repository:** https://github.com/jonobr1/two.js
 - **Added:** 2026-12-26 · **Source:** User link

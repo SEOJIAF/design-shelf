@@ -7,7 +7,7 @@
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source GPL desktop app
 - **License:** GPL-3.0 (Blender as a whole) (open with conditions (SIL OFL, MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first)
-- **GitHub stars:** 24,389 (as of 2026-12-31)
+- **GitHub stars:** 24,389 (as of 2027-01-01)
 - **Website:** https://www.blender.org/
 - **Repository:** https://github.com/blender/blender
 - **Added:** 2026-12-26 · **Source:** User link

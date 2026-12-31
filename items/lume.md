@@ -7,7 +7,7 @@
 - **Maturity:** experimental (days old, no releases or license yet; study it, do not depend on it)
 - **Pricing:** free: free — open-source MIT
 - **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
-- **GitHub stars:** 1,976 (as of 2026-12-31)
+- **GitHub stars:** 1,976 (as of 2027-01-01)
 - **Website:** https://lume.io/
 - **Repository:** https://github.com/lume/lume
 - **Added:** 2026-12-26 · **Source:** User link
