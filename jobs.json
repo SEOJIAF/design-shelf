@@ -108,7 +108,7 @@
             "component kit for my app"
           ],
           "first": "shadcn/ui",
-          "candidates": 9,
+          "candidates": 10,
           "url": "https://design.oryks.org/jobs/components.md"
         },
         {
@@ -159,7 +159,7 @@
             "voice assistant orb"
           ],
           "first": "KokonutUI",
-          "candidates": 8,
+          "candidates": 9,
           "url": "https://design.oryks.org/jobs/ai-chat.md"
         },
         {
@@ -171,7 +171,7 @@
             "cn helper"
           ],
           "first": "Lucide",
-          "candidates": 8,
+          "candidates": 10,
           "url": "https://design.oryks.org/jobs/small-parts.md"
         },
         {
@@ -249,7 +249,7 @@
             "fancy buttons and cards"
           ],
           "first": "Magic UI",
-          "candidates": 19,
+          "candidates": 21,
           "url": "https://design.oryks.org/jobs/animated-components.md"
         },
         {

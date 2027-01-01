@@ -161,5 +161,23 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Facts:** UI library; Webflow, HTML/CSS/JavaScript; paid; Proprietary (use in your own and client projects during membership; no redistribution or resale) (proprietary); growing
 - **Card:** https://design.oryks.org/items/osmo.md
 
+## 20. Aceternity UI
+
+- **Pick when:** Striking landing page effects, if a closed license is fine
+- **What it does:** Animated React components for landing pages: 3D cards, beams, spotlights, globes, parallax and text effects. The paid plan adds 200+ blocks and components, 15+ templates and full landing pages.
+- **Skip when:** You need open-source code, plain app components, or you sell themes and templates.
+- **Facts:** UI library; React, Next.js, Tailwind CSS, Motion; freemium; Proprietary (free and paid items: unlimited own and client projects; no redistribution, resale or templates for sale) (proprietary); established
+- **Install:** `npx shadcn@latest add @aceternity/3d-card`
+- **Card:** https://design.oryks.org/items/aceternity-ui.md
+
+## 21. Rare UI
+
+- **Pick when:** A few unusual details, and you can show a credit link
+- **What it does:** More than 36 animated React components, such as a fluid orb, falling letters, a folder and a code input. Each is one file, and all respect the reduced-motion setting.
+- **Skip when:** You cannot show a credit link, for example in client work, or you are building a component library.
+- **Facts:** UI library; React, Tailwind CSS, Motion, shadcn/ui; free; MIT + Commons Clause + required credit link (source-available, not OSI open source) (conditions); growing
+- **Install:** `npx shadcn@latest add swamimalode07/rare-ui/fluid-orb`
+- **Card:** https://design.oryks.org/items/rare-ui.md
+
 ---
 Read the card of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json

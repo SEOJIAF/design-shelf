@@ -85,5 +85,14 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npx kibo-ui add gantt`
 - **Card:** https://design.oryks.org/items/kibo-ui.md
 
+## 10. 21st.dev
+
+- **Pick when:** You want to compare many community versions of one component
+- **What it does:** Large marketplace of community React components, sections, themes and icons, searchable from the site or by your coding agent. It also saves examples you like, so the agent can follow your taste.
+- **Skip when:** You want one consistent library with a single license.
+- **Facts:** UI library; React, Tailwind CSS, shadcn/ui; MCP and CLI; freemium; Proprietary marketplace (each component belongs to its author; the MCP server is ISC) (proprietary); growing
+- **Install:** `npx -y @21st-dev/cli@latest setup`
+- **Card:** https://design.oryks.org/items/21st-dev.md
+
 ---
 Read the card of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json

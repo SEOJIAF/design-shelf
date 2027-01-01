@@ -3,7 +3,7 @@
   "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, fonts, design references and agent design skills, each with pricing, license, caveats and when to use it.",
   "siteUrl": "https://design.oryks.org",
   "updated": "2027-01-01",
-  "count": 181,
+  "count": 187,
   "schemaVersion": 2,
   "files": {
     "jobs": "https://design.oryks.org/jobs.json",
@@ -9371,6 +9371,267 @@
       "image": "https://design.oryks.org/assets/osmo.webp",
       "page": "https://design.oryks.org/#item=osmo",
       "markdown": "https://design.oryks.org/items/osmo.md"
+    },
+    {
+      "slug": "cmdk",
+      "name": "cmdk",
+      "url": "https://cmdk.paco.me",
+      "repo": "https://github.com/dip/cmdk",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "React 18+",
+      "maturity": "established",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 13623,
+      "install": "npm i cmdk",
+      "use_when": "Your React app needs a ⌘K menu or a searchable list that works from the keyboard.",
+      "avoid_when": "You want it ready-styled (use the shadcn/ui Command component) or you do not use React.",
+      "alternatives": [
+        "shadcn-ui",
+        "base-ui",
+        "ariakit"
+      ],
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "established",
+        "github",
+        "user-link"
+      ],
+      "description": "Unstyled command menu for React, the kind that opens with ⌘K. It filters and sorts the items as you type, and also works as a searchable dropdown. The shadcn/ui Command component is built on it.",
+      "caveats": "You write all the styling. The last release, 1.1.1, is from March 2025, and the website now redirects to GitHub.",
+      "preferredStack": false,
+      "jobs": [
+        "small-parts"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2027-01-01",
+      "image": "https://design.oryks.org/assets/cmdk.webp",
+      "page": "https://design.oryks.org/#item=cmdk",
+      "markdown": "https://design.oryks.org/items/cmdk.md"
+    },
+    {
+      "slug": "vaul",
+      "name": "Vaul",
+      "url": "https://vaul.emilkowal.ski",
+      "repo": "https://github.com/emilkowalski/vaul",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "React",
+      "maturity": "early",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 8908,
+      "install": "npm i vaul",
+      "use_when": "You already use Vaul, or you want a small swipeable drawer and accept that bugs may stay unfixed.",
+      "avoid_when": "You are starting a new project that needs long-term support.",
+      "alternatives": [
+        "base-ui",
+        "shadcn-ui"
+      ],
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "early",
+        "github",
+        "user-link"
+      ],
+      "description": "Unstyled drawer for React that follows your finger, snaps to set heights and closes with a swipe. Made by Emil Kowalski, who also made Sonner.",
+      "caveats": "No longer maintained: the author says so in the README. The last release, 1.1.2, is from December 2024. For a new project, the Base UI Drawer has swipe gestures and snap points and is actively developed.",
+      "preferredStack": false,
+      "jobs": [
+        "small-parts"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2027-01-01",
+      "image": "https://design.oryks.org/assets/vaul.webp",
+      "page": "https://design.oryks.org/#item=vaul",
+      "markdown": "https://design.oryks.org/items/vaul.md"
+    },
+    {
+      "slug": "beautiful-ui",
+      "name": "Beautiful UI",
+      "url": "https://www.beautifului.dev",
+      "repo": null,
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "React, Tailwind CSS",
+      "maturity": "early",
+      "pricing": "free — MIT, copy the code from the site",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": null,
+      "install": null,
+      "use_when": "You are designing an agent or AI chat and want polished parts for approvals, progress and results.",
+      "avoid_when": "You want a package with updates, or the chat logic included (see assistant-ui).",
+      "alternatives": [
+        "affectui",
+        "assistant-ui",
+        "kokonutui"
+      ],
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "early",
+        "user-link"
+      ],
+      "description": "React components for AI products: thinking steps, streaming answers, approval cards, task lists, tool calls, prompt bars and agent plans. Made by Shane Levine at the design studio Turbo.",
+      "caveats": "There is no official GitHub repository or install command, so you copy each component by hand. The shadcn registry on GitHub (ansh/beautiful-ui-registry) is unofficial and covers only some components.",
+      "preferredStack": false,
+      "jobs": [
+        "ai-chat"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2027-01-01",
+      "image": "https://design.oryks.org/assets/beautiful-ui.webp",
+      "page": "https://design.oryks.org/#item=beautiful-ui",
+      "markdown": "https://design.oryks.org/items/beautiful-ui.md"
+    },
+    {
+      "slug": "rare-ui",
+      "name": "Rare UI",
+      "url": "https://www.rareui.com",
+      "repo": "https://github.com/swamimalode07/rare-ui",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "React, Tailwind CSS, Motion, shadcn/ui",
+      "maturity": "growing",
+      "pricing": "free — personal and commercial use, with a visible credit link to rareui.com",
+      "tier": "free",
+      "license": "MIT + Commons Clause + required credit link (source-available, not OSI open source)",
+      "licenseGroup": "conditions",
+      "stars": 2812,
+      "install": "npx shadcn@latest add swamimalode07/rare-ui/fluid-orb",
+      "use_when": "You want a few unusual animated details and can credit the library in your project.",
+      "avoid_when": "You cannot show a credit link, for example in client work, or you are building a component library.",
+      "alternatives": [
+        "magic-ui",
+        "fancy-components",
+        "skiper-ui"
+      ],
+      "tags": [
+        "ui-library",
+        "free",
+        "conditions",
+        "growing",
+        "github",
+        "user-link"
+      ],
+      "description": "More than 36 animated React components, such as a fluid orb, falling letters, a folder and a code input. Each is one file, and all respect the reduced-motion setting.",
+      "caveats": "Any project that uses a component must show a visible link to rareui.com, for example in the footer or README. You may not sell or redistribute the components, or port them to another framework to share. The address rareui.in is a parked domain, not this project.",
+      "preferredStack": false,
+      "jobs": [
+        "animated-components"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2027-01-01",
+      "image": "https://design.oryks.org/assets/rare-ui.webp",
+      "page": "https://design.oryks.org/#item=rare-ui",
+      "markdown": "https://design.oryks.org/items/rare-ui.md"
+    },
+    {
+      "slug": "aceternity-ui",
+      "name": "Aceternity UI",
+      "url": "https://ui.aceternity.com",
+      "repo": null,
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "React, Next.js, Tailwind CSS, Motion",
+      "maturity": "established",
+      "pricing": "freemium — 100+ components free; All-Access one-time: $169 for 1 year, $199 lifetime, $1,590 for a team of 10",
+      "tier": "freemium",
+      "license": "Proprietary (free and paid items: unlimited own and client projects; no redistribution, resale or templates for sale)",
+      "licenseGroup": "proprietary",
+      "stars": null,
+      "install": "npx shadcn@latest add @aceternity/3d-card",
+      "use_when": "You want a striking landing page quickly, for yourself or a client.",
+      "avoid_when": "You need open-source code, plain app components, or you sell themes and templates.",
+      "alternatives": [
+        "magic-ui",
+        "react-bits",
+        "skiper-ui"
+      ],
+      "tags": [
+        "ui-library",
+        "freemium",
+        "proprietary",
+        "established",
+        "user-link"
+      ],
+      "description": "Animated React components for landing pages: 3D cards, beams, spotlights, globes, parallax and text effects. The paid plan adds 200+ blocks and components, 15+ templates and full landing pages.",
+      "caveats": "Not open source, and there is no public repository: the same license covers the free components. Most blocks and all templates need the paid plan. The effects are strong and widely used, so add them sparingly.",
+      "preferredStack": false,
+      "jobs": [
+        "animated-components"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2027-01-01",
+      "image": "https://design.oryks.org/assets/aceternity-ui.webp",
+      "page": "https://design.oryks.org/#item=aceternity-ui",
+      "markdown": "https://design.oryks.org/items/aceternity-ui.md"
+    },
+    {
+      "slug": "21st-dev",
+      "name": "21st.dev",
+      "url": "https://21st.dev",
+      "repo": "https://github.com/21st-dev/magic-mcp",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "React, Tailwind CSS, shadcn/ui; MCP and CLI",
+      "maturity": "growing",
+      "pricing": "freemium — free with 2 unlocks a day; Professional $15 per editor a month, or $10 billed yearly",
+      "tier": "freemium",
+      "license": "Proprietary marketplace (each component belongs to its author; the MCP server is ISC)",
+      "licenseGroup": "proprietary",
+      "stars": 7353,
+      "install": "npx -y @21st-dev/cli@latest setup",
+      "use_when": "You want to compare many versions of one component, or let your agent search real examples.",
+      "avoid_when": "You want one consistent library with a single license.",
+      "alternatives": [
+        "shadcn-ui",
+        "magic-ui",
+        "aceternity-ui"
+      ],
+      "tags": [
+        "ui-library",
+        "freemium",
+        "proprietary",
+        "growing",
+        "github",
+        "user-link"
+      ],
+      "description": "Large marketplace of community React components, sections, themes and icons, searchable from the site or by your coding agent. It also saves examples you like, so the agent can follow your taste.",
+      "caveats": "Copying a component uses an unlock: 2 a day free, 20 a day on the monthly plan, unlimited on quarterly and yearly. Quality and licenses vary by author, so check each component. Payments are non-refundable. The GitHub repository and its stars are for the MCP server, not the whole site.",
+      "preferredStack": false,
+      "jobs": [
+        "components"
+      ],
+      "source": "User link",
+      "reels": [],
+      "reelUrls": [],
+      "added": "2027-01-01",
+      "image": "https://design.oryks.org/assets/21st-dev.webp",
+      "page": "https://design.oryks.org/#item=21st-dev",
+      "markdown": "https://design.oryks.org/items/21st-dev.md"
     }
   ]
 }

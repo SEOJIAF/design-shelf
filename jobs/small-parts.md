@@ -75,5 +75,23 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npm i spectral.js`
 - **Card:** https://design.oryks.org/items/spectral-js.md
 
+## 9. cmdk
+
+- **Pick when:** A ⌘K command menu or searchable list in React
+- **What it does:** Unstyled command menu for React, the kind that opens with ⌘K. It filters and sorts the items as you type, and also works as a searchable dropdown. The shadcn/ui Command component is built on it.
+- **Skip when:** You want it ready-styled (use the shadcn/ui Command component) or you do not use React.
+- **Facts:** UI library; React 18+; free; MIT; established
+- **Install:** `npm i cmdk`
+- **Card:** https://design.oryks.org/items/cmdk.md
+
+## 10. Vaul
+
+- **Pick when:** A swipeable drawer in React, if an unmaintained library is fine
+- **What it does:** Unstyled drawer for React that follows your finger, snaps to set heights and closes with a swipe. Made by Emil Kowalski, who also made Sonner.
+- **Skip when:** You are starting a new project that needs long-term support.
+- **Facts:** UI library; React; free; MIT; early
+- **Install:** `npm i vaul`
+- **Card:** https://design.oryks.org/items/vaul.md
+
 ---
 Read the card of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json

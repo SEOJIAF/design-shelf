@@ -70,5 +70,13 @@ Listed by fit, not popularity. Compare each "Pick when" with this case and take 
 - **Install:** `npx @elevenlabs/cli@latest components add orb`
 - **Card:** https://design.oryks.org/items/elevenlabs-ui.md
 
+## 9. Beautiful UI
+
+- **Pick when:** Approval cards, task plans and thinking steps you copy by hand
+- **What it does:** React components for AI products: thinking steps, streaming answers, approval cards, task lists, tool calls, prompt bars and agent plans. Made by Shane Levine at the design studio Turbo.
+- **Skip when:** You want a package with updates, or the chat logic included (see assistant-ui).
+- **Facts:** UI library; React, Tailwind CSS; free; MIT; early
+- **Card:** https://design.oryks.org/items/beautiful-ui.md
+
 ---
 Read the card of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json
