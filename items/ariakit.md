@@ -6,7 +6,7 @@
 - **Framework:** React
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** freemium: freemium — library free; Ariakit Plus $237 one-time for exclusive site examples
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 8,691 (as of 2027-01-01)
 - **Website:** https://ariakit.com/
 - **Repository:** https://github.com/ariakit/ariakit

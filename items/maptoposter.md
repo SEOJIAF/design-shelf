@@ -6,7 +6,7 @@
 - **Framework:** Python CLI
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT Python tool
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 14,411 (as of 2027-01-01)
 - **Website:** https://github.com/originalankur/maptoposter
 - **Repository:** https://github.com/originalankur/maptoposter

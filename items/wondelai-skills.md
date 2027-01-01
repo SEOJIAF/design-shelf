@@ -6,7 +6,7 @@
 - **Framework:** Agent skills (Claude Code, Codex, Cursor and others)
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 4,215 (as of 2027-01-01)
 - **Website:** https://skills.wondel.ai/
 - **Repository:** https://github.com/wondelai/skills
@@ -15,6 +15,10 @@
 - **Needs:** nothing beyond the agent
 - **Context cost:** 4,900 to 7,400 tokens to load, depending on the skill you pick, plus any reference files
 - **Added:** 2026-12-27 · **Source:** Instagram reel (reel Dhb9_eLBboO)
+
+## Read without installing
+
+Each skill in this pack has its own text: see the list below.
 
 ## Install
 
@@ -38,19 +42,19 @@ Third-party summaries, not the books, and we found no sign that the authors wrot
 
 ## Wondel.ai design skills
 
-Install only the one you need: `npx skills add wondelai/skills --skill <name>`
+Install only the one you need: `npx skills add wondelai/skills --skill <name>`. "Text" is the skill itself, to read without installing.
 
-- `refactoring-ui`: Fixes hierarchy, spacing, color and clutter in a web screen, after the book Refactoring UI. (4,900 tokens)
-- `ux-heuristics`: Audits an interface for usability and ranks the problems, after Krug and Nielsen. (5,500 tokens)
-- `microinteractions`: Designs how one control responds: loading, errors, undo and feedback, after Dan Saffer. (5,600 tokens)
-- `web-typography`: Chooses and pairs web fonts, sets size and line height, and fixes font loading. (5,500 tokens)
-- `design-everyday-things`: Explains why a control confuses people and redesigns it, after Don Norman. (5,500 tokens)
-- `top-design`: Designs or reviews a showpiece website with scroll animation or 3D. (7,400 tokens)
-- `ios-hig-design`: Designs or reviews native iPhone and iPad screens. (6,100 tokens)
-- `improve-retention`: Finds why people quit and makes onboarding or a key step easier, after BJ Fogg. (5,200 tokens)
-- `hooked-ux`: Designs habit loops and notifications, and checks if they manipulate people, after Nir Eyal. (5,000 tokens)
-- `lean-ux`: Turns a design debate into a quick test with users. (5,600 tokens)
-- `steve-jobs-design-review`: A blunt review of what to cut and whether it is good enough to ship. (5,600 tokens)
+- [refactoring-ui](https://design.oryks.org/items/refactoring-ui.md): Fixes hierarchy, spacing, color and clutter in a web screen, after the book Refactoring UI. (4,900 tokens) [Text](https://raw.githubusercontent.com/wondelai/skills/main/refactoring-ui/SKILL.md)
+- [ux-heuristics](https://design.oryks.org/items/ux-heuristics.md): Audits an interface for usability and ranks the problems, after Krug and Nielsen. (5,500 tokens) [Text](https://raw.githubusercontent.com/wondelai/skills/main/ux-heuristics/SKILL.md)
+- [microinteractions](https://design.oryks.org/items/microinteractions.md): Designs how one control responds: loading, errors, undo and feedback, after Dan Saffer. (5,600 tokens) [Text](https://raw.githubusercontent.com/wondelai/skills/main/microinteractions/SKILL.md)
+- [web-typography](https://design.oryks.org/items/web-typography.md): Chooses and pairs web fonts, sets size and line height, and fixes font loading. (5,500 tokens) [Text](https://raw.githubusercontent.com/wondelai/skills/main/web-typography/SKILL.md)
+- [design-everyday-things](https://design.oryks.org/items/design-everyday-things.md): Explains why a control confuses people and redesigns it, after Don Norman. (5,500 tokens) [Text](https://raw.githubusercontent.com/wondelai/skills/main/design-everyday-things/SKILL.md)
+- [top-design](https://design.oryks.org/items/top-design.md): Designs or reviews a showpiece website with scroll animation or 3D. (7,400 tokens) [Text](https://raw.githubusercontent.com/wondelai/skills/main/top-design/SKILL.md)
+- [ios-hig-design](https://design.oryks.org/items/ios-hig-design.md): Designs or reviews native iPhone and iPad screens. (6,100 tokens) [Text](https://raw.githubusercontent.com/wondelai/skills/main/ios-hig-design/SKILL.md)
+- [improve-retention](https://design.oryks.org/items/improve-retention.md): Finds why people quit and makes onboarding or a key step easier, after BJ Fogg. (5,200 tokens) [Text](https://raw.githubusercontent.com/wondelai/skills/main/improve-retention/SKILL.md)
+- [hooked-ux](https://design.oryks.org/items/hooked-ux.md): Designs habit loops and notifications, and checks if they manipulate people, after Nir Eyal. (5,000 tokens) [Text](https://raw.githubusercontent.com/wondelai/skills/main/hooked-ux/SKILL.md)
+- [lean-ux](https://design.oryks.org/items/lean-ux.md): Turns a design debate into a quick test with users. (5,600 tokens) [Text](https://raw.githubusercontent.com/wondelai/skills/main/lean-ux/SKILL.md)
+- [steve-jobs-design-review](https://design.oryks.org/items/steve-jobs-design-review.md): A blunt review of what to cut and whether it is good enough to ship. (5,600 tokens) [Text](https://raw.githubusercontent.com/wondelai/skills/main/steve-jobs-design-review/SKILL.md)
 
 ## Choose something else when
 

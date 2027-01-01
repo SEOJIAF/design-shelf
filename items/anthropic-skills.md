@@ -6,7 +6,7 @@
 - **Framework:** Agent Skills (Claude Code, Claude.ai, API)
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — Claude usage costs extra
-- **License:** Apache-2.0 (per README) (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** Apache-2.0 (per README) (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 211,677 (as of 2027-01-01)
 - **Website:** https://github.com/anthropics/skills
 - **Repository:** https://github.com/anthropics/skills
@@ -15,6 +15,10 @@
 - **Needs:** Python for the file and testing skills
 - **Context cost:** about 2,300 tokens to load, plus any reference files
 - **Added:** 2026-12-24 · **Source:** Instagram reel (reel DeumR-AE7Xy)
+
+## Read without installing
+
+Each skill in this pack has its own text: see the list below.
 
 ## Install
 
@@ -38,21 +42,21 @@ Published as examples, so test before relying on them. Several are already built
 
 ## Anthropic skills
 
-Install only the one you need: `npx skills add anthropics/skills --skill <name>`
+Install only the one you need: `npx skills add anthropics/skills --skill <name>`. "Text" is the skill itself, to read without installing.
 
-- `frontend-design`: Short guidance for distinctive UI: direction, type and choices that do not read as templates. No scripts. (2,300 tokens)
-- `canvas-design`: Makes posters and static art as PNG or PDF. (3,000 tokens)
-- `algorithmic-art`: Makes generative p5.js art with seeds and live parameters. (4,900 tokens)
-- `theme-factory`: Applies one of ten ready colour and font themes, or a new one, to slides, docs or pages. (800 tokens)
-- `webapp-testing`: Tests a local web app with Playwright: clicks, screenshots and console logs. Needs Python and Playwright. (1,000 tokens)
-- `web-artifacts-builder`: Builds multi-component claude.ai artifacts with React, Tailwind and shadcn/ui. Needs Node. (800 tokens)
-- `slack-gif-creator`: Makes animated GIFs that fit Slack's limits. Needs Python. (2,000 tokens)
-- `skill-creator`: Creates, tests and improves skills, including how reliably they trigger. (8,300 tokens)
-- `mcp-builder`: Guides building an MCP server in Python or TypeScript. (2,800 tokens)
-- `pptx`: Creates and edits PowerPoint decks. Needs Python and Node. (7,100 tokens)
-- `docx`: Creates and edits Word documents. Needs Python. (1,900 tokens)
-- `pdf`: Reads, fills, merges and creates PDFs. Needs Python. (2,000 tokens)
-- `xlsx`: Creates and edits spreadsheets. Needs Python. (2,400 tokens)
+- [frontend-design](https://design.oryks.org/items/frontend-design.md): Short guidance for distinctive UI: direction, type and choices that do not read as templates. No scripts. (2,300 tokens) [Text](https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md)
+- [canvas-design](https://design.oryks.org/items/canvas-design.md): Makes posters and static art as PNG or PDF. (3,000 tokens) [Text](https://raw.githubusercontent.com/anthropics/skills/main/skills/canvas-design/SKILL.md)
+- [algorithmic-art](https://design.oryks.org/items/algorithmic-art.md): Makes generative p5.js art with seeds and live parameters. (4,900 tokens) [Text](https://raw.githubusercontent.com/anthropics/skills/main/skills/algorithmic-art/SKILL.md)
+- [theme-factory](https://design.oryks.org/items/theme-factory.md): Applies one of ten ready colour and font themes, or a new one, to slides, docs or pages. (800 tokens) [Text](https://raw.githubusercontent.com/anthropics/skills/main/skills/theme-factory/SKILL.md)
+- [webapp-testing](https://design.oryks.org/items/webapp-testing.md): Tests a local web app with Playwright: clicks, screenshots and console logs. Needs Python and Playwright. (1,000 tokens) [Text](https://raw.githubusercontent.com/anthropics/skills/main/skills/webapp-testing/SKILL.md)
+- [web-artifacts-builder](https://design.oryks.org/items/web-artifacts-builder.md): Builds multi-component claude.ai artifacts with React, Tailwind and shadcn/ui. Needs Node. (800 tokens) [Text](https://raw.githubusercontent.com/anthropics/skills/main/skills/web-artifacts-builder/SKILL.md)
+- [slack-gif-creator](https://design.oryks.org/items/slack-gif-creator.md): Makes animated GIFs that fit Slack's limits. Needs Python. (2,000 tokens) [Text](https://raw.githubusercontent.com/anthropics/skills/main/skills/slack-gif-creator/SKILL.md)
+- [skill-creator](https://design.oryks.org/items/skill-creator.md): Creates, tests and improves skills, including how reliably they trigger. (8,300 tokens) [Text](https://raw.githubusercontent.com/anthropics/skills/main/skills/skill-creator/SKILL.md)
+- [mcp-builder](https://design.oryks.org/items/mcp-builder.md): Guides building an MCP server in Python or TypeScript. (2,800 tokens) [Text](https://raw.githubusercontent.com/anthropics/skills/main/skills/mcp-builder/SKILL.md)
+- [pptx](https://design.oryks.org/items/pptx.md): Creates and edits PowerPoint decks. Needs Python and Node. (7,100 tokens) [Text](https://raw.githubusercontent.com/anthropics/skills/main/skills/pptx/SKILL.md)
+- [docx](https://design.oryks.org/items/docx.md): Creates and edits Word documents. Needs Python. (1,900 tokens) [Text](https://raw.githubusercontent.com/anthropics/skills/main/skills/docx/SKILL.md)
+- [pdf](https://design.oryks.org/items/pdf.md): Reads, fills, merges and creates PDFs. Needs Python. (2,000 tokens) [Text](https://raw.githubusercontent.com/anthropics/skills/main/skills/pdf/SKILL.md)
+- [xlsx](https://design.oryks.org/items/xlsx.md): Creates and edits spreadsheets. Needs Python. (2,400 tokens) [Text](https://raw.githubusercontent.com/anthropics/skills/main/skills/xlsx/SKILL.md)
 
 ## Choose something else when
 

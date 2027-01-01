@@ -6,7 +6,7 @@
 - **Framework:** React, Vue, Solid, Svelte
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** freemium: freemium — library free; Ark Plus examples $199 one-time for an individual, $599 for a team
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 5,528 (as of 2027-01-01)
 - **Website:** https://ark-ui.com/
 - **Repository:** https://github.com/chakra-ui/ark

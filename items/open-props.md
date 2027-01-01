@@ -6,7 +6,7 @@
 - **Framework:** CSS
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 5,634 (as of 2027-01-01)
 - **Website:** https://open-props.style
 - **Repository:** https://github.com/argyleink/open-props

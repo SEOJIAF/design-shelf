@@ -6,7 +6,7 @@
 - **Framework:** Agent skill (Claude Code, Codex, Cursor)
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 3,713 (as of 2027-01-01)
 - **Website:** https://github.com/ibelick/skills
 - **Repository:** https://github.com/ibelick/skills
@@ -15,6 +15,10 @@
 - **Needs:** A browser and ffmpeg for the photo and film skills
 - **Context cost:** 400 to 4,400 tokens to load, depending on the skill you pick, plus any reference files
 - **Added:** 2026-12-22 · **Source:** Scout research
+
+## Read without installing
+
+Each skill in this pack has its own text: see the list below.
 
 ## Install
 
@@ -38,24 +42,24 @@ Install only the skill you need with --skill. refine-taste only works on a canva
 
 ## Ibelick skills
 
-Install only the one you need: `npx skills add ibelick/skills --skill <name>`
+Install only the one you need: `npx skills add ibelick/skills --skill <name>`. "Text" is the skill itself, to read without installing.
 
-- `baseline-ui`: Quick cleanup of spacing, hierarchy, type and small layout issues. The smallest polish skill on the shelf. (900 tokens)
-- `improve-ui`: Checks a product surface against its own design rules and writes fix plans for another agent. Does not edit code. (2,000 tokens)
-- `fixing-accessibility`: Finds and fixes ARIA, keyboard, focus, contrast and form-error problems in HTML. (1,200 tokens)
-- `fixing-motion-performance`: Finds and fixes layout thrashing, scroll-linked motion and blur that make animations stutter. (1,400 tokens)
-- `fixing-metadata`: Fixes titles, descriptions, Open Graph and Twitter cards, canonical URLs, favicons and structured data. (1,100 tokens)
-- `create-design-md`: Writes a DESIGN.md from an existing repo or public website so agents keep to its look. (4,100 tokens)
-- `extract-taste`: Turns a reference (site, image, video or app) into a code canvas of its palette, fonts, type scale and key elements. (3,500 tokens)
-- `refine-taste`: Brings a taste canvas closer to its source, one version at a time. Needs a canvas made by extract-taste. (1,400 tokens)
-- `find-references`: Finds visual references for an image, site, quote, song or idea, each linked to its source. Needs web access. (1,600 tokens)
-- `component-canvas`: Shows existing components and their variants on one pan-and-zoom canvas. (2,200 tokens)
-- `create-canvas`: Builds a freeform canvas to explore and compare anything. (3,400 tokens)
-- `device-frames`: Puts screenshots, video or live UI inside phone, tablet, laptop, watch or browser frames. (4,400 tokens)
-- `photographing-software`: Makes photo-like images of software on a real-looking screen, with depth of field and room light. Needs a browser. (4,400 tokens)
-- `filming-software`: Makes an MP4 product film of a site or app that looks filmed through a lens. Needs a browser and ffmpeg. (2,600 tokens)
-- `session-reels`: Turns past coding sessions into short visual reels you can export as MP4. (1,200 tokens)
-- `ui-skills-root`: Picks the smallest useful UI skill through the ui-skills CLI. (400 tokens)
+- [baseline-ui](https://design.oryks.org/items/baseline-ui.md): Quick cleanup of spacing, hierarchy, type and small layout issues. The smallest polish skill on the shelf. (900 tokens) [Text](https://raw.githubusercontent.com/ibelick/skills/main/skills/baseline-ui/SKILL.md)
+- [improve-ui](https://design.oryks.org/items/improve-ui.md): Checks a product surface against its own design rules and writes fix plans for another agent. Does not edit code. (2,000 tokens) [Text](https://raw.githubusercontent.com/ibelick/skills/main/skills/improve-ui/SKILL.md)
+- [fixing-accessibility](https://design.oryks.org/items/fixing-accessibility.md): Finds and fixes ARIA, keyboard, focus, contrast and form-error problems in HTML. (1,200 tokens) [Text](https://raw.githubusercontent.com/ibelick/skills/main/skills/fixing-accessibility/SKILL.md)
+- [fixing-motion-performance](https://design.oryks.org/items/fixing-motion-performance.md): Finds and fixes layout thrashing, scroll-linked motion and blur that make animations stutter. (1,400 tokens) [Text](https://raw.githubusercontent.com/ibelick/skills/main/skills/fixing-motion-performance/SKILL.md)
+- [fixing-metadata](https://design.oryks.org/items/fixing-metadata.md): Fixes titles, descriptions, Open Graph and Twitter cards, canonical URLs, favicons and structured data. (1,100 tokens) [Text](https://raw.githubusercontent.com/ibelick/skills/main/skills/fixing-metadata/SKILL.md)
+- [create-design-md](https://design.oryks.org/items/create-design-md.md): Writes a DESIGN.md from an existing repo or public website so agents keep to its look. (4,100 tokens) [Text](https://raw.githubusercontent.com/ibelick/skills/main/skills/create-design-md/SKILL.md)
+- [extract-taste](https://design.oryks.org/items/extract-taste.md): Turns a reference (site, image, video or app) into a code canvas of its palette, fonts, type scale and key elements. (3,500 tokens) [Text](https://raw.githubusercontent.com/ibelick/skills/main/skills/extract-taste/SKILL.md)
+- [refine-taste](https://design.oryks.org/items/refine-taste.md): Brings a taste canvas closer to its source, one version at a time. Needs a canvas made by extract-taste. (1,400 tokens) [Text](https://raw.githubusercontent.com/ibelick/skills/main/skills/refine-taste/SKILL.md)
+- [find-references](https://design.oryks.org/items/find-references.md): Finds visual references for an image, site, quote, song or idea, each linked to its source. Needs web access. (1,600 tokens) [Text](https://raw.githubusercontent.com/ibelick/skills/main/skills/find-references/SKILL.md)
+- [component-canvas](https://design.oryks.org/items/component-canvas.md): Shows existing components and their variants on one pan-and-zoom canvas. (2,200 tokens) [Text](https://raw.githubusercontent.com/ibelick/skills/main/skills/component-canvas/SKILL.md)
+- [create-canvas](https://design.oryks.org/items/create-canvas.md): Builds a freeform canvas to explore and compare anything. (3,400 tokens) [Text](https://raw.githubusercontent.com/ibelick/skills/main/skills/create-canvas/SKILL.md)
+- [device-frames](https://design.oryks.org/items/device-frames.md): Puts screenshots, video or live UI inside phone, tablet, laptop, watch or browser frames. (4,400 tokens) [Text](https://raw.githubusercontent.com/ibelick/skills/main/skills/device-frames/SKILL.md)
+- [photographing-software](https://design.oryks.org/items/photographing-software.md): Makes photo-like images of software on a real-looking screen, with depth of field and room light. Needs a browser. (4,400 tokens) [Text](https://raw.githubusercontent.com/ibelick/skills/main/skills/photographing-software/SKILL.md)
+- [filming-software](https://design.oryks.org/items/filming-software.md): Makes an MP4 product film of a site or app that looks filmed through a lens. Needs a browser and ffmpeg. (2,600 tokens) [Text](https://raw.githubusercontent.com/ibelick/skills/main/skills/filming-software/SKILL.md)
+- [session-reels](https://design.oryks.org/items/session-reels.md): Turns past coding sessions into short visual reels you can export as MP4. (1,200 tokens) [Text](https://raw.githubusercontent.com/ibelick/skills/main/skills/session-reels/SKILL.md)
+- [ui-skills-root](https://design.oryks.org/items/ui-skills-root.md): Picks the smallest useful UI skill through the ui-skills CLI. (400 tokens) [Text](https://raw.githubusercontent.com/ibelick/skills/main/skills/ui-skills-root/SKILL.md)
 
 ## Choose something else when
 

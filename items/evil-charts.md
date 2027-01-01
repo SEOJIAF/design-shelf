@@ -6,7 +6,7 @@
 - **Framework:** React, Tailwind CSS, shadcn/ui
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — 100% free & open-source; no paid tier detected
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 3,311 (as of 2027-01-01)
 - **Website:** https://evilcharts.com/
 - **Repository:** https://github.com/legions-developer/evilcharts

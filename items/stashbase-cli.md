@@ -6,7 +6,7 @@
 - **Framework:** CLI (macOS on Apple silicon, Linux x64, Windows through WSL2)
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** freemium: freemium — running agents on your own machine is free without an account; Pro $25 and Scale $35 per member a month add more cloud sandbox hours, the remote proxy and team features
-- **License:** Apache-2.0 (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** Apache-2.0 (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 18 (as of 2027-01-01)
 - **Website:** https://stashbase.dev/
 - **Repository:** https://github.com/stashbase/cli

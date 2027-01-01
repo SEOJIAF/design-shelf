@@ -6,7 +6,7 @@
 - **Framework:** React 18+, Tailwind CSS, shadcn/ui
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 4,024 (as of 2027-01-01)
 - **Website:** https://www.kibo-ui.com
 - **Repository:** https://github.com/shadcnblocks/kibo

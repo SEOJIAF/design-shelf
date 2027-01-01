@@ -6,7 +6,7 @@
 - **Framework:** React, Vue, Svelte, JavaScript
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 7,914 (as of 2027-01-01)
 - **Website:** https://number-flow.barvian.me
 - **Repository:** https://github.com/barvian/number-flow

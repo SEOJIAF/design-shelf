@@ -6,7 +6,7 @@
 - **Framework:** CLI and MCP server (Node.js 22.19+)
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 12,551 (as of 2027-01-01)
 - **Website:** https://www.ui-skills.com/
 - **Repository:** https://github.com/ibelick/ui-skills

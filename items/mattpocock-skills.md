@@ -6,7 +6,7 @@
 - **Framework:** Agent skills (Claude Code, Cursor, Codex and others)
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 356,778 (as of 2027-01-01)
 - **Website:** https://github.com/mattpocock/skills
 - **Repository:** https://github.com/mattpocock/skills
@@ -15,6 +15,10 @@
 - **Needs:** nothing beyond the agent
 - **Context cost:** 300 to 2,700 tokens to load, depending on the skill you pick, plus any reference files
 - **Added:** 2026-12-24 · **Source:** Instagram reel (reel DeumR-AE7Xy)
+
+## Read without installing
+
+Each skill in this pack has its own text: see the list below.
 
 ## Install
 
@@ -38,19 +42,19 @@ Install setup-matt-pocock-skills with your picks and run it first. Some skills a
 
 ## Matt Pocock skills
 
-Install only the one you need: `npx skills@latest add mattpocock/skills --skill <name>`
+Install only the one you need: `npx skills@latest add mattpocock/skills --skill <name>`. "Text" is the skill itself, to read without installing.
 
-- `grilling`: Questions you hard about a plan before you commit to it. (500 tokens)
-- `to-spec`: Turns the conversation into a spec on your issue tracker. (800 tokens)
-- `to-tickets`: Splits a plan or spec into small tickets with their dependencies. (1,400 tokens)
-- `tdd`: Test-first development. (1,000 tokens)
-- `diagnosing-bugs`: Works through hard bugs and slowdowns step by step. (2,200 tokens)
-- `code-review`: Reviews a branch against the repo's standards and against its spec. (1,700 tokens)
-- `improve-codebase-architecture`: Finds places where the code structure should be simpler and shows them in a report. (1,500 tokens)
-- `prototype`: Builds a throwaway prototype to answer a design question. (700 tokens)
-- `handoff`: Condenses the conversation so another agent can continue. (300 tokens)
-- `writing-for-agents`: Writes skills, AGENTS.md and CLAUDE.md well. (2,700 tokens)
-- `setup-matt-pocock-skills`: Sets up the tracker, labels and docs the engineering skills use. Run it first. (1,900 tokens)
+- [grilling](https://design.oryks.org/items/grilling.md): Questions you hard about a plan before you commit to it. (500 tokens) [Text](https://raw.githubusercontent.com/mattpocock/skills/main/skills/productivity/grilling/SKILL.md)
+- [to-spec](https://design.oryks.org/items/to-spec.md): Turns the conversation into a spec on your issue tracker. (800 tokens) [Text](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/to-spec/SKILL.md)
+- [to-tickets](https://design.oryks.org/items/to-tickets.md): Splits a plan or spec into small tickets with their dependencies. (1,400 tokens) [Text](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/to-tickets/SKILL.md)
+- [tdd](https://design.oryks.org/items/tdd.md): Test-first development. (1,000 tokens) [Text](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/tdd/SKILL.md)
+- [diagnosing-bugs](https://design.oryks.org/items/diagnosing-bugs.md): Works through hard bugs and slowdowns step by step. (2,200 tokens) [Text](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/diagnosing-bugs/SKILL.md)
+- [code-review](https://design.oryks.org/items/code-review.md): Reviews a branch against the repo's standards and against its spec. (1,700 tokens) [Text](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/code-review/SKILL.md)
+- [improve-codebase-architecture](https://design.oryks.org/items/improve-codebase-architecture.md): Finds places where the code structure should be simpler and shows them in a report. (1,500 tokens) [Text](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/improve-codebase-architecture/SKILL.md)
+- [prototype](https://design.oryks.org/items/matt-prototype.md): Builds a throwaway prototype to answer a design question. (700 tokens) [Text](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/prototype/SKILL.md)
+- [handoff](https://design.oryks.org/items/handoff.md): Condenses the conversation so another agent can continue. (300 tokens) [Text](https://raw.githubusercontent.com/mattpocock/skills/main/skills/productivity/handoff/SKILL.md)
+- [writing-for-agents](https://design.oryks.org/items/writing-for-agents.md): Writes skills, AGENTS.md and CLAUDE.md well. (2,700 tokens) [Text](https://raw.githubusercontent.com/mattpocock/skills/main/skills/productivity/writing-for-agents/SKILL.md)
+- [setup-matt-pocock-skills](https://design.oryks.org/items/setup-matt-pocock-skills.md): Sets up the tracker, labels and docs the engineering skills use. Run it first. (1,900 tokens) [Text](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/setup-matt-pocock-skills/SKILL.md)
 
 ## Choose something else when
 

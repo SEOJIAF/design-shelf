@@ -9,6 +9,7 @@
       "title": "Landing page",
       "when": "A marketing or product landing page that feels crafted, not templated",
       "page": "https://design.oryks.org/?stack=landing-page",
+      "markdown": "https://design.oryks.org/stacks/landing-page.md",
       "stack": [
         {
           "slug": "shadcn-ui",
@@ -115,6 +116,7 @@
       "title": "Dashboard",
       "when": "A data-heavy app dashboard with charts, KPIs and tables",
       "page": "https://design.oryks.org/?stack=dashboard",
+      "markdown": "https://design.oryks.org/stacks/dashboard.md",
       "stack": [
         {
           "slug": "shadcn-ui",
@@ -207,6 +209,7 @@
       "title": "3D hero",
       "when": "A hero section with a real-time 3D or WebGL centrepiece",
       "page": "https://design.oryks.org/?stack=3d-hero",
+      "markdown": "https://design.oryks.org/stacks/3d-hero.md",
       "stack": [
         {
           "slug": "react-three-fiber",
@@ -299,6 +302,7 @@
       "title": "Design system",
       "when": "Your own accessible component library and token set",
       "page": "https://design.oryks.org/?stack=design-system",
+      "markdown": "https://design.oryks.org/stacks/design-system.md",
       "stack": [
         {
           "slug": "base-ui",
@@ -391,6 +395,7 @@
       "title": "AI app UI",
       "when": "Chat, streaming, reasoning and agent interfaces",
       "page": "https://design.oryks.org/?stack=ai-app-ui",
+      "markdown": "https://design.oryks.org/stacks/ai-app-ui.md",
       "stack": [
         {
           "slug": "kokonutui",
@@ -483,6 +488,7 @@
       "title": "Agent design review",
       "when": "Have a coding agent audit and fix the design of an existing UI",
       "page": "https://design.oryks.org/?stack=agent-design-review",
+      "markdown": "https://design.oryks.org/stacks/agent-design-review.md",
       "stack": [
         {
           "slug": "impeccable",

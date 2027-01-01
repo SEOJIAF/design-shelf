@@ -6,7 +6,7 @@
 - **Framework:** JavaScript (Canvas, SVG)
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open source
-- **License:** Apache-2.0 (echarts-gl: BSD-3-Clause) (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** Apache-2.0 (echarts-gl: BSD-3-Clause) (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 68,014 (as of 2027-01-01)
 - **Website:** https://echarts.apache.org/
 - **Repository:** https://github.com/apache/echarts

@@ -6,7 +6,7 @@
 - **Framework:** React 18+, Tailwind CSS v4, shadcn/ui
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open-source MIT components; the optional Trophy backend has no free plan and is priced at a demo
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 172 (as of 2027-01-01)
 - **Website:** https://ui.trophy.so
 - **Repository:** https://github.com/trophyso/ui

@@ -6,7 +6,7 @@
 - **Framework:** JavaScript (WebGL)
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open-source MIT JavaScript experiment
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 969 (as of 2027-01-01)
 - **Website:** https://cloud-lab-lovis.vercel.app/
 - **Repository:** https://github.com/lovisdotio/cloud-lab

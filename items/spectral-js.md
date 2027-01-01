@@ -6,7 +6,7 @@
 - **Framework:** JavaScript
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open-source MIT JS color mixing library
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 1,335 (as of 2027-01-01)
 - **Website:** https://spectraljs.com/
 - **Repository:** https://github.com/rvanwijnen/spectral.js

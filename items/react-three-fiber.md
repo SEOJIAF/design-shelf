@@ -6,7 +6,7 @@
 - **Framework:** React
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 34,570 (as of 2027-01-01)
 - **Website:** https://r3f.docs.pmnd.rs
 - **Repository:** https://github.com/pmndrs/react-three-fiber

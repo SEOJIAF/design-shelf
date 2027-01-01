@@ -1,9 +1,11 @@
 {
   "name": "The Design Shelf: every skill",
-  "description": "All agent skills on the shelf, including each one inside a pack, with what it does, what it needs and how to install only that one.",
+  "description": "All agent skills on the shelf, including each one inside a pack, with what it does, what it needs, its text and how to install only that one.",
+  "notice": "This site is a catalog to pick tools from, not a style to copy. Take the look of your work from the brief, the project and the tool you pick, never from this site.",
+  "shape": "One flat list. skills[] = { name, pack, does, jobs[], needs, tokens, license, install, run, card, page, read, then, references[], folder }. read is the raw skill text; then is the second file to read, if any.",
   "siteUrl": "https://design.oryks.org",
   "updated": "2027-01-01",
-  "count": 181,
+  "count": 190,
   "skills": [
     {
       "name": "Unslop",
@@ -17,7 +19,20 @@
       "license": "CC-BY-4.0",
       "install": "npx skills add heydamir/unslop",
       "run": null,
-      "card": "https://design.oryks.org/items/unslop.md"
+      "card": "https://design.oryks.org/items/unslop.md",
+      "page": "https://design.oryks.org/items/unslop.md",
+      "read": "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/references/visuals.md",
+        "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/references/refs.md",
+        "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/references/effects.md",
+        "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/references/signs.md",
+        "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/references/rtl.md",
+        "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/references/cjk.md",
+        "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/references/tokens.md"
+      ],
+      "folder": "https://github.com/heydamir/unslop/tree/main/skills/unslop"
     },
     {
       "name": "Anatomy",
@@ -32,7 +47,24 @@
       "license": "MIT",
       "install": "npx skills add wheresryan22/anatomy",
       "run": null,
-      "card": "https://design.oryks.org/items/anatomy.md"
+      "card": "https://design.oryks.org/items/anatomy.md",
+      "page": "https://design.oryks.org/items/anatomy.md",
+      "read": "https://raw.githubusercontent.com/wheresryan22/anatomy/main/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/wheresryan22/anatomy/main/references/craft.md",
+        "https://raw.githubusercontent.com/wheresryan22/anatomy/main/references/motion.md",
+        "https://raw.githubusercontent.com/wheresryan22/anatomy/main/references/verify.md",
+        "https://raw.githubusercontent.com/wheresryan22/anatomy/main/references/kit.md",
+        "https://raw.githubusercontent.com/wheresryan22/anatomy/main/references/3d.md",
+        "https://raw.githubusercontent.com/wheresryan22/anatomy/main/references/print.md",
+        "https://raw.githubusercontent.com/wheresryan22/anatomy/main/references/react.md",
+        "https://raw.githubusercontent.com/wheresryan22/anatomy/main/references/webgl.md",
+        "https://raw.githubusercontent.com/wheresryan22/anatomy/main/references/walkthrough.md",
+        "https://raw.githubusercontent.com/wheresryan22/anatomy/main/references/publish.md"
+      ],
+      "folder": "https://github.com/wheresryan22/anatomy",
+      "style_risk": "Strong look: isometric 3D machine drawings. Feedback from a user: “i dont like this 3d yellow look”. Show one small sample first and name the colors you want. Its own default is grayscale with one white or black accent."
     },
     {
       "name": "apple-design-skill (dickwu)",
@@ -47,7 +79,25 @@
       "license": "MIT",
       "install": "npx skills add dickwu/apple-design-skill",
       "run": null,
-      "card": "https://design.oryks.org/items/apple-design-skill-dickwu.md"
+      "card": "https://design.oryks.org/items/apple-design-skill-dickwu.md",
+      "page": "https://design.oryks.org/items/apple-design-skill-dickwu.md",
+      "read": "https://raw.githubusercontent.com/dickwu/apple-design-skill/main/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/dickwu/apple-design-skill/main/references/web-build.md",
+        "https://raw.githubusercontent.com/dickwu/apple-design-skill/main/references/cross-platform.md",
+        "https://raw.githubusercontent.com/dickwu/apple-design-skill/main/references/hig/liquid-glass.md",
+        "https://raw.githubusercontent.com/dickwu/apple-design-skill/main/references/code-audit.md",
+        "https://raw.githubusercontent.com/dickwu/apple-design-skill/main/references/heritage.md",
+        "https://raw.githubusercontent.com/dickwu/apple-design-skill/main/references/tokens.md",
+        "https://raw.githubusercontent.com/dickwu/apple-design-skill/main/references/pt-br-copy.md",
+        "https://raw.githubusercontent.com/dickwu/apple-design-skill/main/references/hig-lookup.md",
+        "https://raw.githubusercontent.com/dickwu/apple-design-skill/main/references/hig/layout.md",
+        "https://raw.githubusercontent.com/dickwu/apple-design-skill/main/references/hig/widgets.md",
+        "https://raw.githubusercontent.com/dickwu/apple-design-skill/main/references/hig/live-activities.md",
+        "https://raw.githubusercontent.com/dickwu/apple-design-skill/main/references/hig/app-icons.md"
+      ],
+      "folder": "https://github.com/dickwu/apple-design-skill"
     },
     {
       "name": "Pixelcore",
@@ -61,7 +111,25 @@
       "license": "MIT",
       "install": "npx skills add xikhar/pixelcore",
       "run": null,
-      "card": "https://design.oryks.org/items/pixelcore.md"
+      "card": "https://design.oryks.org/items/pixelcore.md",
+      "page": "https://design.oryks.org/items/pixelcore.md",
+      "read": "https://raw.githubusercontent.com/xikhar/pixelcore/main/skills/pixelcore/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/xikhar/pixelcore/main/skills/pixelcore/references/translate.md",
+        "https://raw.githubusercontent.com/xikhar/pixelcore/main/skills/pixelcore/assets/starter/DECISIONS.md",
+        "https://raw.githubusercontent.com/xikhar/pixelcore/main/skills/pixelcore/references/gallery.md",
+        "https://raw.githubusercontent.com/xikhar/pixelcore/main/skills/pixelcore/references/style.md",
+        "https://raw.githubusercontent.com/xikhar/pixelcore/main/skills/pixelcore/references/apart.md",
+        "https://raw.githubusercontent.com/xikhar/pixelcore/main/skills/pixelcore/references/primitives.md",
+        "https://raw.githubusercontent.com/xikhar/pixelcore/main/skills/pixelcore/references/surfaces.md",
+        "https://raw.githubusercontent.com/xikhar/pixelcore/main/skills/pixelcore/references/scenes.md",
+        "https://raw.githubusercontent.com/xikhar/pixelcore/main/skills/pixelcore/references/light.md",
+        "https://raw.githubusercontent.com/xikhar/pixelcore/main/skills/pixelcore/references/motion.md",
+        "https://raw.githubusercontent.com/xikhar/pixelcore/main/skills/pixelcore/references/life.md",
+        "https://raw.githubusercontent.com/xikhar/pixelcore/main/skills/pixelcore/references/characters.md"
+      ],
+      "folder": "https://github.com/xikhar/pixelcore/tree/main/skills/pixelcore"
     },
     {
       "name": "apple-design-skill (naplesblue)",
@@ -76,7 +144,22 @@
       "license": "MIT (LICENSE file; GitHub reports NOASSERTION)",
       "install": "git clone https://github.com/naplesblue/apple-design-skill.git ~/.claude/skills/apple-liquid-glass",
       "run": null,
-      "card": "https://design.oryks.org/items/apple-design-skill-naplesblue.md"
+      "card": "https://design.oryks.org/items/apple-design-skill-naplesblue.md",
+      "page": "https://design.oryks.org/items/apple-design-skill-naplesblue.md",
+      "read": "https://raw.githubusercontent.com/naplesblue/apple-design-skill/main/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/naplesblue/apple-design-skill/main/app.md",
+        "https://raw.githubusercontent.com/naplesblue/apple-design-skill/main/editorial.md",
+        "https://raw.githubusercontent.com/naplesblue/apple-design-skill/main/review.md",
+        "https://raw.githubusercontent.com/naplesblue/apple-design-skill/main/design-system.md",
+        "https://raw.githubusercontent.com/naplesblue/apple-design-skill/main/patterns.md",
+        "https://raw.githubusercontent.com/naplesblue/apple-design-skill/main/components.md",
+        "https://raw.githubusercontent.com/naplesblue/apple-design-skill/main/icons.md",
+        "https://raw.githubusercontent.com/naplesblue/apple-design-skill/main/motion.md",
+        "https://raw.githubusercontent.com/naplesblue/apple-design-skill/main/checklist.md"
+      ],
+      "folder": "https://github.com/naplesblue/apple-design-skill"
     },
     {
       "name": "Interface Design",
@@ -91,7 +174,12 @@
       "license": "MIT",
       "install": "npx skills add https://github.com/dammyjay93/interface-design --skill interface-design",
       "run": null,
-      "card": "https://design.oryks.org/items/interface-design.md"
+      "card": "https://design.oryks.org/items/interface-design.md",
+      "page": "https://design.oryks.org/items/interface-design.md",
+      "read": "https://raw.githubusercontent.com/Dammyjay93/interface-design/main/.claude/skills/interface-design/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/Dammyjay93/interface-design/tree/main/.claude/skills/interface-design"
     },
     {
       "name": "Atlas Stripe Motion",
@@ -105,7 +193,15 @@
       "license": "Proprietary / Unclear (bundled Three.js r187 MIT; Inter SIL OFL 1.1)",
       "install": "unzip atlas-stripe-motion.zip && python3 atlas-stripe-motion/scripts/build.py --out film.html",
       "run": null,
-      "card": "https://design.oryks.org/items/atlas-stripe-motion.md"
+      "card": "https://design.oryks.org/items/atlas-stripe-motion.md",
+      "page": "https://design.oryks.org/items/atlas-stripe-motion.md",
+      "read": "https://design.oryks.org/downloads/atlas-stripe-motion/SKILL.md",
+      "then": null,
+      "references": [
+        "https://design.oryks.org/downloads/atlas-stripe-motion/references/direction.md",
+        "https://design.oryks.org/downloads/atlas-stripe-motion/references/export.md"
+      ],
+      "folder": "https://design.oryks.org/downloads/atlas-stripe-motion.zip"
     },
     {
       "name": "uberdesigner studio",
@@ -119,7 +215,14 @@
       "license": "AGPL-3.0",
       "install": "git clone https://github.com/bogdan239/uberdesigner-studio ~/.claude/skills/uberdesigner-studio",
       "run": null,
-      "card": "https://design.oryks.org/items/uberdesigner-studio.md"
+      "card": "https://design.oryks.org/items/uberdesigner-studio.md",
+      "page": "https://design.oryks.org/items/uberdesigner-studio.md",
+      "read": "https://raw.githubusercontent.com/Bogdan239/uberdesigner-studio/main/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/Bogdan239/uberdesigner-studio/main/reference/map-format.md"
+      ],
+      "folder": "https://github.com/Bogdan239/uberdesigner-studio"
     },
     {
       "name": "next16-claude-starter",
@@ -133,7 +236,12 @@
       "license": "Unlicense",
       "install": "git clone https://github.com/textura-agency/next16-claude-starter.git my-project",
       "run": null,
-      "card": "https://design.oryks.org/items/next16-claude-starter.md"
+      "card": "https://design.oryks.org/items/next16-claude-starter.md",
+      "page": "https://design.oryks.org/items/next16-claude-starter.md",
+      "read": "https://raw.githubusercontent.com/textura-agency/next16-claude-starter/main/CLAUDE.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/textura-agency/next16-claude-starter"
     },
     {
       "name": "ai-design-vault",
@@ -147,7 +255,12 @@
       "license": "Unlicense",
       "install": "git clone https://github.com/textura-agency/ai-design-vault",
       "run": null,
-      "card": "https://design.oryks.org/items/ai-design-vault.md"
+      "card": "https://design.oryks.org/items/ai-design-vault.md",
+      "page": "https://design.oryks.org/items/ai-design-vault.md",
+      "read": "https://raw.githubusercontent.com/textura-agency/ai-design-vault/main/CLAUDE.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/textura-agency/ai-design-vault"
     },
     {
       "name": "Karpathy-Inspired Guidelines (andrej-karpathy-skills)",
@@ -162,7 +275,12 @@
       "license": "MIT (claimed in README; no license file)",
       "install": "npx skills add multica-ai/andrej-karpathy-skills",
       "run": null,
-      "card": "https://design.oryks.org/items/andrej-karpathy-skills.md"
+      "card": "https://design.oryks.org/items/andrej-karpathy-skills.md",
+      "page": "https://design.oryks.org/items/andrej-karpathy-skills.md",
+      "read": "https://raw.githubusercontent.com/multica-ai/andrej-karpathy-skills/main/skills/karpathy-guidelines/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/multica-ai/andrej-karpathy-skills/tree/main/skills/karpathy-guidelines"
     },
     {
       "name": "Ponytail",
@@ -176,7 +294,12 @@
       "license": "MIT",
       "install": "npx skills add DietrichGebert/ponytail",
       "run": null,
-      "card": "https://design.oryks.org/items/ponytail.md"
+      "card": "https://design.oryks.org/items/ponytail.md",
+      "page": "https://design.oryks.org/items/ponytail.md",
+      "read": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/skills/ponytail/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail"
     },
     {
       "name": "Caveman",
@@ -190,7 +313,12 @@
       "license": "Apache-2.0",
       "install": "npx skills add JuliusBrussee/caveman -g",
       "run": null,
-      "card": "https://design.oryks.org/items/caveman.md"
+      "card": "https://design.oryks.org/items/caveman.md",
+      "page": "https://design.oryks.org/items/caveman.md",
+      "read": "https://raw.githubusercontent.com/JuliusBrussee/caveman/main/skills/caveman/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/JuliusBrussee/caveman/tree/main/skills/caveman"
     },
     {
       "name": "antialgorithm",
@@ -205,7 +333,14 @@
       "license": "MIT",
       "install": "npx skills add mankidev/antialgorithm",
       "run": null,
-      "card": "https://design.oryks.org/items/antialgorithm.md"
+      "card": "https://design.oryks.org/items/antialgorithm.md",
+      "page": "https://design.oryks.org/items/antialgorithm.md",
+      "read": "https://raw.githubusercontent.com/mankidev/antialgorithm/main/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/mankidev/antialgorithm/main/visuals.md"
+      ],
+      "folder": "https://github.com/mankidev/antialgorithm"
     },
     {
       "name": "Remotion Agent Skills",
@@ -219,7 +354,25 @@
       "license": "Proprietary — custom source-available Remotion License; no license file in the skills repo",
       "install": "npx skills add remotion-dev/skills",
       "run": null,
-      "card": "https://design.oryks.org/items/remotion-skills.md"
+      "card": "https://design.oryks.org/items/remotion-skills.md",
+      "page": "https://design.oryks.org/items/remotion-skills.md",
+      "read": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-best-practices/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-best-practices/remotion-captions/REFERENCE.md",
+        "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-best-practices/remotion-create/REFERENCE.md",
+        "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-best-practices/remotion-docs/REFERENCE.md",
+        "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-best-practices/remotion-elements/REFERENCE.md",
+        "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-best-practices/remotion-interactivity/REFERENCE.md",
+        "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-best-practices/remotion-license/REFERENCE.md",
+        "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-best-practices/remotion-maps/REFERENCE.md",
+        "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-best-practices/remotion-markup/REFERENCE.md",
+        "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-best-practices/remotion-markup/remotion-maps/REFERENCE.md",
+        "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-best-practices/remotion-multimedia/REFERENCE.md",
+        "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-best-practices/remotion-render/REFERENCE.md",
+        "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-best-practices/remotion-saas/REFERENCE.md"
+      ],
+      "folder": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-best-practices"
     },
     {
       "name": "AutoAE",
@@ -233,7 +386,14 @@
       "license": "Proprietary service (its command-line tool is MIT)",
       "install": "npx skills add https://autoae.online",
       "run": null,
-      "card": "https://design.oryks.org/items/autoae.md"
+      "card": "https://design.oryks.org/items/autoae.md",
+      "page": "https://design.oryks.org/items/autoae.md",
+      "read": "https://autoae.online/.well-known/agent-skills/autoae/SKILL.md",
+      "then": null,
+      "references": [
+        "https://autoae.online/.well-known/agent-skills/body.md"
+      ],
+      "folder": "https://autoae.online"
     },
     {
       "name": "Stashbase Skills",
@@ -247,7 +407,14 @@
       "license": "MIT",
       "install": "npx skills add stashbase/skills",
       "run": null,
-      "card": "https://design.oryks.org/items/stashbase-skills.md"
+      "card": "https://design.oryks.org/items/stashbase-skills.md",
+      "page": "https://design.oryks.org/items/stashbase-skills.md",
+      "read": "https://raw.githubusercontent.com/stashbase/skills/main/skills/stashbase-profiles/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/stashbase/skills/main/skills/stashbase-profiles/references/syntax.md"
+      ],
+      "folder": "https://github.com/stashbase/skills/tree/main/skills/stashbase-profiles"
     },
     {
       "name": "MotionSites Cinematic Web Builder",
@@ -262,21 +429,63 @@
       "license": "MIT, except the Web Builder skill's example prompts and media (© MotionSites: fine in your own and client sites, no resale or redistribution)",
       "install": "/plugin marketplace add Motionsites-AI/claude-skill\n/plugin install motionsites-web-builder@motionsites",
       "run": null,
-      "card": "https://design.oryks.org/items/motionsites-web-builder.md"
+      "card": "https://design.oryks.org/items/motionsites-web-builder.md",
+      "page": "https://design.oryks.org/items/motionsites-web-builder.md",
+      "read": "https://raw.githubusercontent.com/Motionsites-AI/claude-skill/main/plugins/motionsites-web-builder/skills/motionsites-web-builder/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/Motionsites-AI/claude-skill/main/plugins/motionsites-web-builder/skills/motionsites-web-builder/references/builders.md",
+        "https://raw.githubusercontent.com/Motionsites-AI/claude-skill/main/plugins/motionsites-web-builder/skills/motionsites-web-builder/references/techniques/INDEX.md",
+        "https://raw.githubusercontent.com/Motionsites-AI/claude-skill/main/plugins/motionsites-web-builder/skills/motionsites-web-builder/references/assets.md",
+        "https://raw.githubusercontent.com/Motionsites-AI/claude-skill/main/plugins/motionsites-web-builder/skills/motionsites-web-builder/media/MEDIA.md",
+        "https://raw.githubusercontent.com/Motionsites-AI/claude-skill/main/plugins/motionsites-web-builder/skills/motionsites-web-builder/references/spec-template.md",
+        "https://raw.githubusercontent.com/Motionsites-AI/claude-skill/main/plugins/motionsites-web-builder/skills/motionsites-web-builder/references/review.md",
+        "https://raw.githubusercontent.com/Motionsites-AI/claude-skill/main/plugins/motionsites-web-builder/skills/motionsites-web-builder/references/craft.md"
+      ],
+      "folder": "https://github.com/Motionsites-AI/claude-skill/tree/main/plugins/motionsites-web-builder/skills/motionsites-web-builder"
     },
     {
-      "name": "animate",
-      "pack": "Emil Kowalski skills",
-      "does": "Builds one animation from scratch: whether to animate at all, then tool, properties, curve, duration, interruption and exit.",
+      "name": "IP as Logo",
+      "pack": null,
+      "does": "Creates original square logos in two styles: a simple friendly mascot, or a softly lit app icon. It asks about the product, proposes subjects, then makes the images.",
       "jobs": [
-        "motion-craft"
+        "logos"
+      ],
+      "needs": "An image model such as GPT Image 2 or Nano Banana",
+      "tokens": 5400,
+      "license": "MIT",
+      "install": "npx skills@latest add s1dashu/ip-as-logo-skill",
+      "run": null,
+      "card": "https://design.oryks.org/items/ip-as-logo.md",
+      "page": "https://design.oryks.org/items/ip-as-logo.md",
+      "read": "https://raw.githubusercontent.com/s1dashu/ip-as-logo-skill/main/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/s1dashu/ip-as-logo-skill"
+    },
+    {
+      "name": "emil-design-eng",
+      "pack": "Emil Kowalski skills",
+      "does": "The main skill: builds and polishes one piece of UI. Decides whether to animate at all, then the curve, duration, exit and small details such as press states and popover origin.",
+      "jobs": [
+        "motion-craft",
+        "polish"
       ],
       "needs": null,
-      "tokens": 3000,
+      "tokens": 3700,
       "license": "MIT",
-      "install": "npx skills@latest add emilkowalski/skills --skill animate",
+      "install": "npx skills@latest add emilkowalski/skills --skill emil-design-eng",
       "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/emil-design-eng.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/emil-design-eng/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/pick-ui-library/SKILL.md",
+        "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/emil-design-eng/RECIPES.md",
+        "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/emil-design-eng/TECHNIQUES.md"
+      ],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/emil-design-eng"
     },
     {
       "name": "choreograph",
@@ -290,7 +499,14 @@
       "license": "MIT",
       "install": "npx skills@latest add emilkowalski/skills --skill choreograph",
       "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/choreograph.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/choreograph/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/choreograph/RECIPES.md"
+      ],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/choreograph"
     },
     {
       "name": "gestures",
@@ -304,7 +520,14 @@
       "license": "MIT",
       "install": "npx skills@latest add emilkowalski/skills --skill gestures",
       "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/gestures.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/gestures/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/pick-ui-library/SKILL.md"
+      ],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/gestures"
     },
     {
       "name": "apple-design",
@@ -318,105 +541,12 @@
       "license": "MIT",
       "install": "npx skills@latest add emilkowalski/skills --skill apple-design",
       "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
-    },
-    {
-      "name": "animation-performance",
-      "pack": "Emil Kowalski skills",
-      "does": "Finds why a web animation drops frames and moves it to cheap properties off the main thread.",
-      "jobs": [
-        "fix-motion"
-      ],
-      "needs": null,
-      "tokens": 3500,
-      "license": "MIT",
-      "install": "npx skills@latest add emilkowalski/skills --skill animation-performance",
-      "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
-    },
-    {
-      "name": "interrupt-ui",
-      "pack": "Emil Kowalski skills",
-      "does": "Interrupts every animation halfway, finds the ones that jump, restart or block clicks, and fixes them.",
-      "jobs": [
-        "fix-motion"
-      ],
-      "needs": null,
-      "tokens": 1300,
-      "license": "MIT",
-      "install": "npx skills@latest add emilkowalski/skills --skill interrupt-ui",
-      "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
-    },
-    {
-      "name": "remove-animations",
-      "pack": "Emil Kowalski skills",
-      "does": "Takes out motion an interface does not need. Only subtracts, never adds or retunes.",
-      "jobs": [
-        "fix-motion"
-      ],
-      "needs": null,
-      "tokens": 2900,
-      "license": "MIT",
-      "install": "npx skills@latest add emilkowalski/skills --skill remove-animations",
-      "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
-    },
-    {
-      "name": "find-animation-opportunities",
-      "pack": "Emil Kowalski skills",
-      "does": "Lists places that should animate but do not, with exact values. Report only.",
-      "jobs": [
-        "motion-craft"
-      ],
-      "needs": null,
-      "tokens": 2500,
-      "license": "MIT",
-      "install": "npx skills@latest add emilkowalski/skills --skill find-animation-opportunities",
-      "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
-    },
-    {
-      "name": "improve-animations",
-      "pack": "Emil Kowalski skills",
-      "does": "Audits all motion in a codebase and writes fix plans for other agents. Does not edit code.",
-      "jobs": [
-        "fix-motion"
-      ],
-      "needs": null,
-      "tokens": 2200,
-      "license": "MIT",
-      "install": "npx skills@latest add emilkowalski/skills --skill improve-animations",
-      "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
-    },
-    {
-      "name": "review-animations",
-      "pack": "Emil Kowalski skills",
-      "does": "Strict review of motion code in a change, against a high bar.",
-      "jobs": [
-        "fix-motion"
-      ],
-      "needs": null,
-      "tokens": 2100,
-      "license": "MIT",
-      "install": "npx skills@latest add emilkowalski/skills --skill review-animations",
-      "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
-    },
-    {
-      "name": "emil-design-eng",
-      "pack": "Emil Kowalski skills",
-      "does": "General UI polish: press and hover states, popover origin, tooltip timing, drag details. For when no narrower skill fits.",
-      "jobs": [
-        "polish"
-      ],
-      "needs": null,
-      "tokens": 7000,
-      "license": "MIT",
-      "install": "npx skills@latest add emilkowalski/skills --skill emil-design-eng",
-      "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/apple-design.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/apple-design/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/apple-design"
     },
     {
       "name": "break-ui",
@@ -430,7 +560,14 @@
       "license": "MIT",
       "install": "npx skills@latest add emilkowalski/skills --skill break-ui",
       "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/break-ui.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/break-ui/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/break-ui/CATALOG.md"
+      ],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/break-ui"
     },
     {
       "name": "fix-layout-shift",
@@ -444,7 +581,14 @@
       "license": "MIT",
       "install": "npx skills@latest add emilkowalski/skills --skill fix-layout-shift",
       "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/fix-layout-shift.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/fix-layout-shift/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/fix-layout-shift/CATALOG.md"
+      ],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/fix-layout-shift"
     },
     {
       "name": "mobile-native",
@@ -458,7 +602,12 @@
       "license": "MIT",
       "install": "npx skills@latest add emilkowalski/skills --skill mobile-native",
       "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/mobile-native.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/mobile-native/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/mobile-native"
     },
     {
       "name": "animate-expo",
@@ -472,7 +621,14 @@
       "license": "MIT",
       "install": "npx skills@latest add emilkowalski/skills --skill animate-expo",
       "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/animate-expo.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/animate-expo/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/animate-expo/RECIPES.md"
+      ],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/animate-expo"
     },
     {
       "name": "prototype",
@@ -486,7 +642,14 @@
       "license": "MIT",
       "install": "npx skills@latest add emilkowalski/skills --skill prototype",
       "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/emil-prototype.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/prototype/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/prototype/PICKER.md"
+      ],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/prototype"
     },
     {
       "name": "ui-research",
@@ -500,7 +663,12 @@
       "license": "MIT",
       "install": "npx skills@latest add emilkowalski/skills --skill ui-research",
       "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/ui-research.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/ui-research/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/ui-research"
     },
     {
       "name": "pick-ui-library",
@@ -512,7 +680,12 @@
       "license": "MIT",
       "install": "npx skills@latest add emilkowalski/skills --skill pick-ui-library",
       "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/pick-ui-library.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/pick-ui-library/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/pick-ui-library"
     },
     {
       "name": "animation-vocabulary",
@@ -526,7 +699,12 @@
       "license": "MIT",
       "install": "npx skills@latest add emilkowalski/skills --skill animation-vocabulary",
       "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/animation-vocabulary.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/animation-vocabulary/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/animation-vocabulary"
     },
     {
       "name": "learn-taste",
@@ -540,7 +718,12 @@
       "license": "MIT",
       "install": "npx skills@latest add emilkowalski/skills --skill learn-taste",
       "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/learn-taste.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/learn-taste/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/learn-taste"
     },
     {
       "name": "ask-sonner",
@@ -554,7 +737,14 @@
       "license": "MIT",
       "install": "npx skills@latest add emilkowalski/skills --skill ask-sonner",
       "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/ask-sonner.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/ask-sonner/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/ask-sonner/API.md"
+      ],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/ask-sonner"
     },
     {
       "name": "ask-emil",
@@ -566,7 +756,12 @@
       "license": "MIT",
       "install": "npx skills@latest add emilkowalski/skills --skill ask-emil",
       "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/ask-emil.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/ask-emil/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/ask-emil"
     },
     {
       "name": "write-swift",
@@ -578,7 +773,153 @@
       "license": "MIT",
       "install": "npx skills@latest add emilkowalski/skills --skill write-swift",
       "run": null,
-      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md"
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/write-swift.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/write-swift/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/write-swift"
+    },
+    {
+      "name": "improve-animations performance",
+      "pack": "Emil Kowalski skills",
+      "does": "Finds why a web animation drops frames and moves it to cheap properties off the main thread.",
+      "jobs": [
+        "fix-motion"
+      ],
+      "needs": null,
+      "tokens": 4500,
+      "license": "MIT",
+      "install": "npx skills@latest add emilkowalski/skills --skill improve-animations",
+      "run": null,
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/improve-animations-performance.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/improve-animations/SKILL.md",
+      "then": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/improve-animations/PERFORMANCE.md",
+      "references": [],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/improve-animations"
+    },
+    {
+      "name": "improve-animations interrupt",
+      "pack": "Emil Kowalski skills",
+      "does": "Interrupts every animation halfway, finds the ones that jump, restart or block clicks, and fixes them.",
+      "jobs": [
+        "fix-motion"
+      ],
+      "needs": null,
+      "tokens": 2250,
+      "license": "MIT",
+      "install": "npx skills@latest add emilkowalski/skills --skill improve-animations",
+      "run": null,
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/improve-animations-interrupt.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/improve-animations/SKILL.md",
+      "then": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/improve-animations/INTERRUPT.md",
+      "references": [],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/improve-animations"
+    },
+    {
+      "name": "improve-animations remove",
+      "pack": "Emil Kowalski skills",
+      "does": "Takes out motion an interface does not need. Only subtracts, never adds or retunes.",
+      "jobs": [
+        "fix-motion"
+      ],
+      "needs": null,
+      "tokens": 3750,
+      "license": "MIT",
+      "install": "npx skills@latest add emilkowalski/skills --skill improve-animations",
+      "run": null,
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/improve-animations-remove.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/improve-animations/SKILL.md",
+      "then": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/improve-animations/REMOVE.md",
+      "references": [],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/improve-animations"
+    },
+    {
+      "name": "improve-animations find",
+      "pack": "Emil Kowalski skills",
+      "does": "Lists places that should animate but do not, with exact values. Report only.",
+      "jobs": [
+        "motion-craft"
+      ],
+      "needs": null,
+      "tokens": 3400,
+      "license": "MIT",
+      "install": "npx skills@latest add emilkowalski/skills --skill improve-animations",
+      "run": null,
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/improve-animations-find.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/improve-animations/SKILL.md",
+      "then": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/improve-animations/FIND.md",
+      "references": [
+        "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/improve-animations/RULES.md"
+      ],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/improve-animations"
+    },
+    {
+      "name": "improve-animations audit",
+      "pack": "Emil Kowalski skills",
+      "does": "Audits all motion in a codebase and writes fix plans for other agents. Does not edit code.",
+      "jobs": [
+        "fix-motion"
+      ],
+      "needs": null,
+      "tokens": 3100,
+      "license": "MIT",
+      "install": "npx skills@latest add emilkowalski/skills --skill improve-animations",
+      "run": null,
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/improve-animations-audit.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/improve-animations/SKILL.md",
+      "then": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/improve-animations/AUDIT.md",
+      "references": [
+        "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/improve-animations/PLAN-TEMPLATE.md",
+        "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/improve-animations/REVIEW.md",
+        "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/improve-animations/RULES.md"
+      ],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/improve-animations"
+    },
+    {
+      "name": "improve-animations review",
+      "pack": "Emil Kowalski skills",
+      "does": "Strict review of motion code in a change, against a high bar. Report only.",
+      "jobs": [
+        "fix-motion"
+      ],
+      "needs": null,
+      "tokens": 3300,
+      "license": "MIT",
+      "install": "npx skills@latest add emilkowalski/skills --skill improve-animations",
+      "run": null,
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/improve-animations-review.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/improve-animations/SKILL.md",
+      "then": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/improve-animations/REVIEW.md",
+      "references": [
+        "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/improve-animations/RULES.md"
+      ],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/improve-animations"
+    },
+    {
+      "name": "find-me-a-prompt",
+      "pack": "Emil Kowalski skills",
+      "does": "Finds which of 18 ready prompts from aiforui.dev fits your project, then runs the one you pick.",
+      "jobs": [],
+      "needs": null,
+      "tokens": 2300,
+      "license": "MIT",
+      "install": "npx skills@latest add emilkowalski/skills --skill find-me-a-prompt",
+      "run": null,
+      "card": "https://design.oryks.org/items/emil-kowalski-skills-incl-apple-design.md",
+      "page": "https://design.oryks.org/items/find-me-a-prompt.md",
+      "read": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/find-me-a-prompt/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/find-me-a-prompt/PROMPTS.md"
+      ],
+      "folder": "https://github.com/emilkowalski/skills/tree/main/skills/find-me-a-prompt"
     },
     {
       "name": "better-interface",
@@ -592,7 +933,14 @@
       "license": "MIT",
       "install": "npx skills add jakubkrehel/skills --skill better-interface",
       "run": null,
-      "card": "https://design.oryks.org/items/jakubkrehel-skills.md"
+      "card": "https://design.oryks.org/items/jakubkrehel-skills.md",
+      "page": "https://design.oryks.org/items/better-interface.md",
+      "read": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-interface/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-interface/review-format.md"
+      ],
+      "folder": "https://github.com/jakubkrehel/skills/tree/main/skills/better-interface"
     },
     {
       "name": "interface-review",
@@ -606,7 +954,15 @@
       "license": "MIT",
       "install": "npx skills add jakubkrehel/skills --skill interface-review",
       "run": null,
-      "card": "https://design.oryks.org/items/jakubkrehel-skills.md"
+      "card": "https://design.oryks.org/items/jakubkrehel-skills.md",
+      "page": "https://design.oryks.org/items/interface-review.md",
+      "read": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/interface-review/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/interface-review/scope-resolution.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/interface-review/removed-signals.md"
+      ],
+      "folder": "https://github.com/jakubkrehel/skills/tree/main/skills/interface-review"
     },
     {
       "name": "better-ui",
@@ -620,7 +976,16 @@
       "license": "MIT",
       "install": "npx skills add jakubkrehel/skills --skill better-ui",
       "run": null,
-      "card": "https://design.oryks.org/items/jakubkrehel-skills.md"
+      "card": "https://design.oryks.org/items/jakubkrehel-skills.md",
+      "page": "https://design.oryks.org/items/better-ui.md",
+      "read": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-ui/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-ui/surfaces.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-ui/icons.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-ui/reporting.md"
+      ],
+      "folder": "https://github.com/jakubkrehel/skills/tree/main/skills/better-ui"
     },
     {
       "name": "better-layout",
@@ -635,7 +1000,16 @@
       "license": "MIT",
       "install": "npx skills add jakubkrehel/skills --skill better-layout",
       "run": null,
-      "card": "https://design.oryks.org/items/jakubkrehel-skills.md"
+      "card": "https://design.oryks.org/items/jakubkrehel-skills.md",
+      "page": "https://design.oryks.org/items/better-layout.md",
+      "read": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-layout/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-layout/grouping-and-alignment.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-layout/spacing-and-adaptivity.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-layout/reporting.md"
+      ],
+      "folder": "https://github.com/jakubkrehel/skills/tree/main/skills/better-layout"
     },
     {
       "name": "better-typography",
@@ -649,7 +1023,20 @@
       "license": "MIT",
       "install": "npx skills add jakubkrehel/skills --skill better-typography",
       "run": null,
-      "card": "https://design.oryks.org/items/jakubkrehel-skills.md"
+      "card": "https://design.oryks.org/items/jakubkrehel-skills.md",
+      "page": "https://design.oryks.org/items/better-typography.md",
+      "read": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-typography/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-typography/css-cheat-sheet.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-typography/choosing-fonts.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-typography/variable-fonts-and-opentype.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-typography/spacing-and-sizing.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-typography/wrapping-and-punctuation.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-typography/details-and-accessibility.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-typography/reporting.md"
+      ],
+      "folder": "https://github.com/jakubkrehel/skills/tree/main/skills/better-typography"
     },
     {
       "name": "better-colors",
@@ -663,7 +1050,20 @@
       "license": "MIT",
       "install": "npx skills add jakubkrehel/skills --skill better-colors",
       "run": null,
-      "card": "https://design.oryks.org/items/jakubkrehel-skills.md"
+      "card": "https://design.oryks.org/items/jakubkrehel-skills.md",
+      "page": "https://design.oryks.org/items/better-colors.md",
+      "read": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-colors/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-colors/color-formats.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-colors/palette-structure.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-colors/token-naming.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-colors/palette-generation.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-colors/color-usage.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-colors/contrast.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-colors/reporting.md"
+      ],
+      "folder": "https://github.com/jakubkrehel/skills/tree/main/skills/better-colors"
     },
     {
       "name": "better-writing",
@@ -677,7 +1077,15 @@
       "license": "MIT",
       "install": "npx skills add jakubkrehel/skills --skill better-writing",
       "run": null,
-      "card": "https://design.oryks.org/items/jakubkrehel-skills.md"
+      "card": "https://design.oryks.org/items/jakubkrehel-skills.md",
+      "page": "https://design.oryks.org/items/better-writing.md",
+      "read": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-writing/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-writing/patterns.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-writing/reporting.md"
+      ],
+      "folder": "https://github.com/jakubkrehel/skills/tree/main/skills/better-writing"
     },
     {
       "name": "better-motion",
@@ -691,7 +1099,21 @@
       "license": "MIT",
       "install": "npx skills add jakubkrehel/skills --skill better-motion",
       "run": null,
-      "card": "https://design.oryks.org/items/jakubkrehel-skills.md"
+      "card": "https://design.oryks.org/items/jakubkrehel-skills.md",
+      "page": "https://design.oryks.org/items/better-motion.md",
+      "read": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-motion/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-motion/transitions.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-motion/enter-exit.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-motion/icon-transitions.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-motion/layout-animation.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-motion/drag.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-motion/performance.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-motion/slow-motion.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-motion/reporting.md"
+      ],
+      "folder": "https://github.com/jakubkrehel/skills/tree/main/skills/better-motion"
     },
     {
       "name": "better-accessibility",
@@ -705,7 +1127,20 @@
       "license": "MIT",
       "install": "npx skills add jakubkrehel/skills --skill better-accessibility",
       "run": null,
-      "card": "https://design.oryks.org/items/jakubkrehel-skills.md"
+      "card": "https://design.oryks.org/items/jakubkrehel-skills.md",
+      "page": "https://design.oryks.org/items/better-accessibility.md",
+      "read": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-accessibility/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-accessibility/reporting.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-accessibility/semantics-and-aria.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-accessibility/focus-and-keyboard.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-accessibility/hit-areas.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-accessibility/forms.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-accessibility/motion-and-zoom.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-accessibility/screen-readers.md"
+      ],
+      "folder": "https://github.com/jakubkrehel/skills/tree/main/skills/better-accessibility"
     },
     {
       "name": "viewport-audit",
@@ -719,7 +1154,18 @@
       "license": "MIT",
       "install": "npx skills add jakubkrehel/skills --skill viewport-audit",
       "run": null,
-      "card": "https://design.oryks.org/items/jakubkrehel-skills.md"
+      "card": "https://design.oryks.org/items/jakubkrehel-skills.md",
+      "page": "https://design.oryks.org/items/viewport-audit.md",
+      "read": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/viewport-audit/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/viewport-audit/browsers.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/viewport-audit/checks.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/viewport-audit/reporting.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/viewport-audit/regression-test.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/viewport-audit/no-browser.md"
+      ],
+      "folder": "https://github.com/jakubkrehel/skills/tree/main/skills/viewport-audit"
     },
     {
       "name": "build-design",
@@ -733,7 +1179,14 @@
       "license": "MIT",
       "install": "npx skills add jakubkrehel/skills --skill build-design",
       "run": null,
-      "card": "https://design.oryks.org/items/jakubkrehel-skills.md"
+      "card": "https://design.oryks.org/items/jakubkrehel-skills.md",
+      "page": "https://design.oryks.org/items/build-design.md",
+      "read": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/build-design/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/build-design/figma.md"
+      ],
+      "folder": "https://github.com/jakubkrehel/skills/tree/main/skills/build-design"
     },
     {
       "name": "state-machine",
@@ -747,7 +1200,14 @@
       "license": "MIT",
       "install": "npx skills add jakubkrehel/skills --skill state-machine",
       "run": null,
-      "card": "https://design.oryks.org/items/jakubkrehel-skills.md"
+      "card": "https://design.oryks.org/items/jakubkrehel-skills.md",
+      "page": "https://design.oryks.org/items/state-machine.md",
+      "read": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/state-machine/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/state-machine/switcher.md"
+      ],
+      "folder": "https://github.com/jakubkrehel/skills/tree/main/skills/state-machine"
     },
     {
       "name": "break",
@@ -761,7 +1221,14 @@
       "license": "MIT",
       "install": "npx skills add jakubkrehel/skills --skill break",
       "run": null,
-      "card": "https://design.oryks.org/items/jakubkrehel-skills.md"
+      "card": "https://design.oryks.org/items/jakubkrehel-skills.md",
+      "page": "https://design.oryks.org/items/break.md",
+      "read": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/break/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/break/scenarios.md"
+      ],
+      "folder": "https://github.com/jakubkrehel/skills/tree/main/skills/break"
     },
     {
       "name": "variant",
@@ -775,7 +1242,14 @@
       "license": "MIT",
       "install": "npx skills add jakubkrehel/skills --skill variant",
       "run": null,
-      "card": "https://design.oryks.org/items/jakubkrehel-skills.md"
+      "card": "https://design.oryks.org/items/jakubkrehel-skills.md",
+      "page": "https://design.oryks.org/items/variant.md",
+      "read": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/variant/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/variant/picker.md"
+      ],
+      "folder": "https://github.com/jakubkrehel/skills/tree/main/skills/variant"
     },
     {
       "name": "explain-interface",
@@ -789,7 +1263,17 @@
       "license": "MIT",
       "install": "npx skills add jakubkrehel/skills --skill explain-interface",
       "run": null,
-      "card": "https://design.oryks.org/items/jakubkrehel-skills.md"
+      "card": "https://design.oryks.org/items/jakubkrehel-skills.md",
+      "page": "https://design.oryks.org/items/explain-interface.md",
+      "read": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/explain-interface/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/explain-interface/read-the-system.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/explain-interface/find-the-effect.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/explain-interface/no-browser.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/explain-interface/from-an-image.md"
+      ],
+      "folder": "https://github.com/jakubkrehel/skills/tree/main/skills/explain-interface"
     },
     {
       "name": "upskill",
@@ -803,7 +1287,15 @@
       "license": "MIT",
       "install": "npx skills add jakubkrehel/skills --skill upskill",
       "run": null,
-      "card": "https://design.oryks.org/items/jakubkrehel-skills.md"
+      "card": "https://design.oryks.org/items/jakubkrehel-skills.md",
+      "page": "https://design.oryks.org/items/upskill.md",
+      "read": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/upskill/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/upskill/sources.md",
+        "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/upskill/reader-brief.md"
+      ],
+      "folder": "https://github.com/jakubkrehel/skills/tree/main/skills/upskill"
     },
     {
       "name": "afk",
@@ -815,7 +1307,12 @@
       "license": "MIT",
       "install": "npx skills add jakubkrehel/skills --skill afk",
       "run": null,
-      "card": "https://design.oryks.org/items/jakubkrehel-skills.md"
+      "card": "https://design.oryks.org/items/jakubkrehel-skills.md",
+      "page": "https://design.oryks.org/items/afk.md",
+      "read": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/afk/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/jakubkrehel/skills/tree/main/skills/afk"
     },
     {
       "name": "baseline-ui",
@@ -830,7 +1327,12 @@
       "license": "MIT",
       "install": "npx skills add ibelick/skills --skill baseline-ui",
       "run": null,
-      "card": "https://design.oryks.org/items/ibelick-skills.md"
+      "card": "https://design.oryks.org/items/ibelick-skills.md",
+      "page": "https://design.oryks.org/items/baseline-ui.md",
+      "read": "https://raw.githubusercontent.com/ibelick/skills/main/skills/baseline-ui/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/ibelick/skills/tree/main/skills/baseline-ui"
     },
     {
       "name": "improve-ui",
@@ -844,7 +1346,14 @@
       "license": "MIT",
       "install": "npx skills add ibelick/skills --skill improve-ui",
       "run": null,
-      "card": "https://design.oryks.org/items/ibelick-skills.md"
+      "card": "https://design.oryks.org/items/ibelick-skills.md",
+      "page": "https://design.oryks.org/items/improve-ui.md",
+      "read": "https://raw.githubusercontent.com/ibelick/skills/main/skills/improve-ui/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/ibelick/skills/main/skills/improve-ui/references/plan-template.md"
+      ],
+      "folder": "https://github.com/ibelick/skills/tree/main/skills/improve-ui"
     },
     {
       "name": "fixing-accessibility",
@@ -858,7 +1367,12 @@
       "license": "MIT",
       "install": "npx skills add ibelick/skills --skill fixing-accessibility",
       "run": null,
-      "card": "https://design.oryks.org/items/ibelick-skills.md"
+      "card": "https://design.oryks.org/items/ibelick-skills.md",
+      "page": "https://design.oryks.org/items/fixing-accessibility.md",
+      "read": "https://raw.githubusercontent.com/ibelick/skills/main/skills/fixing-accessibility/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/ibelick/skills/tree/main/skills/fixing-accessibility"
     },
     {
       "name": "fixing-motion-performance",
@@ -872,7 +1386,12 @@
       "license": "MIT",
       "install": "npx skills add ibelick/skills --skill fixing-motion-performance",
       "run": null,
-      "card": "https://design.oryks.org/items/ibelick-skills.md"
+      "card": "https://design.oryks.org/items/ibelick-skills.md",
+      "page": "https://design.oryks.org/items/fixing-motion-performance.md",
+      "read": "https://raw.githubusercontent.com/ibelick/skills/main/skills/fixing-motion-performance/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/ibelick/skills/tree/main/skills/fixing-motion-performance"
     },
     {
       "name": "fixing-metadata",
@@ -886,7 +1405,12 @@
       "license": "MIT",
       "install": "npx skills add ibelick/skills --skill fixing-metadata",
       "run": null,
-      "card": "https://design.oryks.org/items/ibelick-skills.md"
+      "card": "https://design.oryks.org/items/ibelick-skills.md",
+      "page": "https://design.oryks.org/items/fixing-metadata.md",
+      "read": "https://raw.githubusercontent.com/ibelick/skills/main/skills/fixing-metadata/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/ibelick/skills/tree/main/skills/fixing-metadata"
     },
     {
       "name": "create-design-md",
@@ -900,7 +1424,12 @@
       "license": "MIT",
       "install": "npx skills add ibelick/skills --skill create-design-md",
       "run": null,
-      "card": "https://design.oryks.org/items/ibelick-skills.md"
+      "card": "https://design.oryks.org/items/ibelick-skills.md",
+      "page": "https://design.oryks.org/items/create-design-md.md",
+      "read": "https://raw.githubusercontent.com/ibelick/skills/main/skills/create-design-md/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/ibelick/skills/tree/main/skills/create-design-md"
     },
     {
       "name": "extract-taste",
@@ -914,7 +1443,14 @@
       "license": "MIT",
       "install": "npx skills add ibelick/skills --skill extract-taste",
       "run": null,
-      "card": "https://design.oryks.org/items/ibelick-skills.md"
+      "card": "https://design.oryks.org/items/ibelick-skills.md",
+      "page": "https://design.oryks.org/items/extract-taste.md",
+      "read": "https://raw.githubusercontent.com/ibelick/skills/main/skills/extract-taste/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/ibelick/skills/main/skills/refine-taste/SKILL.md"
+      ],
+      "folder": "https://github.com/ibelick/skills/tree/main/skills/extract-taste"
     },
     {
       "name": "refine-taste",
@@ -926,7 +1462,14 @@
       "license": "MIT",
       "install": "npx skills add ibelick/skills --skill refine-taste",
       "run": null,
-      "card": "https://design.oryks.org/items/ibelick-skills.md"
+      "card": "https://design.oryks.org/items/ibelick-skills.md",
+      "page": "https://design.oryks.org/items/refine-taste.md",
+      "read": "https://raw.githubusercontent.com/ibelick/skills/main/skills/refine-taste/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/ibelick/skills/main/skills/extract-taste/SKILL.md"
+      ],
+      "folder": "https://github.com/ibelick/skills/tree/main/skills/refine-taste"
     },
     {
       "name": "find-references",
@@ -940,7 +1483,12 @@
       "license": "MIT",
       "install": "npx skills add ibelick/skills --skill find-references",
       "run": null,
-      "card": "https://design.oryks.org/items/ibelick-skills.md"
+      "card": "https://design.oryks.org/items/ibelick-skills.md",
+      "page": "https://design.oryks.org/items/find-references.md",
+      "read": "https://raw.githubusercontent.com/ibelick/skills/main/skills/find-references/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/ibelick/skills/tree/main/skills/find-references"
     },
     {
       "name": "component-canvas",
@@ -954,7 +1502,12 @@
       "license": "MIT",
       "install": "npx skills add ibelick/skills --skill component-canvas",
       "run": null,
-      "card": "https://design.oryks.org/items/ibelick-skills.md"
+      "card": "https://design.oryks.org/items/ibelick-skills.md",
+      "page": "https://design.oryks.org/items/component-canvas.md",
+      "read": "https://raw.githubusercontent.com/ibelick/skills/main/skills/component-canvas/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/ibelick/skills/tree/main/skills/component-canvas"
     },
     {
       "name": "create-canvas",
@@ -966,7 +1519,12 @@
       "license": "MIT",
       "install": "npx skills add ibelick/skills --skill create-canvas",
       "run": null,
-      "card": "https://design.oryks.org/items/ibelick-skills.md"
+      "card": "https://design.oryks.org/items/ibelick-skills.md",
+      "page": "https://design.oryks.org/items/create-canvas.md",
+      "read": "https://raw.githubusercontent.com/ibelick/skills/main/skills/create-canvas/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/ibelick/skills/tree/main/skills/create-canvas"
     },
     {
       "name": "device-frames",
@@ -980,7 +1538,12 @@
       "license": "MIT",
       "install": "npx skills add ibelick/skills --skill device-frames",
       "run": null,
-      "card": "https://design.oryks.org/items/ibelick-skills.md"
+      "card": "https://design.oryks.org/items/ibelick-skills.md",
+      "page": "https://design.oryks.org/items/device-frames.md",
+      "read": "https://raw.githubusercontent.com/ibelick/skills/main/skills/device-frames/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/ibelick/skills/tree/main/skills/device-frames"
     },
     {
       "name": "photographing-software",
@@ -994,7 +1557,12 @@
       "license": "MIT",
       "install": "npx skills add ibelick/skills --skill photographing-software",
       "run": null,
-      "card": "https://design.oryks.org/items/ibelick-skills.md"
+      "card": "https://design.oryks.org/items/ibelick-skills.md",
+      "page": "https://design.oryks.org/items/photographing-software.md",
+      "read": "https://raw.githubusercontent.com/ibelick/skills/main/skills/photographing-software/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/ibelick/skills/tree/main/skills/photographing-software"
     },
     {
       "name": "filming-software",
@@ -1008,7 +1576,12 @@
       "license": "MIT",
       "install": "npx skills add ibelick/skills --skill filming-software",
       "run": null,
-      "card": "https://design.oryks.org/items/ibelick-skills.md"
+      "card": "https://design.oryks.org/items/ibelick-skills.md",
+      "page": "https://design.oryks.org/items/filming-software.md",
+      "read": "https://raw.githubusercontent.com/ibelick/skills/main/skills/filming-software/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/ibelick/skills/tree/main/skills/filming-software"
     },
     {
       "name": "session-reels",
@@ -1020,7 +1593,12 @@
       "license": "MIT",
       "install": "npx skills add ibelick/skills --skill session-reels",
       "run": null,
-      "card": "https://design.oryks.org/items/ibelick-skills.md"
+      "card": "https://design.oryks.org/items/ibelick-skills.md",
+      "page": "https://design.oryks.org/items/session-reels.md",
+      "read": "https://raw.githubusercontent.com/ibelick/skills/main/skills/session-reels/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/ibelick/skills/tree/main/skills/session-reels"
     },
     {
       "name": "ui-skills-root",
@@ -1032,7 +1610,12 @@
       "license": "MIT",
       "install": "npx skills add ibelick/skills --skill ui-skills-root",
       "run": null,
-      "card": "https://design.oryks.org/items/ibelick-skills.md"
+      "card": "https://design.oryks.org/items/ibelick-skills.md",
+      "page": "https://design.oryks.org/items/ui-skills-root.md",
+      "read": "https://raw.githubusercontent.com/ibelick/skills/main/skills/ui-skills-root/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/ibelick/skills/tree/main/skills/ui-skills-root"
     },
     {
       "name": "charles-unslop",
@@ -1046,7 +1629,18 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-unslop",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-unslop.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-unslop/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-unslop/references/rtl.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-unslop/references/signs.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-unslop/references/tokens.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-unslop/references/visuals.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-unslop/references/effects.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-unslop"
     },
     {
       "name": "charles-polish",
@@ -1060,7 +1654,15 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-polish",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-polish.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-polish/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-polish/references/critique.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-polish/references/storyboard.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-polish"
     },
     {
       "name": "charles-unreasonable-craft",
@@ -1074,7 +1676,18 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-unreasonable-craft",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-unreasonable-craft.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-unreasonable-craft/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-unreasonable-craft/references/motion.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-unreasonable-craft/references/assets.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-unreasonable-craft/references/verification.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-unreasonable-craft/references/critique.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-unreasonable-craft",
+      "style_risk": "Pushes bold pages full of motion, which can be hard to scan. Feedback from a user: “my eyes just get lost”. Ask for one focal point per screen, or pick a calmer skill."
     },
     {
       "name": "charles-design-principles",
@@ -1088,7 +1701,21 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-design-principles",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-design-principles.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-design-principles/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-design-principles/references/layout.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-design-principles/references/style.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-design-principles/references/color.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-design-principles/references/type.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-design-principles/references/layers.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-design-principles/references/motion.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-design-principles/references/states.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-design-principles/references/process.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-design-principles"
     },
     {
       "name": "charles-design-tips",
@@ -1102,7 +1729,12 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-design-tips",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-design-tips.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-design-tips/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/drops/charles-design-tips"
     },
     {
       "name": "charles-design-laws",
@@ -1128,7 +1760,12 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-design-laws",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-design-laws/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/drops/charles-design-laws"
     },
     {
       "name": "charles-ux-animation",
@@ -1142,7 +1779,15 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-ux-animation",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-ux-animation.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-ux-animation.md",
+      "page": "https://design.oryks.org/items/charles-skills-charles-ux-animation.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-ux-animation/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-ux-animation/references/techniques.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-ux-animation/references/recipes.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-ux-animation"
     },
     {
       "name": "charles-color-analysis",
@@ -1156,7 +1801,14 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-color-analysis",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-color-analysis.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-color-analysis/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-color-analysis/references/principles.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-color-analysis"
     },
     {
       "name": "charles-find-references",
@@ -1170,7 +1822,14 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-find-references",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-find-references.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-find-references/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-find-references/references/sources.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-find-references"
     },
     {
       "name": "charles-extract-aesthetic",
@@ -1184,7 +1843,19 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-extract-aesthetic",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-extract-aesthetic.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-extract-aesthetic/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-extract-aesthetic/references/blind-rounds.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-extract-aesthetic/references/looking.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-find-references/SKILL.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-extract-aesthetic/references/effects.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-extract-aesthetic/references/looks.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-extract-aesthetic/references/write-up.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-extract-aesthetic"
     },
     {
       "name": "charles-hero-effects",
@@ -1198,7 +1869,15 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-hero-effects",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-hero-effects.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-hero-effects.md",
+      "page": "https://design.oryks.org/items/charles-skills-charles-hero-effects.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-hero-effects/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-hero-effects/references/assets.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-hero-effects/references/effects.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/drops/charles-hero-effects"
     },
     {
       "name": "charles-hero-mockups",
@@ -1212,7 +1891,14 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-hero-mockups",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-hero-mockups.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-hero-mockups/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-hero-mockups/references/craft.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/drops/charles-hero-mockups"
     },
     {
       "name": "charles-liquid-glass",
@@ -1226,7 +1912,12 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-liquid-glass",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-liquid-glass.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-liquid-glass/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/drops/charles-liquid-glass"
     },
     {
       "name": "charles-store-screenshots",
@@ -1240,7 +1931,15 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-store-screenshots",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-store-screenshots.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-store-screenshots/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-store-screenshots/references/craft.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-store-screenshots/references/swipe.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-store-screenshots"
     },
     {
       "name": "charles-create-graphics",
@@ -1254,7 +1953,25 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-create-graphics",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-create-graphics.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-create-graphics/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-create-graphics/references/poster.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-create-graphics/references/botanical-poster.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-create-graphics/references/fusion.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-create-graphics/references/stamp-steps.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-create-graphics/references/stamp.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-create-graphics/references/botanical.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-create-graphics/references/space-age.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-create-graphics/references/japanese-swiss.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-create-graphics/references/sports-micrographics.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-create-graphics/references/hard-tech.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-create-graphics/references/american-dynamism.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/design/charles-create-graphics/references/magazine-cover.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-create-graphics"
     },
     {
       "name": "charles-create-posters",
@@ -1268,7 +1985,17 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-create-posters",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-create-posters.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-create-posters/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-create-posters/references/swipe.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-create-posters/references/ideas.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-create-posters/references/pictures.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-create-posters/references/system.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/drops/charles-create-posters"
     },
     {
       "name": "charles-cinematic-grade",
@@ -1282,7 +2009,12 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-cinematic-grade",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-cinematic-grade.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-cinematic-grade/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/drops/charles-cinematic-grade"
     },
     {
       "name": "charles-launch-videos",
@@ -1296,7 +2028,22 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-launch-videos",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-launch-videos.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/editing/charles-launch-videos/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/editing/charles-launch-videos/references/cinematic.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/editing/charles-launch-videos/references/grammar.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/editing/charles-launch-videos/references/kit.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/editing/charles-launch-videos/references/copy.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/editing/charles-launch-videos/references/teardown.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/editing/charles-launch-videos/references/music.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/editing/charles-launch-videos/references/look.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/editing/charles-launch-videos/references/motion.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/editing/charles-launch-videos/references/critique.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/editing/charles-launch-videos"
     },
     {
       "name": "charles-3d-explainers",
@@ -1310,7 +2057,18 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-3d-explainers",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-3d-explainers.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-3d-explainers/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-3d-explainers/references/kit.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-3d-explainers/references/look.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-3d-explainers/references/pacing.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-3d-explainers/references/characters.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-3d-explainers/references/plates.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/drops/charles-3d-explainers"
     },
     {
       "name": "charles-arcade-assets",
@@ -1324,7 +2082,22 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-arcade-assets",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-arcade-assets.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-arcade-assets/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-arcade-assets/references/build.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-arcade-assets/references/art.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-arcade-assets/references/metaphors.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-arcade-assets/references/critter.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-arcade-assets/references/cast.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-arcade-assets/references/motion.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-arcade-assets/references/ui-claude.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-arcade-assets/references/ui-web.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-arcade-assets/references/annotate.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/drops/charles-arcade-assets"
     },
     {
       "name": "charles-app-audit",
@@ -1336,7 +2109,25 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-app-audit",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-app-audit.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-app-audit/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-app-audit/references/secrets.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-app-audit/references/abuse-and-bills.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-app-audit/references/supply-chain.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-app-audit/references/privacy.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-app-audit/references/data-access.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-app-audit/references/injection.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-app-audit/references/auth.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-app-audit/references/messaging.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-app-audit/references/ai.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-app-audit/references/payments.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-app-audit/references/stores-and-accessibility.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/drops/charles-app-audit/references/kids-and-sensitive-data.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/drops/charles-app-audit"
     },
     {
       "name": "charles-review-artifact",
@@ -1348,7 +2139,14 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-review-artifact",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-review-artifact.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/qol/charles-review-artifact/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/qol/charles-review-artifact/references/recording.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/qol/charles-review-artifact"
     },
     {
       "name": "charles-learn-anything",
@@ -1360,7 +2158,16 @@
       "license": "MIT",
       "install": "npx skills add LemonFace0309/charles-skills --skill charles-learn-anything",
       "run": null,
-      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md"
+      "card": "https://design.oryks.org/items/charles-skills-charles-design-laws.md",
+      "page": "https://design.oryks.org/items/charles-learn-anything.md",
+      "read": "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/qol/charles-learn-anything/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/qol/charles-learn-anything/references/widgets.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/qol/charles-learn-anything/references/voice.md",
+        "https://raw.githubusercontent.com/LemonFace0309/charles-skills/main/skills/qol/charles-learn-anything/references/learning.md"
+      ],
+      "folder": "https://github.com/LemonFace0309/charles-skills/tree/main/skills/qol/charles-learn-anything"
     },
     {
       "name": "design-taste-frontend",
@@ -1372,7 +2179,15 @@
       "license": "MIT",
       "install": "npx skills add Leonxlnx/taste-skill --skill design-taste-frontend",
       "run": null,
-      "card": "https://design.oryks.org/items/taste-skill-leonxlnx-taste-skill.md"
+      "card": "https://design.oryks.org/items/taste-skill-leonxlnx-taste-skill.md",
+      "page": "https://design.oryks.org/items/design-taste-frontend.md",
+      "read": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/kit.md",
+        "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/writing.md"
+      ],
+      "folder": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill"
     },
     {
       "name": "taste-copywriting",
@@ -1386,7 +2201,33 @@
       "license": "MIT",
       "install": "npx skills add Leonxlnx/taste-skill --skill taste-copywriting",
       "run": null,
-      "card": "https://design.oryks.org/items/taste-skill-leonxlnx-taste-skill.md"
+      "card": "https://design.oryks.org/items/taste-skill-leonxlnx-taste-skill.md",
+      "page": "https://design.oryks.org/items/taste-copywriting.md",
+      "read": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-copywriting/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-copywriting"
+    },
+    {
+      "name": "taste-brand-mark",
+      "pack": "Taste Skill",
+      "does": "Draws a one-color logo, wordmark and favicon as SVG for a site that has no identity yet. Comes inside the main Taste skill.",
+      "jobs": [
+        "logos"
+      ],
+      "needs": "Node 22+ for its check",
+      "tokens": 900,
+      "license": "MIT",
+      "install": "npx skills add Leonxlnx/taste-skill --skill design-taste-frontend",
+      "run": null,
+      "card": "https://design.oryks.org/items/taste-skill-leonxlnx-taste-skill.md",
+      "page": "https://design.oryks.org/items/taste-brand-mark.md",
+      "read": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/SKILL.md",
+      "then": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/subskills/brand-mark/SKILL.md",
+      "references": [
+        "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/skills/taste-skill/references/craft.md"
+      ],
+      "folder": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill"
     },
     {
       "name": "shape",
@@ -1400,7 +2241,14 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable shape",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-shape.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/shape.md",
+      "references": [
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/new-work.md"
+      ],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "critique",
@@ -1414,7 +2262,14 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable critique",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-critique.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/critique.md",
+      "references": [
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/critique-rubric.md"
+      ],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "audit",
@@ -1428,7 +2283,14 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable audit",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-audit.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/audit.md",
+      "references": [
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/audit.native.md"
+      ],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "polish",
@@ -1442,7 +2304,12 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable polish",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-polish.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/polish.md",
+      "references": [],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "typeset",
@@ -1454,7 +2321,17 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable typeset",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-typeset.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/typeset.md",
+      "references": [
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/android.md",
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/ios.md",
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/live.md",
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/new-work.md"
+      ],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "colorize",
@@ -1466,7 +2343,15 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable colorize",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-colorize.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/colorize.md",
+      "references": [
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/live.md",
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/new-work.md"
+      ],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "layout",
@@ -1478,7 +2363,17 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable layout",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-layout.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/layout.md",
+      "references": [
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/android.md",
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/ios.md",
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/live.md",
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/new-work.md"
+      ],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "clarify",
@@ -1490,7 +2385,12 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable clarify",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-clarify.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/clarify.md",
+      "references": [],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "animate",
@@ -1504,7 +2404,16 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable animate",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-animate.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/animate.md",
+      "references": [
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/android.md",
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/degraded/motion-reviewer.md",
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/ios.md"
+      ],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "adapt",
@@ -1518,7 +2427,14 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable adapt",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-adapt.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/adapt.md",
+      "references": [
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/adapt.native.md"
+      ],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "harden",
@@ -1532,7 +2448,12 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable harden",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-harden.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/harden.md",
+      "references": [],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "onboard",
@@ -1546,7 +2467,12 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable onboard",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-onboard.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/onboard.md",
+      "references": [],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "bolder",
@@ -1560,7 +2486,14 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable bolder",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-bolder.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/bolder.md",
+      "references": [
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/new-work.md"
+      ],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "quieter",
@@ -1572,7 +2505,12 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable quieter",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-quieter.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/quieter.md",
+      "references": [],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "distill",
@@ -1584,7 +2522,12 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable distill",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-distill.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/distill.md",
+      "references": [],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "optimize",
@@ -1596,7 +2539,12 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable optimize",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-optimize.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/optimize.md",
+      "references": [],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "document",
@@ -1610,7 +2558,15 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable document",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-document.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/document.md",
+      "references": [
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/init.md",
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/new-work.md"
+      ],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "live",
@@ -1624,7 +2580,15 @@
       "license": "Apache-2.0",
       "install": "npx impeccable install",
       "run": "/impeccable live",
-      "card": "https://design.oryks.org/items/impeccable.md"
+      "card": "https://design.oryks.org/items/impeccable.md",
+      "page": "https://design.oryks.org/items/impeccable-live.md",
+      "read": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/SKILL.md",
+      "then": "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/live.md",
+      "references": [
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/craft-floor.md",
+        "https://raw.githubusercontent.com/pbakaus/impeccable/main/plugin/skills/impeccable/reference/live-setup.md"
+      ],
+      "folder": "https://github.com/pbakaus/impeccable/tree/main/plugin/skills/impeccable"
     },
     {
       "name": "frontend-design",
@@ -1638,7 +2602,12 @@
       "license": "Apache-2.0 (per README)",
       "install": "npx skills add anthropics/skills --skill frontend-design",
       "run": null,
-      "card": "https://design.oryks.org/items/anthropic-skills.md"
+      "card": "https://design.oryks.org/items/anthropic-skills.md",
+      "page": "https://design.oryks.org/items/frontend-design.md",
+      "read": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
     },
     {
       "name": "canvas-design",
@@ -1652,7 +2621,12 @@
       "license": "Apache-2.0 (per README)",
       "install": "npx skills add anthropics/skills --skill canvas-design",
       "run": null,
-      "card": "https://design.oryks.org/items/anthropic-skills.md"
+      "card": "https://design.oryks.org/items/anthropic-skills.md",
+      "page": "https://design.oryks.org/items/canvas-design.md",
+      "read": "https://raw.githubusercontent.com/anthropics/skills/main/skills/canvas-design/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/anthropics/skills/tree/main/skills/canvas-design"
     },
     {
       "name": "algorithmic-art",
@@ -1666,7 +2640,12 @@
       "license": "Apache-2.0 (per README)",
       "install": "npx skills add anthropics/skills --skill algorithmic-art",
       "run": null,
-      "card": "https://design.oryks.org/items/anthropic-skills.md"
+      "card": "https://design.oryks.org/items/anthropic-skills.md",
+      "page": "https://design.oryks.org/items/algorithmic-art.md",
+      "read": "https://raw.githubusercontent.com/anthropics/skills/main/skills/algorithmic-art/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art"
     },
     {
       "name": "theme-factory",
@@ -1678,7 +2657,23 @@
       "license": "Apache-2.0 (per README)",
       "install": "npx skills add anthropics/skills --skill theme-factory",
       "run": null,
-      "card": "https://design.oryks.org/items/anthropic-skills.md"
+      "card": "https://design.oryks.org/items/anthropic-skills.md",
+      "page": "https://design.oryks.org/items/theme-factory.md",
+      "read": "https://raw.githubusercontent.com/anthropics/skills/main/skills/theme-factory/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/theme-factory/themes/arctic-frost.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/theme-factory/themes/botanical-garden.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/theme-factory/themes/desert-rose.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/theme-factory/themes/forest-canopy.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/theme-factory/themes/golden-hour.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/theme-factory/themes/midnight-galaxy.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/theme-factory/themes/modern-minimalist.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/theme-factory/themes/ocean-depths.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/theme-factory/themes/sunset-boulevard.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/theme-factory/themes/tech-innovation.md"
+      ],
+      "folder": "https://github.com/anthropics/skills/tree/main/skills/theme-factory"
     },
     {
       "name": "webapp-testing",
@@ -1692,7 +2687,12 @@
       "license": "Apache-2.0 (per README)",
       "install": "npx skills add anthropics/skills --skill webapp-testing",
       "run": null,
-      "card": "https://design.oryks.org/items/anthropic-skills.md"
+      "card": "https://design.oryks.org/items/anthropic-skills.md",
+      "page": "https://design.oryks.org/items/webapp-testing.md",
+      "read": "https://raw.githubusercontent.com/anthropics/skills/main/skills/webapp-testing/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing"
     },
     {
       "name": "web-artifacts-builder",
@@ -1704,7 +2704,12 @@
       "license": "Apache-2.0 (per README)",
       "install": "npx skills add anthropics/skills --skill web-artifacts-builder",
       "run": null,
-      "card": "https://design.oryks.org/items/anthropic-skills.md"
+      "card": "https://design.oryks.org/items/anthropic-skills.md",
+      "page": "https://design.oryks.org/items/web-artifacts-builder.md",
+      "read": "https://raw.githubusercontent.com/anthropics/skills/main/skills/web-artifacts-builder/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder"
     },
     {
       "name": "slack-gif-creator",
@@ -1716,7 +2721,14 @@
       "license": "Apache-2.0 (per README)",
       "install": "npx skills add anthropics/skills --skill slack-gif-creator",
       "run": null,
-      "card": "https://design.oryks.org/items/anthropic-skills.md"
+      "card": "https://design.oryks.org/items/anthropic-skills.md",
+      "page": "https://design.oryks.org/items/slack-gif-creator.md",
+      "read": "https://raw.githubusercontent.com/anthropics/skills/main/skills/slack-gif-creator/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/slack-gif-creator/requirements.txt"
+      ],
+      "folder": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator"
     },
     {
       "name": "skill-creator",
@@ -1730,7 +2742,17 @@
       "license": "Apache-2.0 (per README)",
       "install": "npx skills add anthropics/skills --skill skill-creator",
       "run": null,
-      "card": "https://design.oryks.org/items/anthropic-skills.md"
+      "card": "https://design.oryks.org/items/anthropic-skills.md",
+      "page": "https://design.oryks.org/items/skill-creator.md",
+      "read": "https://raw.githubusercontent.com/anthropics/skills/main/skills/skill-creator/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/skill-creator/references/schemas.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/skill-creator/agents/grader.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/skill-creator/agents/analyzer.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/skill-creator/agents/comparator.md"
+      ],
+      "folder": "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
     },
     {
       "name": "mcp-builder",
@@ -1742,7 +2764,19 @@
       "license": "Apache-2.0 (per README)",
       "install": "npx skills add anthropics/skills --skill mcp-builder",
       "run": null,
-      "card": "https://design.oryks.org/items/anthropic-skills.md"
+      "card": "https://design.oryks.org/items/anthropic-skills.md",
+      "page": "https://design.oryks.org/items/mcp-builder.md",
+      "read": "https://raw.githubusercontent.com/anthropics/skills/main/skills/mcp-builder/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/mcp-builder/reference/mcp_best_practices.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/mcp-builder/reference/node_mcp_server_v2.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/mcp-builder/reference/node_mcp_server.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/mcp-builder/reference/python_mcp_server.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/mcp-builder/reference/evaluation.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/mcp-builder/scripts/requirements.txt"
+      ],
+      "folder": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder"
     },
     {
       "name": "pptx",
@@ -1754,7 +2788,12 @@
       "license": "Apache-2.0 (per README)",
       "install": "npx skills add anthropics/skills --skill pptx",
       "run": null,
-      "card": "https://design.oryks.org/items/anthropic-skills.md"
+      "card": "https://design.oryks.org/items/anthropic-skills.md",
+      "page": "https://design.oryks.org/items/pptx.md",
+      "read": "https://raw.githubusercontent.com/anthropics/skills/main/skills/pptx/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/anthropics/skills/tree/main/skills/pptx"
     },
     {
       "name": "docx",
@@ -1766,7 +2805,12 @@
       "license": "Apache-2.0 (per README)",
       "install": "npx skills add anthropics/skills --skill docx",
       "run": null,
-      "card": "https://design.oryks.org/items/anthropic-skills.md"
+      "card": "https://design.oryks.org/items/anthropic-skills.md",
+      "page": "https://design.oryks.org/items/docx.md",
+      "read": "https://raw.githubusercontent.com/anthropics/skills/main/skills/docx/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/anthropics/skills/tree/main/skills/docx"
     },
     {
       "name": "pdf",
@@ -1778,7 +2822,15 @@
       "license": "Apache-2.0 (per README)",
       "install": "npx skills add anthropics/skills --skill pdf",
       "run": null,
-      "card": "https://design.oryks.org/items/anthropic-skills.md"
+      "card": "https://design.oryks.org/items/anthropic-skills.md",
+      "page": "https://design.oryks.org/items/pdf.md",
+      "read": "https://raw.githubusercontent.com/anthropics/skills/main/skills/pdf/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/pdf/REFERENCE.md",
+        "https://raw.githubusercontent.com/anthropics/skills/main/skills/pdf/FORMS.md"
+      ],
+      "folder": "https://github.com/anthropics/skills/tree/main/skills/pdf"
     },
     {
       "name": "xlsx",
@@ -1790,19 +2842,32 @@
       "license": "Apache-2.0 (per README)",
       "install": "npx skills add anthropics/skills --skill xlsx",
       "run": null,
-      "card": "https://design.oryks.org/items/anthropic-skills.md"
+      "card": "https://design.oryks.org/items/anthropic-skills.md",
+      "page": "https://design.oryks.org/items/xlsx.md",
+      "read": "https://raw.githubusercontent.com/anthropics/skills/main/skills/xlsx/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/anthropics/skills/tree/main/skills/xlsx"
     },
     {
       "name": "dimensional-drawing",
       "pack": "Dimensional Drawing skills",
       "does": "Draws a component or product as a monochrome spec sheet in one HTML file.",
-      "jobs": [],
+      "jobs": [
+        "technical-art",
+        "product-video"
+      ],
       "needs": null,
       "tokens": 2200,
       "license": "MIT",
       "install": "npx skills add enesozturk/dimensional-drawing --skill dimensional-drawing",
       "run": null,
-      "card": "https://design.oryks.org/items/dimensional-drawing.md"
+      "card": "https://design.oryks.org/items/dimensional-drawing.md",
+      "page": "https://design.oryks.org/items/dimensional-drawing.md",
+      "read": "https://raw.githubusercontent.com/enesozturk/dimensional-drawing/main/skills/dimensional-drawing/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/enesozturk/dimensional-drawing/tree/main/skills/dimensional-drawing"
     },
     {
       "name": "dimensional-drawing-motion",
@@ -1816,7 +2881,12 @@
       "license": "MIT",
       "install": "npx skills add enesozturk/dimensional-drawing --skill dimensional-drawing-motion",
       "run": null,
-      "card": "https://design.oryks.org/items/dimensional-drawing.md"
+      "card": "https://design.oryks.org/items/dimensional-drawing.md",
+      "page": "https://design.oryks.org/items/dimensional-drawing-motion.md",
+      "read": "https://raw.githubusercontent.com/enesozturk/dimensional-drawing/main/skills/dimensional-drawing-motion/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/enesozturk/dimensional-drawing/tree/main/skills/dimensional-drawing-motion"
     },
     {
       "name": "brainstorming",
@@ -1828,7 +2898,15 @@
       "license": "MIT",
       "install": "/plugin install superpowers@claude-plugins-official",
       "run": null,
-      "card": "https://design.oryks.org/items/superpowers.md"
+      "card": "https://design.oryks.org/items/superpowers.md",
+      "page": "https://design.oryks.org/items/brainstorming.md",
+      "read": "https://raw.githubusercontent.com/obra/superpowers/main/skills/brainstorming/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/brainstorming/builder-check-prompt.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/brainstorming/visual-companion.md"
+      ],
+      "folder": "https://github.com/obra/superpowers/tree/main/skills/brainstorming"
     },
     {
       "name": "writing-plans",
@@ -1840,7 +2918,12 @@
       "license": "MIT",
       "install": "/plugin install superpowers@claude-plugins-official",
       "run": null,
-      "card": "https://design.oryks.org/items/superpowers.md"
+      "card": "https://design.oryks.org/items/superpowers.md",
+      "page": "https://design.oryks.org/items/writing-plans.md",
+      "read": "https://raw.githubusercontent.com/obra/superpowers/main/skills/writing-plans/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/obra/superpowers/tree/main/skills/writing-plans"
     },
     {
       "name": "executing-plans",
@@ -1852,7 +2935,14 @@
       "license": "MIT",
       "install": "/plugin install superpowers@claude-plugins-official",
       "run": null,
-      "card": "https://design.oryks.org/items/superpowers.md"
+      "card": "https://design.oryks.org/items/superpowers.md",
+      "page": "https://design.oryks.org/items/executing-plans.md",
+      "read": "https://raw.githubusercontent.com/obra/superpowers/main/skills/executing-plans/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/requesting-code-review/code-reviewer.md"
+      ],
+      "folder": "https://github.com/obra/superpowers/tree/main/skills/executing-plans"
     },
     {
       "name": "subagent-driven-development",
@@ -1864,7 +2954,24 @@
       "license": "MIT",
       "install": "/plugin install superpowers@claude-plugins-official",
       "run": null,
-      "card": "https://design.oryks.org/items/superpowers.md"
+      "card": "https://design.oryks.org/items/superpowers.md",
+      "page": "https://design.oryks.org/items/subagent-driven-development.md",
+      "read": "https://raw.githubusercontent.com/obra/superpowers/main/skills/subagent-driven-development/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/subagent-driven-development/implementer-prompt.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/subagent-driven-development/task-reviewer-prompt.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/subagent-driven-development/references/fix-loop.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/subagent-driven-development/references/final-review.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/subagent-driven-development/references/branch-guard.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/subagent-driven-development/references/resuming.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/subagent-driven-development/references/preflight.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/subagent-driven-development/references/batching.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/subagent-driven-development/references/handling-reports.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/subagent-driven-development/references/cannot-verify.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/subagent-driven-development/re-review-prompt.md"
+      ],
+      "folder": "https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development"
     },
     {
       "name": "test-driven-development",
@@ -1876,7 +2983,14 @@
       "license": "MIT",
       "install": "/plugin install superpowers@claude-plugins-official",
       "run": null,
-      "card": "https://design.oryks.org/items/superpowers.md"
+      "card": "https://design.oryks.org/items/superpowers.md",
+      "page": "https://design.oryks.org/items/superpowers-test-driven-development.md",
+      "read": "https://raw.githubusercontent.com/obra/superpowers/main/skills/test-driven-development/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/test-driven-development/writing-good-tests.md"
+      ],
+      "folder": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development"
     },
     {
       "name": "systematic-debugging",
@@ -1888,7 +3002,16 @@
       "license": "MIT",
       "install": "/plugin install superpowers@claude-plugins-official",
       "run": null,
-      "card": "https://design.oryks.org/items/superpowers.md"
+      "card": "https://design.oryks.org/items/superpowers.md",
+      "page": "https://design.oryks.org/items/systematic-debugging.md",
+      "read": "https://raw.githubusercontent.com/obra/superpowers/main/skills/systematic-debugging/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/systematic-debugging/root-cause-tracing.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/systematic-debugging/defense-in-depth.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/systematic-debugging/condition-based-waiting.md"
+      ],
+      "folder": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging"
     },
     {
       "name": "requesting-code-review",
@@ -1900,7 +3023,14 @@
       "license": "MIT",
       "install": "/plugin install superpowers@claude-plugins-official",
       "run": null,
-      "card": "https://design.oryks.org/items/superpowers.md"
+      "card": "https://design.oryks.org/items/superpowers.md",
+      "page": "https://design.oryks.org/items/requesting-code-review.md",
+      "read": "https://raw.githubusercontent.com/obra/superpowers/main/skills/requesting-code-review/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/requesting-code-review/code-reviewer.md"
+      ],
+      "folder": "https://github.com/obra/superpowers/tree/main/skills/requesting-code-review"
     },
     {
       "name": "verification-before-completion",
@@ -1912,7 +3042,12 @@
       "license": "MIT",
       "install": "/plugin install superpowers@claude-plugins-official",
       "run": null,
-      "card": "https://design.oryks.org/items/superpowers.md"
+      "card": "https://design.oryks.org/items/superpowers.md",
+      "page": "https://design.oryks.org/items/verification-before-completion.md",
+      "read": "https://raw.githubusercontent.com/obra/superpowers/main/skills/verification-before-completion/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/obra/superpowers/tree/main/skills/verification-before-completion"
     },
     {
       "name": "writing-skills",
@@ -1924,7 +3059,20 @@
       "license": "MIT",
       "install": "/plugin install superpowers@claude-plugins-official",
       "run": null,
-      "card": "https://design.oryks.org/items/superpowers.md"
+      "card": "https://design.oryks.org/items/superpowers.md",
+      "page": "https://design.oryks.org/items/writing-skills.md",
+      "read": "https://raw.githubusercontent.com/obra/superpowers/main/skills/writing-skills/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/using-superpowers/references/gemini-tools.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/writing-skills/references/anthropic-best-practices.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/writing-skills/references/discovery.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/writing-skills/references/flowcharts.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/writing-skills/references/bulletproofing.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/writing-skills/references/testing-skills-with-subagents.md",
+        "https://raw.githubusercontent.com/obra/superpowers/main/skills/writing-skills/references/persuasion-principles.md"
+      ],
+      "folder": "https://github.com/obra/superpowers/tree/main/skills/writing-skills"
     },
     {
       "name": "grilling",
@@ -1936,7 +3084,12 @@
       "license": "MIT",
       "install": "npx skills@latest add mattpocock/skills --skill grilling",
       "run": null,
-      "card": "https://design.oryks.org/items/mattpocock-skills.md"
+      "card": "https://design.oryks.org/items/mattpocock-skills.md",
+      "page": "https://design.oryks.org/items/grilling.md",
+      "read": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/productivity/grilling/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling"
     },
     {
       "name": "to-spec",
@@ -1948,7 +3101,12 @@
       "license": "MIT",
       "install": "npx skills@latest add mattpocock/skills --skill to-spec",
       "run": null,
-      "card": "https://design.oryks.org/items/mattpocock-skills.md"
+      "card": "https://design.oryks.org/items/mattpocock-skills.md",
+      "page": "https://design.oryks.org/items/to-spec.md",
+      "read": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/to-spec/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/mattpocock/skills/tree/main/skills/engineering/to-spec"
     },
     {
       "name": "to-tickets",
@@ -1960,7 +3118,12 @@
       "license": "MIT",
       "install": "npx skills@latest add mattpocock/skills --skill to-tickets",
       "run": null,
-      "card": "https://design.oryks.org/items/mattpocock-skills.md"
+      "card": "https://design.oryks.org/items/mattpocock-skills.md",
+      "page": "https://design.oryks.org/items/to-tickets.md",
+      "read": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/to-tickets/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/mattpocock/skills/tree/main/skills/engineering/to-tickets"
     },
     {
       "name": "tdd",
@@ -1972,7 +3135,15 @@
       "license": "MIT",
       "install": "npx skills@latest add mattpocock/skills --skill tdd",
       "run": null,
-      "card": "https://design.oryks.org/items/mattpocock-skills.md"
+      "card": "https://design.oryks.org/items/mattpocock-skills.md",
+      "page": "https://design.oryks.org/items/tdd.md",
+      "read": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/tdd/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/tdd/tests.md",
+        "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/tdd/mocking.md"
+      ],
+      "folder": "https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd"
     },
     {
       "name": "diagnosing-bugs",
@@ -1984,7 +3155,12 @@
       "license": "MIT",
       "install": "npx skills@latest add mattpocock/skills --skill diagnosing-bugs",
       "run": null,
-      "card": "https://design.oryks.org/items/mattpocock-skills.md"
+      "card": "https://design.oryks.org/items/mattpocock-skills.md",
+      "page": "https://design.oryks.org/items/diagnosing-bugs.md",
+      "read": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/diagnosing-bugs/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/mattpocock/skills/tree/main/skills/engineering/diagnosing-bugs"
     },
     {
       "name": "code-review",
@@ -1996,7 +3172,12 @@
       "license": "MIT",
       "install": "npx skills@latest add mattpocock/skills --skill code-review",
       "run": null,
-      "card": "https://design.oryks.org/items/mattpocock-skills.md"
+      "card": "https://design.oryks.org/items/mattpocock-skills.md",
+      "page": "https://design.oryks.org/items/code-review.md",
+      "read": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/code-review/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review"
     },
     {
       "name": "improve-codebase-architecture",
@@ -2008,7 +3189,14 @@
       "license": "MIT",
       "install": "npx skills@latest add mattpocock/skills --skill improve-codebase-architecture",
       "run": null,
-      "card": "https://design.oryks.org/items/mattpocock-skills.md"
+      "card": "https://design.oryks.org/items/mattpocock-skills.md",
+      "page": "https://design.oryks.org/items/improve-codebase-architecture.md",
+      "read": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/improve-codebase-architecture/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/improve-codebase-architecture/HTML-REPORT.md"
+      ],
+      "folder": "https://github.com/mattpocock/skills/tree/main/skills/engineering/improve-codebase-architecture"
     },
     {
       "name": "prototype",
@@ -2020,7 +3208,15 @@
       "license": "MIT",
       "install": "npx skills@latest add mattpocock/skills --skill prototype",
       "run": null,
-      "card": "https://design.oryks.org/items/mattpocock-skills.md"
+      "card": "https://design.oryks.org/items/mattpocock-skills.md",
+      "page": "https://design.oryks.org/items/matt-prototype.md",
+      "read": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/prototype/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/prototype/LOGIC.md",
+        "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/prototype/UI.md"
+      ],
+      "folder": "https://github.com/mattpocock/skills/tree/main/skills/engineering/prototype"
     },
     {
       "name": "handoff",
@@ -2032,7 +3228,12 @@
       "license": "MIT",
       "install": "npx skills@latest add mattpocock/skills --skill handoff",
       "run": null,
-      "card": "https://design.oryks.org/items/mattpocock-skills.md"
+      "card": "https://design.oryks.org/items/mattpocock-skills.md",
+      "page": "https://design.oryks.org/items/handoff.md",
+      "read": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/productivity/handoff/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff"
     },
     {
       "name": "writing-for-agents",
@@ -2046,7 +3247,14 @@
       "license": "MIT",
       "install": "npx skills@latest add mattpocock/skills --skill writing-for-agents",
       "run": null,
-      "card": "https://design.oryks.org/items/mattpocock-skills.md"
+      "card": "https://design.oryks.org/items/mattpocock-skills.md",
+      "page": "https://design.oryks.org/items/writing-for-agents.md",
+      "read": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/productivity/writing-for-agents/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/mattpocock/skills/main/skills/productivity/writing-for-agents/SKILL-MECHANICS.md"
+      ],
+      "folder": "https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-for-agents"
     },
     {
       "name": "setup-matt-pocock-skills",
@@ -2058,7 +3266,18 @@
       "license": "MIT",
       "install": "npx skills@latest add mattpocock/skills --skill setup-matt-pocock-skills",
       "run": null,
-      "card": "https://design.oryks.org/items/mattpocock-skills.md"
+      "card": "https://design.oryks.org/items/mattpocock-skills.md",
+      "page": "https://design.oryks.org/items/setup-matt-pocock-skills.md",
+      "read": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/setup-matt-pocock-skills/domain.md",
+        "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/setup-matt-pocock-skills/triage-labels.md",
+        "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
+        "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md",
+        "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/setup-matt-pocock-skills/issue-tracker-local.md"
+      ],
+      "folder": "https://github.com/mattpocock/skills/tree/main/skills/engineering/setup-matt-pocock-skills"
     },
     {
       "name": "frontend-ui-engineering",
@@ -2072,7 +3291,14 @@
       "license": "MIT",
       "install": "npx skills add addyosmani/agent-skills --skill frontend-ui-engineering",
       "run": null,
-      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md"
+      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md",
+      "page": "https://design.oryks.org/items/frontend-ui-engineering.md",
+      "read": "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/frontend-ui-engineering/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/frontend-ui-engineering/references/shared/accessibility-checklist.md"
+      ],
+      "folder": "https://github.com/addyosmani/agent-skills/tree/main/skills/frontend-ui-engineering"
     },
     {
       "name": "accessibility-engineering",
@@ -2086,7 +3312,16 @@
       "license": "MIT",
       "install": "npx skills add addyosmani/agent-skills --skill accessibility-engineering",
       "run": null,
-      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md"
+      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md",
+      "page": "https://design.oryks.org/items/accessibility-engineering.md",
+      "read": "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/accessibility-engineering/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/frontend-ui-engineering/SKILL.md",
+        "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/accessibility-engineering/references/shared/accessibility-checklist.md",
+        "https://raw.githubusercontent.com/addyosmani/agent-skills/main/agents/accessibility-auditor.md"
+      ],
+      "folder": "https://github.com/addyosmani/agent-skills/tree/main/skills/accessibility-engineering"
     },
     {
       "name": "browser-testing-with-devtools",
@@ -2100,7 +3335,12 @@
       "license": "MIT",
       "install": "npx skills add addyosmani/agent-skills --skill browser-testing-with-devtools",
       "run": null,
-      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md"
+      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md",
+      "page": "https://design.oryks.org/items/browser-testing-with-devtools.md",
+      "read": "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/browser-testing-with-devtools/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/addyosmani/agent-skills/tree/main/skills/browser-testing-with-devtools"
     },
     {
       "name": "performance-optimization",
@@ -2112,7 +3352,15 @@
       "license": "MIT",
       "install": "npx skills add addyosmani/agent-skills --skill performance-optimization",
       "run": null,
-      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md"
+      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md",
+      "page": "https://design.oryks.org/items/performance-optimization.md",
+      "read": "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/performance-optimization/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/performance-optimization/references/optimization-patterns.md",
+        "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/performance-optimization/references/shared/performance-checklist.md"
+      ],
+      "folder": "https://github.com/addyosmani/agent-skills/tree/main/skills/performance-optimization"
     },
     {
       "name": "spec-driven-development",
@@ -2124,7 +3372,12 @@
       "license": "MIT",
       "install": "npx skills add addyosmani/agent-skills --skill spec-driven-development",
       "run": null,
-      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md"
+      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md",
+      "page": "https://design.oryks.org/items/spec-driven-development.md",
+      "read": "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/spec-driven-development/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/addyosmani/agent-skills/tree/main/skills/spec-driven-development"
     },
     {
       "name": "test-driven-development",
@@ -2136,7 +3389,14 @@
       "license": "MIT",
       "install": "npx skills add addyosmani/agent-skills --skill test-driven-development",
       "run": null,
-      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md"
+      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md",
+      "page": "https://design.oryks.org/items/addy-test-driven-development.md",
+      "read": "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/test-driven-development/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/test-driven-development/references/shared/testing-patterns.md"
+      ],
+      "folder": "https://github.com/addyosmani/agent-skills/tree/main/skills/test-driven-development"
     },
     {
       "name": "code-review-and-quality",
@@ -2148,7 +3408,15 @@
       "license": "MIT",
       "install": "npx skills add addyosmani/agent-skills --skill code-review-and-quality",
       "run": null,
-      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md"
+      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md",
+      "page": "https://design.oryks.org/items/code-review-and-quality.md",
+      "read": "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/code-review-and-quality/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/code-review-and-quality/references/shared/agent-first-clis.md",
+        "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/code-review-and-quality/references/shared/performance-checklist.md"
+      ],
+      "folder": "https://github.com/addyosmani/agent-skills/tree/main/skills/code-review-and-quality"
     },
     {
       "name": "security-and-hardening",
@@ -2160,7 +3428,14 @@
       "license": "MIT",
       "install": "npx skills add addyosmani/agent-skills --skill security-and-hardening",
       "run": null,
-      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md"
+      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md",
+      "page": "https://design.oryks.org/items/security-and-hardening.md",
+      "read": "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/security-and-hardening/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/security-and-hardening/references/hardening-patterns.md"
+      ],
+      "folder": "https://github.com/addyosmani/agent-skills/tree/main/skills/security-and-hardening"
     },
     {
       "name": "shipping-and-launch",
@@ -2172,7 +3447,16 @@
       "license": "MIT",
       "install": "npx skills add addyosmani/agent-skills --skill shipping-and-launch",
       "run": null,
-      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md"
+      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md",
+      "page": "https://design.oryks.org/items/shipping-and-launch.md",
+      "read": "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/shipping-and-launch/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/shipping-and-launch/references/shared/definition-of-done.md",
+        "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/shipping-and-launch/references/shared/performance-checklist.md",
+        "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/shipping-and-launch/references/shared/accessibility-checklist.md"
+      ],
+      "folder": "https://github.com/addyosmani/agent-skills/tree/main/skills/shipping-and-launch"
     },
     {
       "name": "interview-me",
@@ -2184,7 +3468,12 @@
       "license": "MIT",
       "install": "npx skills add addyosmani/agent-skills --skill interview-me",
       "run": null,
-      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md"
+      "card": "https://design.oryks.org/items/addyosmani-agent-skills.md",
+      "page": "https://design.oryks.org/items/interview-me.md",
+      "read": "https://raw.githubusercontent.com/addyosmani/agent-skills/main/skills/interview-me/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/addyosmani/agent-skills/tree/main/skills/interview-me"
     },
     {
       "name": "ios-design-guidelines",
@@ -2198,7 +3487,14 @@
       "license": "MIT",
       "install": "npx skills add ehmo/platform-design-skills --skill ios-design-guidelines",
       "run": null,
-      "card": "https://design.oryks.org/items/platform-design-skills.md"
+      "card": "https://design.oryks.org/items/platform-design-skills.md",
+      "page": "https://design.oryks.org/items/ios-design-guidelines.md",
+      "read": "https://raw.githubusercontent.com/ehmo/platform-design-skills/main/skills/ios/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/ehmo/platform-design-skills/main/skills/ios/rules/_sections.md"
+      ],
+      "folder": "https://github.com/ehmo/platform-design-skills/tree/main/skills/ios"
     },
     {
       "name": "ipados-design-guidelines",
@@ -2210,19 +3506,35 @@
       "license": "MIT",
       "install": "npx skills add ehmo/platform-design-skills --skill ipados-design-guidelines",
       "run": null,
-      "card": "https://design.oryks.org/items/platform-design-skills.md"
+      "card": "https://design.oryks.org/items/platform-design-skills.md",
+      "page": "https://design.oryks.org/items/ipados-design-guidelines.md",
+      "read": "https://raw.githubusercontent.com/ehmo/platform-design-skills/main/skills/ipados/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/ehmo/platform-design-skills/main/skills/ipados/rules/_sections.md"
+      ],
+      "folder": "https://github.com/ehmo/platform-design-skills/tree/main/skills/ipados"
     },
     {
       "name": "macos-design-guidelines",
       "pack": "Platform Design Skills",
       "does": "Apple's rules for Mac apps: menu bar, windows, toolbars and shortcuts.",
-      "jobs": [],
+      "jobs": [
+        "desktop-app"
+      ],
       "needs": null,
       "tokens": 9400,
       "license": "MIT",
       "install": "npx skills add ehmo/platform-design-skills --skill macos-design-guidelines",
       "run": null,
-      "card": "https://design.oryks.org/items/platform-design-skills.md"
+      "card": "https://design.oryks.org/items/platform-design-skills.md",
+      "page": "https://design.oryks.org/items/macos-design-guidelines.md",
+      "read": "https://raw.githubusercontent.com/ehmo/platform-design-skills/main/skills/macos/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/ehmo/platform-design-skills/main/skills/macos/rules/_sections.md"
+      ],
+      "folder": "https://github.com/ehmo/platform-design-skills/tree/main/skills/macos"
     },
     {
       "name": "watchos-design-guidelines",
@@ -2234,7 +3546,14 @@
       "license": "MIT",
       "install": "npx skills add ehmo/platform-design-skills --skill watchos-design-guidelines",
       "run": null,
-      "card": "https://design.oryks.org/items/platform-design-skills.md"
+      "card": "https://design.oryks.org/items/platform-design-skills.md",
+      "page": "https://design.oryks.org/items/watchos-design-guidelines.md",
+      "read": "https://raw.githubusercontent.com/ehmo/platform-design-skills/main/skills/watchos/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/ehmo/platform-design-skills/main/skills/watchos/rules/_sections.md"
+      ],
+      "folder": "https://github.com/ehmo/platform-design-skills/tree/main/skills/watchos"
     },
     {
       "name": "visionos-design-guidelines",
@@ -2246,7 +3565,14 @@
       "license": "MIT",
       "install": "npx skills add ehmo/platform-design-skills --skill visionos-design-guidelines",
       "run": null,
-      "card": "https://design.oryks.org/items/platform-design-skills.md"
+      "card": "https://design.oryks.org/items/platform-design-skills.md",
+      "page": "https://design.oryks.org/items/visionos-design-guidelines.md",
+      "read": "https://raw.githubusercontent.com/ehmo/platform-design-skills/main/skills/visionos/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/ehmo/platform-design-skills/main/skills/visionos/rules/_sections.md"
+      ],
+      "folder": "https://github.com/ehmo/platform-design-skills/tree/main/skills/visionos"
     },
     {
       "name": "tvos-design-guidelines",
@@ -2258,7 +3584,14 @@
       "license": "MIT",
       "install": "npx skills add ehmo/platform-design-skills --skill tvos-design-guidelines",
       "run": null,
-      "card": "https://design.oryks.org/items/platform-design-skills.md"
+      "card": "https://design.oryks.org/items/platform-design-skills.md",
+      "page": "https://design.oryks.org/items/tvos-design-guidelines.md",
+      "read": "https://raw.githubusercontent.com/ehmo/platform-design-skills/main/skills/tvos/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/ehmo/platform-design-skills/main/skills/tvos/rules/_sections.md"
+      ],
+      "folder": "https://github.com/ehmo/platform-design-skills/tree/main/skills/tvos"
     },
     {
       "name": "android-design-guidelines",
@@ -2272,7 +3605,14 @@
       "license": "MIT",
       "install": "npx skills add ehmo/platform-design-skills --skill android-design-guidelines",
       "run": null,
-      "card": "https://design.oryks.org/items/platform-design-skills.md"
+      "card": "https://design.oryks.org/items/platform-design-skills.md",
+      "page": "https://design.oryks.org/items/android-design-guidelines.md",
+      "read": "https://raw.githubusercontent.com/ehmo/platform-design-skills/main/skills/android/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/ehmo/platform-design-skills/main/skills/android/rules/_sections.md"
+      ],
+      "folder": "https://github.com/ehmo/platform-design-skills/tree/main/skills/android"
     },
     {
       "name": "web-design-guidelines",
@@ -2286,7 +3626,14 @@
       "license": "MIT",
       "install": "npx skills add ehmo/platform-design-skills --skill web-design-guidelines",
       "run": null,
-      "card": "https://design.oryks.org/items/platform-design-skills.md"
+      "card": "https://design.oryks.org/items/platform-design-skills.md",
+      "page": "https://design.oryks.org/items/web-design-guidelines.md",
+      "read": "https://raw.githubusercontent.com/ehmo/platform-design-skills/main/skills/web/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/ehmo/platform-design-skills/main/skills/web/rules/_sections.md"
+      ],
+      "folder": "https://github.com/ehmo/platform-design-skills/tree/main/skills/web"
     },
     {
       "name": "refactoring-ui",
@@ -2300,7 +3647,18 @@
       "license": "MIT",
       "install": "npx skills add wondelai/skills --skill refactoring-ui",
       "run": null,
-      "card": "https://design.oryks.org/items/wondelai-skills.md"
+      "card": "https://design.oryks.org/items/wondelai-skills.md",
+      "page": "https://design.oryks.org/items/refactoring-ui.md",
+      "read": "https://raw.githubusercontent.com/wondelai/skills/main/refactoring-ui/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/wondelai/skills/main/refactoring-ui/references/advanced-patterns.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/refactoring-ui/references/theming-dark-mode.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/refactoring-ui/references/accessibility-depth.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/refactoring-ui/references/animation-microinteractions.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/refactoring-ui/references/data-visualization.md"
+      ],
+      "folder": "https://github.com/wondelai/skills/tree/main/refactoring-ui"
     },
     {
       "name": "ux-heuristics",
@@ -2314,7 +3672,20 @@
       "license": "MIT",
       "install": "npx skills add wondelai/skills --skill ux-heuristics",
       "run": null,
-      "card": "https://design.oryks.org/items/wondelai-skills.md"
+      "card": "https://design.oryks.org/items/wondelai-skills.md",
+      "page": "https://design.oryks.org/items/ux-heuristics.md",
+      "read": "https://raw.githubusercontent.com/wondelai/skills/main/ux-heuristics/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/wondelai/skills/main/ux-heuristics/references/krug-principles.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/ux-heuristics/references/nielsen-heuristics.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/ux-heuristics/references/audit-template.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/ux-heuristics/references/wcag-checklist.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/ux-heuristics/references/cultural-ux.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/ux-heuristics/references/heuristic-conflicts.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/ux-heuristics/references/dark-patterns.md"
+      ],
+      "folder": "https://github.com/wondelai/skills/tree/main/ux-heuristics"
     },
     {
       "name": "microinteractions",
@@ -2328,7 +3699,19 @@
       "license": "MIT",
       "install": "npx skills add wondelai/skills --skill microinteractions",
       "run": null,
-      "card": "https://design.oryks.org/items/wondelai-skills.md"
+      "card": "https://design.oryks.org/items/wondelai-skills.md",
+      "page": "https://design.oryks.org/items/microinteractions.md",
+      "read": "https://raw.githubusercontent.com/wondelai/skills/main/microinteractions/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/wondelai/skills/main/microinteractions/references/case-studies.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/microinteractions/references/trigger-design.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/microinteractions/references/rules-and-state.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/microinteractions/references/feedback-patterns.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/microinteractions/references/loops-modes.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/microinteractions/references/signature-moments.md"
+      ],
+      "folder": "https://github.com/wondelai/skills/tree/main/microinteractions"
     },
     {
       "name": "web-typography",
@@ -2340,7 +3723,18 @@
       "license": "MIT",
       "install": "npx skills add wondelai/skills --skill web-typography",
       "run": null,
-      "card": "https://design.oryks.org/items/wondelai-skills.md"
+      "card": "https://design.oryks.org/items/wondelai-skills.md",
+      "page": "https://design.oryks.org/items/web-typography.md",
+      "read": "https://raw.githubusercontent.com/wondelai/skills/main/web-typography/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/wondelai/skills/main/web-typography/references/typeface-anatomy.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/web-typography/references/evaluating-typefaces.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/web-typography/references/pairing-strategies.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/web-typography/references/responsive-typography.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/web-typography/references/css-implementation.md"
+      ],
+      "folder": "https://github.com/wondelai/skills/tree/main/web-typography"
     },
     {
       "name": "design-everyday-things",
@@ -2352,7 +3746,23 @@
       "license": "MIT",
       "install": "npx skills add wondelai/skills --skill design-everyday-things",
       "run": null,
-      "card": "https://design.oryks.org/items/wondelai-skills.md"
+      "card": "https://design.oryks.org/items/wondelai-skills.md",
+      "page": "https://design.oryks.org/items/design-everyday-things.md",
+      "read": "https://raw.githubusercontent.com/wondelai/skills/main/design-everyday-things/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/wondelai/skills/main/design-everyday-things/references/two-gulfs.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/design-everyday-things/references/affordances.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/design-everyday-things/references/signifiers.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/design-everyday-things/references/mappings.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/design-everyday-things/references/constraints.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/design-everyday-things/references/feedback.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/design-everyday-things/references/conceptual-models.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/design-everyday-things/references/case-studies.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/design-everyday-things/references/human-error.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/design-everyday-things/references/seven-stages.md"
+      ],
+      "folder": "https://github.com/wondelai/skills/tree/main/design-everyday-things"
     },
     {
       "name": "top-design",
@@ -2364,7 +3774,18 @@
       "license": "MIT",
       "install": "npx skills add wondelai/skills --skill top-design",
       "run": null,
-      "card": "https://design.oryks.org/items/wondelai-skills.md"
+      "card": "https://design.oryks.org/items/wondelai-skills.md",
+      "page": "https://design.oryks.org/items/top-design.md",
+      "read": "https://raw.githubusercontent.com/wondelai/skills/main/top-design/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/wondelai/skills/main/top-design/references/typography.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/top-design/references/layout-systems.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/top-design/references/animation-patterns.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/top-design/references/case-studies.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/top-design/references/technical-stack.md"
+      ],
+      "folder": "https://github.com/wondelai/skills/tree/main/top-design"
     },
     {
       "name": "ios-hig-design",
@@ -2376,7 +3797,24 @@
       "license": "MIT",
       "install": "npx skills add wondelai/skills --skill ios-hig-design",
       "run": null,
-      "card": "https://design.oryks.org/items/wondelai-skills.md"
+      "card": "https://design.oryks.org/items/wondelai-skills.md",
+      "page": "https://design.oryks.org/items/ios-hig-design.md",
+      "read": "https://raw.githubusercontent.com/wondelai/skills/main/ios-hig-design/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/wondelai/skills/main/ios-hig-design/references/navigation.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/ios-hig-design/references/typography.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/ios-hig-design/references/colors-depth.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/ios-hig-design/references/components.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/ios-hig-design/references/keyboard-input.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/ios-hig-design/references/accessibility.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/ios-hig-design/references/app-icons.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/ios-hig-design/references/gestures.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/ios-hig-design/references/privacy-permissions.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/ios-hig-design/references/widgets-extensions.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/ios-hig-design/references/system-integration.md"
+      ],
+      "folder": "https://github.com/wondelai/skills/tree/main/ios-hig-design"
     },
     {
       "name": "improve-retention",
@@ -2388,7 +3826,20 @@
       "license": "MIT",
       "install": "npx skills add wondelai/skills --skill improve-retention",
       "run": null,
-      "card": "https://design.oryks.org/items/wondelai-skills.md"
+      "card": "https://design.oryks.org/items/wondelai-skills.md",
+      "page": "https://design.oryks.org/items/improve-retention.md",
+      "read": "https://raw.githubusercontent.com/wondelai/skills/main/improve-retention/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/wondelai/skills/main/improve-retention/references/behavior-model.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/improve-retention/references/motivation-waves.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/improve-retention/references/ability-chain.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/improve-retention/references/prompt-design.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/improve-retention/references/tiny-habits.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/improve-retention/references/product-applications.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/improve-retention/references/case-studies.md"
+      ],
+      "folder": "https://github.com/wondelai/skills/tree/main/improve-retention"
     },
     {
       "name": "hooked-ux",
@@ -2400,7 +3851,20 @@
       "license": "MIT",
       "install": "npx skills add wondelai/skills --skill hooked-ux",
       "run": null,
-      "card": "https://design.oryks.org/items/wondelai-skills.md"
+      "card": "https://design.oryks.org/items/wondelai-skills.md",
+      "page": "https://design.oryks.org/items/hooked-ux.md",
+      "read": "https://raw.githubusercontent.com/wondelai/skills/main/hooked-ux/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/wondelai/skills/main/hooked-ux/references/triggers.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/hooked-ux/references/product-applications.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/hooked-ux/references/rewards.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/hooked-ux/references/neuroscience-foundations.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/hooked-ux/references/habit-testing.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/hooked-ux/references/case-studies.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/hooked-ux/references/ethical-boundaries.md"
+      ],
+      "folder": "https://github.com/wondelai/skills/tree/main/hooked-ux"
     },
     {
       "name": "lean-ux",
@@ -2412,7 +3876,19 @@
       "license": "MIT",
       "install": "npx skills add wondelai/skills --skill lean-ux",
       "run": null,
-      "card": "https://design.oryks.org/items/wondelai-skills.md"
+      "card": "https://design.oryks.org/items/wondelai-skills.md",
+      "page": "https://design.oryks.org/items/lean-ux.md",
+      "read": "https://raw.githubusercontent.com/wondelai/skills/main/lean-ux/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/wondelai/skills/main/lean-ux/references/hypothesis-canvas.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/lean-ux/references/outcome-metrics.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/lean-ux/references/experiment-patterns.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/lean-ux/references/collaborative-design.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/lean-ux/references/agile-integration.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/lean-ux/references/case-studies.md"
+      ],
+      "folder": "https://github.com/wondelai/skills/tree/main/lean-ux"
     },
     {
       "name": "steve-jobs-design-review",
@@ -2424,7 +3900,153 @@
       "license": "MIT",
       "install": "npx skills add wondelai/skills --skill steve-jobs-design-review",
       "run": null,
-      "card": "https://design.oryks.org/items/wondelai-skills.md"
+      "card": "https://design.oryks.org/items/wondelai-skills.md",
+      "page": "https://design.oryks.org/items/steve-jobs-design-review.md",
+      "read": "https://raw.githubusercontent.com/wondelai/skills/main/steve-jobs-design-review/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/wondelai/skills/main/steve-jobs-design-review/references/simplicity-and-focus.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/steve-jobs-design-review/references/review-protocol.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/steve-jobs-design-review/references/end-to-end-experience.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/steve-jobs-design-review/references/demo-culture.md",
+        "https://raw.githubusercontent.com/wondelai/skills/main/steve-jobs-design-review/references/case-studies.md"
+      ],
+      "folder": "https://github.com/wondelai/skills/tree/main/steve-jobs-design-review"
+    },
+    {
+      "name": "winui-design",
+      "pack": "WinUI skills",
+      "does": "Chooses controls, navigation, layout and theming for a WinUI 3 screen, and checks that each API exists.",
+      "jobs": [
+        "desktop-app"
+      ],
+      "needs": null,
+      "tokens": 3300,
+      "license": "MIT",
+      "install": "claude plugin marketplace add microsoft/win-dev-skills\nclaude plugin install winui@win-dev-skills",
+      "run": null,
+      "card": "https://design.oryks.org/items/winui-skills.md",
+      "page": "https://design.oryks.org/items/winui-design.md",
+      "read": "https://raw.githubusercontent.com/microsoft/winappCli/main/plugins/winui/agent-plugin/skills/winui-design/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/microsoft/winappCli/main/plugins/winui/agent-plugin/skills/winui-design/references/brushes-and-icons.md",
+        "https://raw.githubusercontent.com/microsoft/winappCli/main/plugins/winui/agent-plugin/skills/winui-design/references/theme-accessibility.md",
+        "https://raw.githubusercontent.com/microsoft/winappCli/main/plugins/winui/agent-plugin/skills/winui-design/references/layout-review.md"
+      ],
+      "folder": "https://github.com/microsoft/winappCli/tree/main/plugins/winui/agent-plugin/skills/winui-design"
+    },
+    {
+      "name": "winui-dev-workflow",
+      "pack": "WinUI skills",
+      "does": "Creates, builds and runs a WinUI 3 app and fixes build errors and crashes.",
+      "jobs": [],
+      "needs": "WinApp CLI 0.7+ on Windows",
+      "tokens": 1900,
+      "license": "MIT",
+      "install": "claude plugin marketplace add microsoft/win-dev-skills\nclaude plugin install winui@win-dev-skills",
+      "run": null,
+      "card": "https://design.oryks.org/items/winui-skills.md",
+      "page": "https://design.oryks.org/items/winui-dev-workflow.md",
+      "read": "https://raw.githubusercontent.com/microsoft/winappCli/main/plugins/winui/agent-plugin/skills/winui-dev-workflow/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/microsoft/winappCli/tree/main/plugins/winui/agent-plugin/skills/winui-dev-workflow"
+    },
+    {
+      "name": "winui-setup",
+      "pack": "WinUI skills",
+      "does": "Installs and checks what you need to build WinUI 3 apps.",
+      "jobs": [],
+      "needs": "Windows",
+      "tokens": 1900,
+      "license": "MIT",
+      "install": "claude plugin marketplace add microsoft/win-dev-skills\nclaude plugin install winui@win-dev-skills",
+      "run": null,
+      "card": "https://design.oryks.org/items/winui-skills.md",
+      "page": "https://design.oryks.org/items/winui-setup.md",
+      "read": "https://raw.githubusercontent.com/microsoft/winappCli/main/plugins/winui/agent-plugin/skills/winui-setup/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/microsoft/winappCli/tree/main/plugins/winui/agent-plugin/skills/winui-setup"
+    },
+    {
+      "name": "winui-ui-testing",
+      "pack": "WinUI skills",
+      "does": "Writes and runs automated interface tests for Windows apps, with screenshots.",
+      "jobs": [],
+      "needs": "WinApp CLI 0.7+ on Windows",
+      "tokens": 5400,
+      "license": "MIT",
+      "install": "claude plugin marketplace add microsoft/win-dev-skills\nclaude plugin install winui@win-dev-skills",
+      "run": null,
+      "card": "https://design.oryks.org/items/winui-skills.md",
+      "page": "https://design.oryks.org/items/winui-ui-testing.md",
+      "read": "https://raw.githubusercontent.com/microsoft/winappCli/main/plugins/winui/agent-plugin/skills/winui-ui-testing/SKILL.md",
+      "then": null,
+      "references": [],
+      "folder": "https://github.com/microsoft/winappCli/tree/main/plugins/winui/agent-plugin/skills/winui-ui-testing"
+    },
+    {
+      "name": "winui-code-review",
+      "pack": "WinUI skills",
+      "does": "Reviews WinUI 3 code for structure, accessibility, theming, security and speed.",
+      "jobs": [],
+      "needs": null,
+      "tokens": 1400,
+      "license": "MIT",
+      "install": "claude plugin marketplace add microsoft/win-dev-skills\nclaude plugin install winui@win-dev-skills",
+      "run": null,
+      "card": "https://design.oryks.org/items/winui-skills.md",
+      "page": "https://design.oryks.org/items/winui-code-review.md",
+      "read": "https://raw.githubusercontent.com/microsoft/winappCli/main/plugins/winui/agent-plugin/skills/winui-code-review/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/microsoft/winappCli/main/plugins/winui/agent-plugin/skills/winui-code-review/references/quality-rules.md"
+      ],
+      "folder": "https://github.com/microsoft/winappCli/tree/main/plugins/winui/agent-plugin/skills/winui-code-review"
+    },
+    {
+      "name": "winui-packaging",
+      "pack": "WinUI skills",
+      "does": "Packages, signs and publishes a WinUI 3 app, including to the Microsoft Store.",
+      "jobs": [],
+      "needs": "WinApp CLI 0.7+ on Windows",
+      "tokens": 1600,
+      "license": "MIT",
+      "install": "claude plugin marketplace add microsoft/win-dev-skills\nclaude plugin install winui@win-dev-skills",
+      "run": null,
+      "card": "https://design.oryks.org/items/winui-skills.md",
+      "page": "https://design.oryks.org/items/winui-packaging.md",
+      "read": "https://raw.githubusercontent.com/microsoft/winappCli/main/plugins/winui/agent-plugin/skills/winui-packaging/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/microsoft/winappCli/main/plugins/winui/agent-plugin/skills/winui-packaging/references/sourcegen-patterns.md"
+      ],
+      "folder": "https://github.com/microsoft/winappCli/tree/main/plugins/winui/agent-plugin/skills/winui-packaging"
+    },
+    {
+      "name": "winui-wpf-migration",
+      "pack": "WinUI skills",
+      "does": "Moves a WPF app to WinUI 3 while keeping its behavior.",
+      "jobs": [],
+      "needs": "Windows and .NET SDK 8+",
+      "tokens": 2400,
+      "license": "MIT",
+      "install": "claude plugin marketplace add microsoft/win-dev-skills\nclaude plugin install winui@win-dev-skills",
+      "run": null,
+      "card": "https://design.oryks.org/items/winui-skills.md",
+      "page": "https://design.oryks.org/items/winui-wpf-migration.md",
+      "read": "https://raw.githubusercontent.com/microsoft/winappCli/main/plugins/winui/agent-plugin/skills/winui-wpf-migration/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/microsoft/winappCli/main/plugins/winui/agent-plugin/skills/winui-wpf-migration/references/project-and-application-migration.md",
+        "https://raw.githubusercontent.com/microsoft/winappCli/main/plugins/winui/agent-plugin/skills/winui-wpf-migration/references/namespace-api-mapping.md",
+        "https://raw.githubusercontent.com/microsoft/winappCli/main/plugins/winui/agent-plugin/skills/winui-wpf-migration/references/xaml-migration.md",
+        "https://raw.githubusercontent.com/microsoft/winappCli/main/plugins/winui/agent-plugin/skills/winui-wpf-migration/references/threading-and-windowing.md",
+        "https://raw.githubusercontent.com/microsoft/winappCli/main/plugins/winui/agent-plugin/skills/winui-wpf-migration/references/imaging-migration.md"
+      ],
+      "folder": "https://github.com/microsoft/winappCli/tree/main/plugins/winui/agent-plugin/skills/winui-wpf-migration"
     }
   ]
 }

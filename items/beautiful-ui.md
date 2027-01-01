@@ -6,7 +6,7 @@
 - **Framework:** React, Tailwind CSS
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — MIT, copy the code from the site
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **Website:** https://www.beautifului.dev
 - **Added:** 2027-01-01 · **Source:** User link
 

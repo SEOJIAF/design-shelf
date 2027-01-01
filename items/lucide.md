@@ -6,7 +6,7 @@
 - **Framework:** React, Vue, Svelte, JavaScript
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source ISC
-- **License:** ISC (Feather-derived icons MIT) (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** ISC (Feather-derived icons MIT) (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 26,676 (as of 2027-01-01)
 - **Website:** https://lucide.dev
 - **Repository:** https://github.com/lucide-icons/lucide

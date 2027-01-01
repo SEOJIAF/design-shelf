@@ -6,7 +6,7 @@
 - **Framework:** JavaScript (SVG)
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — open-source ISC
-- **License:** ISC (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** ISC (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 5,470 (as of 2027-01-01)
 - **Website:** https://observablehq.github.io/plot/
 - **Repository:** https://github.com/observablehq/plot

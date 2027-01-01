@@ -6,7 +6,7 @@
 - **Framework:** React Native
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** freemium: freemium — Free OSS companion repo; paid mobile screens in beUI Pro ($249 Web+Mobile Lifetime)
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 17 (as of 2027-01-01)
 - **Website:** https://beui.dev/
 - **Repository:** https://github.com/starc007/beui-native

@@ -6,7 +6,7 @@
 - **Framework:** React
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 8,908 (as of 2027-01-01)
 - **Website:** https://vaul.emilkowal.ski
 - **Repository:** https://github.com/emilkowalski/vaul

@@ -6,7 +6,7 @@
 - **Framework:** React >=17, TypeScript, @react-spring/web
 - **Maturity:** early (new or small; pin versions and expect change)
 - **Pricing:** free: free
-- **License:** MIT (declared in package.json/npm; no root LICENSE file) (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (declared in package.json/npm; no root LICENSE file) (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 11 (as of 2027-01-01)
 - **Website:** https://textengine.textura.agency
 - **Repository:** https://github.com/textura-agency/spring-text-engine

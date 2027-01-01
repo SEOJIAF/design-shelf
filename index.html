@@ -4,22 +4,129 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Design Shelf · UI libraries, skills and references</title>
-    <meta name="description" content="Browse, filter and shortlist 187 UI libraries, agent skills, fonts, tools and design references. Agents: see llms.txt, catalog.json and SKILL.md." />
+    <meta name="description" content="Browse, filter and shortlist 207 UI libraries, agent skills, fonts, tools and design references. A catalog to pick from, not a style to copy. Agents: start with llms.txt." />
     <link rel="alternate" type="text/plain" href="./llms.txt" title="llms.txt: how agents should use this catalog" />
     <link rel="alternate" type="application/json" href="./catalog.json" title="Full catalog as JSON" />
     <link rel="alternate" type="text/markdown" href="./SKILL.md" title="Agent skill: design-shelf" />
     <link rel="alternate" type="application/json" href="./recommend.json" title="Recommended stacks per task" />
     <link rel="alternate" type="application/json" href="./.well-known/agent.json" title="Agent endpoints" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231c2130'/%3E%3Cpath d='M7 9h5v12H7zm7 3h5v9h-5zm7-5h4v14h-4zM6 23h20v3H6z' fill='%23fff'/%3E%3C/svg%3E" />
-    <script>try{var t=JSON.parse(localStorage.getItem('shelf.theme'));if(t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.classList.add('dark')}catch(e){}</script>
-    <script defer src="./assets/index-Ba98g1OE.js"></script>
+    <style>.js #static{display:none}#static{max-width:48rem;margin:0 auto;padding:2rem 1rem;line-height:1.6}#static h2{margin-top:2rem;font-size:1.5rem;font-weight:600}#static h1{font-size:2rem;font-weight:600}#static h3{margin-top:1rem;font-weight:600}#static p{margin-top:.75rem}#static a{text-decoration:underline}</style>
+    <script>document.documentElement.classList.add('js');try{var t=JSON.parse(localStorage.getItem('shelf.theme'));if(t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.classList.add('dark')}catch(e){}</script>
+    <script defer src="./assets/index-wkihKSw8.js"></script>
   </head>
   <body>
-    <div id="root"></div>
-    <noscript>
-      <p>The Design Shelf: 187 checked UI libraries, agent skills, fonts, tools and design references.
-        Agents and scripts: read <a href="./llms.txt">llms.txt</a> for how to pick a tool, the full data in <a href="./catalog.json">catalog.json</a>,
-        or install the agent skill from <a href="./SKILL.md">SKILL.md</a> (https://design.oryks.org/SKILL.md).</p>
-    </noscript>
+    <div id="root"><div id="static">
+      <h1>The Design Shelf</h1>
+      <p><strong>This site is a catalog to pick tools from, not a style to copy. Take the look of your work from the brief, the project and the tool you pick, never from this site.</strong></p>
+      <p>207 checked UI libraries, agent skills, fonts, tools and design references, each with price, license, caveats and when to use it. Checked 2027-01-01.</p>
+      <p>Agents: start with <a href="./llms.txt">llms.txt</a>, or install <a href="./SKILL.md">SKILL.md</a> as a skill. As data: <a href="./jobs.json">jobs.json</a>, <a href="./skills.json">skills.json</a>, <a href="./catalog.json">catalog.json</a>.</p>
+      <p>Every shared link has a plain page: /?stack=landing-page is <a href="./stacks/landing-page.md">/stacks/landing-page.md</a>, /?job=new-page is <a href="./jobs/new-page.md">/jobs/new-page.md</a>, /#item=shadcn-ui is <a href="./items/shadcn-ui.md">/items/shadcn-ui.md</a>.</p>
+      <h2>Whole builds</h2>
+      <ul>
+        <li><a href="./stacks/landing-page.md">Landing page</a>: A marketing or product landing page that feels crafted, not templated. Base components: <a href="./items/shadcn-ui.md">shadcn/ui</a>; Animation: <a href="./items/motion.md">Motion</a>; Smooth scroll: <a href="./items/lenis.md">Lenis</a>; Hero background: <a href="./items/paper-shaders.md">Paper Shaders</a>; Icons: <a href="./items/lucide.md">Lucide</a>; Inspiration: <a href="./items/godly.md">Godly</a>; Agent skill: <a href="./items/taste-skill-leonxlnx-taste-skill.md">Taste Skill (Leonxlnx/taste-skill)</a></li>
+        <li><a href="./stacks/dashboard.md">Dashboard</a>: A data-heavy app dashboard with charts, KPIs and tables. Base components: <a href="./items/shadcn-ui.md">shadcn/ui</a>; Charts: <a href="./items/apache-echarts.md">Apache ECharts</a>; Styled charts: <a href="./items/evil-charts.md">Evil Charts</a>; KPI numbers: <a href="./items/numberflow.md">NumberFlow</a>; Notifications: <a href="./items/sonner.md">Sonner</a>; Icons: <a href="./items/lucide.md">Lucide</a></li>
+        <li><a href="./stacks/3d-hero.md">3D hero</a>: A hero section with a real-time 3D or WebGL centrepiece. 3D in React: <a href="./items/react-three-fiber.md">React Three Fiber</a>; 3D engine: <a href="./items/three-js.md">Three.js</a>; Globe: <a href="./items/cobe.md">Cobe</a>; Scroll choreography: <a href="./items/gsap.md">GSAP</a>; Smooth scroll: <a href="./items/lenis.md">Lenis</a>; Inspiration: <a href="./items/awwwards.md">Awwwards</a></li>
+        <li><a href="./stacks/design-system.md">Design system</a>: Your own accessible component library and token set. Primitives: <a href="./items/base-ui.md">Base UI</a>; Positioning: <a href="./items/floating-ui.md">Floating UI</a>; Tokens: <a href="./items/open-props.md">Open Props</a>; Reference implementation: <a href="./items/shadcn-ui.md">shadcn/ui</a>; Icons: <a href="./items/lucide.md">Lucide</a>; Principles: <a href="./items/laws-of-ux.md">Laws of UX</a></li>
+        <li><a href="./stacks/ai-app-ui.md">AI app UI</a>: Chat, streaming, reasoning and agent interfaces. AI components: <a href="./items/kokonutui.md">KokonutUI</a>; Agent components: <a href="./items/affectui.md">AffectUI</a>; Motion for AI: <a href="./items/orbui.md">OrbUI</a>; Base components: <a href="./items/shadcn-ui.md">shadcn/ui</a>; Animation: <a href="./items/motion.md">Motion</a>; Notifications: <a href="./items/sonner.md">Sonner</a></li>
+        <li><a href="./stacks/agent-design-review.md">Agent design review</a>: Have a coding agent audit and fix the design of an existing UI. Polish and audit: <a href="./items/impeccable.md">Impeccable</a>; De-generify: <a href="./items/unslop.md">Unslop</a>; UX laws review: <a href="./items/charles-skills-charles-design-laws.md">Charles Skills (charles-design-laws)</a>; HIG review: <a href="./items/apple-design-skill-dickwu.md">apple-design-skill (dickwu)</a>; Browser checks: <a href="./items/playwright-mcp.md">Playwright MCP</a>; Art direction: <a href="./items/taste-skill-leonxlnx-taste-skill.md">Taste Skill (Leonxlnx/taste-skill)</a></li>
+      </ul>
+      <h2>Jobs</h2>
+      <h3>Decide the look</h3>
+      <ul>
+        <li><a href="./jobs/new-page.md">Design a new website or landing page</a>: design a landing page; build a portfolio; make it distinctive, not a template; make a cinematic scroll website</li>
+        <li><a href="./jobs/references.md">Find inspiration</a>: find references; moodboard; sites like this</li>
+        <li><a href="./jobs/app-patterns.md">See how real apps solve a screen or flow</a>: how do the best apps do onboarding; show me real checkout flows; mobile UI patterns</li>
+        <li><a href="./jobs/site-studies.md">Study how a standout site is built</a>: how was this site made; 3D portfolio examples; award-winning site breakdown</li>
+        <li><a href="./jobs/fonts.md">Choose a font</a>: which font should I use; headline font; alternative to Inter</li>
+        <li><a href="./jobs/capture-style.md">Turn a look into rules agents follow</a>: write a DESIGN.md; copy the style of this site; keep every page consistent</li>
+        <li><a href="./jobs/templates.md">Start from a template, section or prompt</a>: ready-made landing sections; premium template; website prompts for AI</li>
+      </ul>
+      <h3>Build the interface</h3>
+      <ul>
+        <li><a href="./jobs/components.md">Choose a component library</a>: which UI library; buttons, forms and dialogs; component kit for my app</li>
+        <li><a href="./jobs/design-system.md">Build your own design system</a>: unstyled accessible primitives; headless components; our own component library</li>
+        <li><a href="./jobs/product-ui.md">Design a dashboard or app screen</a>: design an admin panel; build a SaaS settings page; KPI dashboard; add streaks and badges; project timeline</li>
+        <li><a href="./jobs/charts.md">Show data in charts</a>: add graphs; dashboard charts; visualise this dataset; add a map</li>
+        <li><a href="./jobs/ai-chat.md">Build a chat, voice or agent interface</a>: ChatGPT-style UI; streaming messages; voice assistant orb</li>
+        <li><a href="./jobs/small-parts.md">Add icons, toasts or another small part</a>: icon set; toast notifications; cn helper</li>
+        <li><a href="./jobs/rich-text-editor.md">Add a rich text editor</a>: text editor with formatting; Notion-like editor; comment box with mentions</li>
+        <li><a href="./jobs/logos.md">Add or make a logo</a>: logos of our customers; “works with” logo row; make a logo for my app</li>
+        <li><a href="./jobs/desktop-app.md">Build a desktop app</a>: make a Mac app; turn this website into a desktop app; native Windows app</li>
+        <li><a href="./jobs/diagrams.md">Make a diagram or node editor</a>: workflow builder; architecture diagram; flowchart in my app</li>
+        <li><a href="./jobs/figma.md">Turn a Figma design into code</a>: implement this Figma file; build this mockup; design to code</li>
+      </ul>
+      <h3>Add motion</h3>
+      <ul>
+        <li><a href="./jobs/motion-library.md">Choose an animation library</a>: animate in React; scroll animations; which animation library</li>
+        <li><a href="./jobs/motion-craft.md">Make motion feel right</a>: animate this modal; make this drawer feel natural; easing and timing</li>
+        <li><a href="./jobs/fix-motion.md">Fix janky or excessive motion</a>: animation stutters; the app feels slow; too much animation</li>
+        <li><a href="./jobs/animated-components.md">Use ready animated components</a>: animated sections; micro-interactions; fancy buttons and cards</li>
+        <li><a href="./jobs/text-numbers.md">Animate text or numbers</a>: count up; text reveal on scroll; handwriting effect</li>
+        <li><a href="./jobs/apple-look.md">Make it feel like Apple</a>: Apple style; liquid glass; iOS feel</li>
+        <li><a href="./jobs/learn-design.md">Learn the principles</a>: why does this feel off; UX laws; learn animation</li>
+      </ul>
+      <h3>Effects, images and video</h3>
+      <ul>
+        <li><a href="./jobs/hero-background.md">Give a hero a live background</a>: shader background; animated gradient; make this hero pop</li>
+        <li><a href="./jobs/3d-scene.md">Build a 3D scene</a>: 3D hero; interactive 3D model; WebGL scene</li>
+        <li><a href="./jobs/pixel-retro.md">Make pixel art or a retro look</a>: pixel art; 16-bit game; retro arcade style</li>
+        <li><a href="./jobs/technical-art.md">Draw a technical illustration</a>: isometric illustration; exploded view; spec sheet of this component</li>
+        <li><a href="./jobs/images.md">Make posters, mockups or store images</a>: App Store screenshots; poster; put my app on a phone</li>
+        <li><a href="./jobs/product-video.md">Make a product or launch video</a>: launch video; film my app; animated promo</li>
+      </ul>
+      <h3>Improve what exists</h3>
+      <ul>
+        <li><a href="./jobs/unslop.md">Stop it looking AI-made</a>: looks vibe-coded; remove the AI look; too generic</li>
+        <li><a href="./jobs/polish.md">Polish a UI that works</a>: feels off; final pass before shipping; make it feel premium</li>
+        <li><a href="./jobs/ux-review.md">Review a design or flow</a>: critique this page; users get lost; review the UI in this PR</li>
+        <li><a href="./jobs/one-craft.md">Fix type, colour, layout or wording</a>: fix the typography; colours clash; better button labels</li>
+        <li><a href="./jobs/accessibility.md">Make it accessible</a>: WCAG; keyboard navigation; screen reader</li>
+        <li><a href="./jobs/responsive.md">Make it work on every screen</a>: broken on mobile; tablet layout; feel native on a phone</li>
+        <li><a href="./jobs/stress-test.md">Test states and edge cases</a>: long names break it; empty and error states; show every state</li>
+        <li><a href="./jobs/variants.md">Try versions and edit by hand</a>: show me three options; let me click and edit; compare designs</li>
+      </ul>
+      <h3>Set up the agent</h3>
+      <ul>
+        <li><a href="./jobs/see-the-page.md">Let the agent see and test the page</a>: take a screenshot; check it in the browser; test my web app</li>
+        <li><a href="./jobs/coding-process.md">Give the agent a way of working</a>: plan before coding; test-first; review my code</li>
+        <li><a href="./jobs/less-code.md">Use fewer tokens or write less code</a>: the agent over-builds; too expensive; huge diffs</li>
+        <li><a href="./jobs/find-skills.md">Find or write a skill</a>: is there a skill for this; create a skill; write AGENTS.md</li>
+        <li><a href="./jobs/agent-tools.md">Work with agents in an app or team</a>: multiplayer AI editor; understand this codebase; limit what the agent can access</li>
+      </ul>
+      <h2>Every entry</h2>
+      <h3>UI library</h3>
+      <p><a href="./items/flutter.md">Flutter</a>, <a href="./items/shadcn-ui.md">shadcn/ui</a>, <a href="./items/mui.md">MUI (Material UI)</a>, <a href="./items/quill.md">Quill</a>, <a href="./items/daisyui.md">daisyUI</a>, <a href="./items/xyflow.md">XYFlow (React Flow)</a>, <a href="./items/tiptap.md">Tiptap</a>, <a href="./items/mantine.md">Mantine</a>, <a href="./items/avalonia.md">Avalonia</a>, <a href="./items/heroui.md">HeroUI</a>, <a href="./items/tanstack-table.md">TanStack Table</a>, <a href="./items/slint.md">Slint</a>, <a href="./items/magic-ui.md">Magic UI</a>, <a href="./items/lexical.md">Lexical</a>, <a href="./items/radix-primitives.md">Radix Primitives</a>, <a href="./items/plate.md">Plate</a>, <a href="./items/react-aria.md">React Aria</a>, <a href="./items/assistant-ui.md">assistant-ui</a>, <a href="./items/cmdk.md">cmdk</a>, <a href="./items/sonner.md">Sonner</a>, <a href="./items/mapcn.md">mapcn</a>, <a href="./items/base-ui.md">Base UI</a>, <a href="./items/coss-ui.md">coss ui</a>, <a href="./items/blocknote.md">BlockNote</a>, <a href="./items/vaul.md">Vaul</a>, <a href="./items/winui.md">WinUI 3</a>, <a href="./items/ariakit.md">Ariakit</a>, <a href="./items/liquid-glass-ui.md">Liquid Glass UI</a>, <a href="./items/21st-dev.md">21st.dev</a>, <a href="./items/transitions-dev.md">Transitions.dev</a>, <a href="./items/reka-ui.md">Reka UI</a>, <a href="./items/canvas-ui.md">Canvas UI</a>, <a href="./items/libraries-dev.md">Libraries.dev</a>, <a href="./items/ark-ui.md">Ark UI</a>, <a href="./items/kibo-ui.md">Kibo UI</a>, <a href="./items/bits-ui.md">Bits UI</a>, <a href="./items/fancy-components.md">Fancy Components</a>, <a href="./items/evil-charts.md">Evil Charts</a>, <a href="./items/rare-ui.md">Rare UI</a>, <a href="./items/elevenlabs-ui.md">ElevenLabs UI</a>, <a href="./items/kokonutui.md">KokonutUI</a>, <a href="./items/beui.md">beUI</a>, <a href="./items/affectui.md">AffectUI</a>, <a href="./items/boardui.md">BoardUI</a>, <a href="./items/uiarc.md">UIArc</a>, <a href="./items/looseleaf.md">Looseleaf</a>, <a href="./items/watermelon-ui.md">Watermelon UI</a>, <a href="./items/bencho.md">Bencho</a>, <a href="./items/trophy-ui.md">Trophy UI</a>, <a href="./items/orb-ui-exprmntl-unrelated-voice-orb-library.md">orb-ui (exprmntl — unrelated voice orb library)</a>, <a href="./items/originkit.md">OriginKit</a>, <a href="./items/beui-native.md">beUI Native</a>, <a href="./items/dqnamo-lab.md">dqnamo Lab (formerly Kitchen)</a>, <a href="./items/awesmos.md">Awesmos</a>, <a href="./items/hover-dev.md">Hover.dev</a>, <a href="./items/kobra.md">Kobra</a>, <a href="./items/orbui.md">OrbUI</a>, <a href="./items/cult-ui.md">Cult UI</a>, <a href="./items/react-bits.md">React Bits</a>, <a href="./items/uberdesigner.md">uberdesigner</a>, <a href="./items/getlayers-ai.md">GetLayers AI</a>, <a href="./items/skiper-ui.md">Skiper UI</a>, <a href="./items/osmo.md">Osmo</a>, <a href="./items/beautiful-ui.md">Beautiful UI</a>, <a href="./items/aceternity-ui.md">Aceternity UI</a>, <a href="./items/swiftui.md">SwiftUI</a></p>
+      <h3>Agent skill</h3>
+      <p><a href="./items/mattpocock-skills.md">Matt Pocock Skills (mattpocock/skills)</a>, <a href="./items/superpowers.md">Superpowers (obra/superpowers)</a>, <a href="./items/andrej-karpathy-skills.md">Karpathy-Inspired Guidelines (andrej-karpathy-skills)</a>, <a href="./items/ponytail.md">Ponytail</a>, <a href="./items/anthropic-skills.md">Anthropic Skills (anthropics/skills)</a>, <a href="./items/taste-skill-leonxlnx-taste-skill.md">Taste Skill (Leonxlnx/taste-skill)</a>, <a href="./items/impeccable.md">Impeccable</a>, <a href="./items/caveman.md">Caveman</a>, <a href="./items/addyosmani-agent-skills.md">Agent Skills (addyosmani/agent-skills)</a>, <a href="./items/emil-kowalski-skills-incl-apple-design.md">Emil Kowalski Skills (incl. apple-design)</a>, <a href="./items/unslop.md">Unslop</a>, <a href="./items/anatomy.md">Anatomy</a>, <a href="./items/jakubkrehel-skills.md">Jakub Krehel Skills (jakubkrehel/skills)</a>, <a href="./items/remotion-skills.md">Remotion Agent Skills</a>, <a href="./items/apple-design-skill-dickwu.md">apple-design-skill (dickwu)</a>, <a href="./items/ip-as-logo.md">IP as Logo</a>, <a href="./items/interface-design.md">Interface Design</a>, <a href="./items/motionsites-web-builder.md">MotionSites Cinematic Web Builder</a>, <a href="./items/wondelai-skills.md">Wondel.ai Skills (wondelai/skills)</a>, <a href="./items/ibelick-skills.md">ibelick Skills (ibelick/skills)</a>, <a href="./items/pixelcore.md">Pixelcore</a>, <a href="./items/dimensional-drawing.md">Dimensional Drawing</a>, <a href="./items/antialgorithm.md">antialgorithm</a>, <a href="./items/winui-skills.md">WinUI skills</a>, <a href="./items/platform-design-skills.md">Platform Design Skills (ehmo)</a>, <a href="./items/charles-skills-charles-hero-effects.md">Charles Skills (charles-hero-effects)</a>, <a href="./items/charles-skills-charles-design-laws.md">Charles Skills (charles-design-laws)</a>, <a href="./items/charles-skills-charles-ux-animation.md">Charles Skills (charles-ux-animation)</a>, <a href="./items/apple-design-skill-naplesblue.md">apple-design-skill (naplesblue)</a>, <a href="./items/uberdesigner-studio.md">uberdesigner studio</a>, <a href="./items/next16-claude-starter.md">next16-claude-starter</a>, <a href="./items/ai-design-vault.md">ai-design-vault</a>, <a href="./items/stashbase-skills.md">Stashbase Skills</a>, <a href="./items/atlas-stripe-motion.md">Atlas Stripe Motion</a>, <a href="./items/autoae.md">AutoAE</a></p>
+      <h3>Reference</h3>
+      <p><a href="./items/open-ui.md">Open UI</a>, <a href="./items/60fps.md">60fps</a>, <a href="./items/animations-dev.md">Animations.dev</a>, <a href="./items/apple-human-interface-guidelines-wwdc-2018-803.md">Apple Human Interface Guidelines &amp; WWDC 2018 #803</a>, <a href="./items/awwwards.md">Awwwards</a>, <a href="./items/cosmos.md">Cosmos</a>, <a href="./items/eloyb-design-eloy-benoffi-portfolio.md">eloyb.design (Eloy Benoffi portfolio)</a>, <a href="./items/interface-craft.md">Interface Craft</a>, <a href="./items/laws-of-ux.md">Laws of UX</a>, <a href="./items/mobbin.md">Mobbin</a>, <a href="./items/motionsites.md">MotionSites</a>, <a href="./items/refero-styles.md">Refero Styles</a>, <a href="./items/userinterface-wiki.md">UserInterface.wiki</a>, <a href="./items/dark-design.md">Dark</a>, <a href="./items/godly.md">Godly</a>, <a href="./items/minimal-gallery.md">Minimal Gallery</a>, <a href="./items/websites-on-display.md">Websites on Display</a>, <a href="./items/htwkr.md">HTWKR</a>, <a href="./items/twomuch-studio.md">TWOMUCH.STUDIO</a>, <a href="./items/odama-studio.md">Odama Studio</a>, <a href="./items/noomo-labs.md">Noomo Labs</a>, <a href="./items/shopify-editions-winter26.md">Shopify Editions | Winter '26</a>, <a href="./items/studio-loop.md">Studio Loop</a>, <a href="./items/guillaume-colombel.md">Guillaume Colombel</a>, <a href="./items/studio-k95.md">Studio K95</a></p>
+      <h3>Tool</h3>
+      <p><a href="./items/graphify.md">Graphify</a>, <a href="./items/electron.md">Electron</a>, <a href="./items/tauri.md">Tauri</a>, <a href="./items/wails.md">Wails</a>, <a href="./items/blender.md">Blender</a>, <a href="./items/maptoposter.md">MapToPoster</a>, <a href="./items/electrobun.md">Electrobun</a>, <a href="./items/ui-skills.md">UI Skills (registry, CLI and MCP)</a>, <a href="./items/stack-diagram.md">Stack Diagram</a>, <a href="./items/stashbase-cli.md">Stashbase CLI</a>, <a href="./items/shotbase.md">Shotbase</a>, <a href="./items/amoeba.md">Amoeba</a>, <a href="./items/getlayers-tools.md">GetLayers AI Design Tools</a>, <a href="./items/getlayers-figma-plugin.md">GetLayers Figma Plugin</a>, <a href="./items/raylight.md">Raylight</a>, <a href="./items/anti-web-slop.md">Anti Web Slop</a>, <a href="./items/logo-dev.md">Logo.dev</a>, <a href="./items/recraft.md">Recraft</a></p>
+      <h3>Motion library</h3>
+      <p><a href="./items/anime-js.md">Anime.js</a>, <a href="./items/manim.md">Manim Community</a>, <a href="./items/motion.md">Motion</a>, <a href="./items/lottie-web.md">Lottie for Web</a>, <a href="./items/gsap.md">GSAP</a>, <a href="./items/motion-canvas.md">Motion Canvas</a>, <a href="./items/lenis.md">Lenis</a>, <a href="./items/autoanimate.md">AutoAnimate</a>, <a href="./items/numberflow.md">NumberFlow</a>, <a href="./items/motion-primitives.md">Motion-Primitives</a>, <a href="./items/hairline.md">Hairline</a>, <a href="./items/tweenjs.md">TweenJS</a>, <a href="./items/tegaki.md">Tegaki</a>, <a href="./items/ola.md">Ola</a>, <a href="./items/shifty.md">Shifty</a>, <a href="./items/spring-text-engine.md">spring-text-engine</a>, <a href="./items/animate-ui.md">Animate UI</a></p>
+      <h3>Font</h3>
+      <p><a href="./items/geist.md">Geist</a>, <a href="./items/space-grotesk.md">Space Grotesk</a>, <a href="./items/bricolage-grotesque.md">Bricolage Grotesque</a>, <a href="./items/instrument-serif.md">Instrument Serif</a>, <a href="./items/instrument-sans.md">Instrument Sans</a>, <a href="./items/unbounded.md">Unbounded</a>, <a href="./items/host-grotesk.md">Host Grotesk</a>, <a href="./items/funnel-display.md">Funnel Display</a>, <a href="./items/schibsted-grotesk.md">Schibsted Grotesk</a>, <a href="./items/inter-tight.md">Inter Tight</a>, <a href="./items/onest.md">Onest</a>, <a href="./items/mulish.md">Mulish</a>, <a href="./items/chakra-petch.md">Chakra Petch</a>, <a href="./items/italiana.md">Italiana</a>, <a href="./items/general-sans.md">General Sans</a>, <a href="./items/satoshi.md">Satoshi</a></p>
+      <h3>Creative coding</h3>
+      <p><a href="./items/konva.md">Konva</a>, <a href="./items/two-js.md">Two.js</a>, <a href="./items/css-doodle.md">css-doodle</a>, <a href="./items/ascii-rest.md">ascii.rest</a>, <a href="./items/cloud-lab.md">Cloud Lab</a></p>
+      <h3>MCP server</h3>
+      <p><a href="./items/playwright-mcp.md">Playwright MCP</a>, <a href="./items/figma-mcp-server-guide.md">Figma MCP Server Guide</a>, <a href="./items/getlayers-plugin.md">GetLayers MCP &amp; Plugin</a>, <a href="./items/uberdesigner-skills.md">uberdesigner MCP &amp; Skills</a></p>
+      <h3>Shader library</h3>
+      <p><a href="./items/cobe.md">Cobe</a>, <a href="./items/paper-shaders.md">Paper Shaders</a>, <a href="./items/shader-gradient.md">Shader Gradient</a>, <a href="./items/glsl-studies.md">GLSL Studies</a></p>
+      <h3>Utility</h3>
+      <p><a href="./items/floating-ui.md">Floating UI</a>, <a href="./items/open-props.md">Open Props</a>, <a href="./items/cnfast.md">cnfast</a>, <a href="./items/gifenc.md">gifenc</a></p>
+      <h3>WebGL library</h3>
+      <p><a href="./items/three-js.md">Three.js</a>, <a href="./items/react-three-fiber.md">React Three Fiber</a>, <a href="./items/lume.md">LUME</a></p>
+      <h3>Icon library</h3>
+      <p><a href="./items/lucide.md">Lucide</a>, <a href="./items/simple-icons.md">Simple Icons</a>, <a href="./items/phosphor-icons.md">Phosphor Icons</a></p>
+      <h3>Data viz library</h3>
+      <p><a href="./items/apache-echarts.md">Apache ECharts</a>, <a href="./items/observable-plot.md">Observable Plot</a>, <a href="./items/bklit-ui.md">Bklit UI</a></p>
+      <h3>Asset library</h3>
+      <p><a href="./items/svgl.md">svgl</a>, <a href="./items/horizonx.md">HorizonX</a></p>
+      <h3>VFX library</h3>
+      <p><a href="./items/pixelfx.md">PixelFX</a></p>
+      <h3>Color library</h3>
+      <p><a href="./items/spectral-js.md">Spectral.js</a></p>
+    </div></div>
   </body>
 </html>

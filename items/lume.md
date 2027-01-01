@@ -6,7 +6,7 @@
 - **Framework:** Web components (any framework)
 - **Maturity:** experimental (days old, no releases or license yet; study it, do not depend on it)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 1,976 (as of 2027-01-01)
 - **Website:** https://lume.io/
 - **Repository:** https://github.com/lume/lume

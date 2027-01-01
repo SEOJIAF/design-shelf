@@ -6,7 +6,7 @@
 - **Framework:** React, Vue, Solid, Svelte and more
 - **Maturity:** established (widely used and stable; safe default)
 - **Pricing:** free: free — open-source MIT
-- **License:** MIT (MIT, Apache, ISC, BSD or Unlicense: fine for commercial use with the notice kept)
+- **License:** MIT (MIT, Apache, ISC, BSD, CC0 or Unlicense: fine for commercial use with the notice kept)
 - **GitHub stars:** 28,820 (as of 2027-01-01)
 - **Website:** https://tanstack.com/table/latest
 - **Repository:** https://github.com/TanStack/table
