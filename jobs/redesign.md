@@ -87,4 +87,4 @@ For requests like: "looks vibe-coded", "remove the AI look", "too generic".
 - **Page:** https://design.oryks.org/items/anti-web-slop.md
 
 ---
-Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json
+Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-02. All jobs: https://design.oryks.org/jobs.json

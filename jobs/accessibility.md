@@ -68,4 +68,4 @@ For requests like: "WCAG", "keyboard navigation", "screen reader".
 - **Page:** https://design.oryks.org/items/web-design-guidelines.md
 
 ---
-Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json
+Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-02. All jobs: https://design.oryks.org/jobs.json

@@ -4,8 +4,8 @@
   "notice": "This site is a catalog to pick tools from, not a style to copy. Take the look of your work from the brief, the project and the tool you pick, never from this site.",
   "shape": "One flat list. skills[] = { name, pack, does, jobs[], needs, tokens, license, install, run, card, page, read, then, references[], folder }. read is the raw skill text; then is the second file to read, if any.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2027-01-01",
-  "count": 190,
+  "updated": "2027-01-02",
+  "count": 191,
   "skills": [
     {
       "name": "Unslop",
@@ -462,6 +462,38 @@
       "then": null,
       "references": [],
       "folder": "https://github.com/s1dashu/ip-as-logo-skill"
+    },
+    {
+      "name": "Hallmark",
+      "pack": null,
+      "does": "Designs a page around a material, such as paper or metal. Offers three of its 50 themes, builds the hero first, then checks the result for signs of AI design. Can also redesign or audit an existing page.",
+      "jobs": [
+        "new-page"
+      ],
+      "needs": "Node 18+; Chrome and puppeteer-core for the browser checks",
+      "tokens": 4600,
+      "license": "MIT",
+      "install": "npx skills add nutlope/hallmark",
+      "run": null,
+      "card": "https://design.oryks.org/items/hallmark.md",
+      "page": "https://design.oryks.org/items/hallmark.md",
+      "read": "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/SKILL.md",
+      "then": null,
+      "references": [
+        "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/gates.md",
+        "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/redesign.md",
+        "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/flow.md",
+        "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/brand-truth.md",
+        "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/imagery.md",
+        "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/anatomy.md",
+        "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/macrostructures.md",
+        "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/layout.md",
+        "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/direction.md",
+        "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/craft.md",
+        "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/microinteractions.md",
+        "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/references/interaction-and-states.md"
+      ],
+      "folder": "https://github.com/Nutlope/hallmark/tree/main/skills/hallmark"
     },
     {
       "name": "emil-design-eng",

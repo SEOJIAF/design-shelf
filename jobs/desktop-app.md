@@ -119,4 +119,4 @@ For requests like: "make a Mac app", "turn this website into a desktop app", "na
 - **Page:** https://design.oryks.org/items/winui-design.md
 
 ---
-Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json
+Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-02. All jobs: https://design.oryks.org/jobs.json

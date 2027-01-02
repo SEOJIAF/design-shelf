@@ -9,11 +9,12 @@ Best fit first: take the closest line that suits your stack, price and license. 
 3. **coss ui** (`coss-ui`): You like the shadcn way but want Base UI underneath. free, permissive, growing.
 4. **HeroUI** (`heroui`): You want it good-looking with little styling work. freemium, permissive, established.
 5. **MUI (Material UI)** (`mui`): The product suits Material Design or needs the most mature kit. freemium, license: open-core, established.
-6. **daisyUI** (`daisyui`): Plain HTML or a framework other than React, with Tailwind. freemium, permissive, established.
-7. **beUI Native** (`beui-native`): React Native. freemium, permissive, early.
-8. **Looseleaf** (`looseleaf`): You only need a few small MIT components. free, permissive, early.
-9. **Kibo UI** (`kibo-ui`): You have shadcn/ui and need the larger pieces it leaves out. free, permissive, early.
-10. **21st.dev** (`21st-dev`): You want to compare many community versions of one component. freemium, license: proprietary, growing.
+6. **Astryx** (`astryx`): React 19, a large accessible kit, and beta software is fine. free, permissive, growing.
+7. **daisyUI** (`daisyui`): Plain HTML or a framework other than React, with Tailwind. freemium, permissive, established.
+8. **beUI Native** (`beui-native`): React Native. freemium, permissive, early.
+9. **Looseleaf** (`looseleaf`): You only need a few small MIT components. free, permissive, early.
+10. **Kibo UI** (`kibo-ui`): You have shadcn/ui and need the larger pieces it leaves out. free, permissive, early.
+11. **21st.dev** (`21st-dev`): You want to compare many community versions of one component. freemium, license: proprietary, growing.
 
 Wrong job? If you style everything yourself: [Build your own design system](https://design.oryks.org/jobs/design-system.md). If the point is the animation: [Use ready animated components](https://design.oryks.org/jobs/animated-components.md). If it is a chat or agent interface: [Build a chat, voice or agent interface](https://design.oryks.org/jobs/ai-chat.md).
 
@@ -70,7 +71,17 @@ For requests like: "which UI library", "buttons, forms and dialogs", "component 
 - **Install:** `npm install @mui/material @emotion/react @emotion/styled`
 - **Page:** https://design.oryks.org/items/mui.md
 
-### 6. daisyUI
+### 6. Astryx
+
+- **Pick when:** React 19, a large accessible kit, and beta software is fine
+- **What it does:** Meta’s React design system: 150+ accessible components with themes, dark mode, page templates and a command-line tool made for people and agents.
+- **Skip when:** You are on React 18 or older, do not use React, or cannot accept breaking changes yet.
+- **Facts:** UI library; React 19; free; MIT; growing
+- **Its agent skill:** https://raw.githubusercontent.com/meta/astryx/main/plugins/astryx/skills/astryx/SKILL.md
+- **Install:** `npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex`
+- **Page:** https://design.oryks.org/items/astryx.md
+
+### 7. daisyUI
 
 - **Pick when:** Plain HTML or a framework other than React, with Tailwind
 - **What it does:** Tailwind CSS plugin that adds component class names such as btn and card, for any framework.
@@ -80,7 +91,7 @@ For requests like: "which UI library", "buttons, forms and dialogs", "component 
 - **Install:** `npm install -D daisyui@latest`
 - **Page:** https://design.oryks.org/items/daisyui.md
 
-### 7. beUI Native
+### 8. beUI Native
 
 - **Pick when:** React Native
 - **What it does:** Companion React Native animated component library from the creator of beUI (starc007).
@@ -88,7 +99,7 @@ For requests like: "which UI library", "buttons, forms and dialogs", "component 
 - **Facts:** UI library; React Native; freemium; MIT; early
 - **Page:** https://design.oryks.org/items/beui-native.md
 
-### 8. Looseleaf
+### 9. Looseleaf
 
 - **Pick when:** You only need a few small MIT components
 - **What it does:** 123 lightweight TypeScript UI components (MIT) hosted on GitHub Pages.
@@ -96,7 +107,7 @@ For requests like: "which UI library", "buttons, forms and dialogs", "component 
 - **Facts:** UI library; TypeScript; free; MIT; early
 - **Page:** https://design.oryks.org/items/looseleaf.md
 
-### 9. Kibo UI
+### 10. Kibo UI
 
 - **Pick when:** You have shadcn/ui and need the larger pieces it leaves out
 - **What it does:** Bigger components that shadcn/ui leaves out: Gantt charts, roadmaps, kanban boards, calendars, a text editor, a color picker and file drop zones.
@@ -105,7 +116,7 @@ For requests like: "which UI library", "buttons, forms and dialogs", "component 
 - **Install:** `npx kibo-ui add gantt`
 - **Page:** https://design.oryks.org/items/kibo-ui.md
 
-### 10. 21st.dev
+### 11. 21st.dev
 
 - **Pick when:** You want to compare many community versions of one component
 - **What it does:** Large marketplace of community React components, sections, themes and icons, searchable from the site or by your coding agent. It also saves examples you like, so the agent can follow your taste.
@@ -116,4 +127,4 @@ For requests like: "which UI library", "buttons, forms and dialogs", "component 
 - **Page:** https://design.oryks.org/items/21st-dev.md
 
 ---
-Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json
+Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-02. All jobs: https://design.oryks.org/jobs.json

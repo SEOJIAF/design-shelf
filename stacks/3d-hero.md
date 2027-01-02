@@ -21,4 +21,4 @@ This site is a catalog to pick tools from, not a style to copy. Take the look of
 - **Awwwards:** Returned HTTP 403 to curl WAF (loads cleanly in browser). High-visual SOTD sites are not always accessibility/conversion baselines.
 
 ---
-Same stack for people: https://design.oryks.org/?stack=3d-hero. Checked 2027-01-01. Other stacks: [Landing page](https://design.oryks.org/stacks/landing-page.md), [Dashboard](https://design.oryks.org/stacks/dashboard.md), [Design system](https://design.oryks.org/stacks/design-system.md), [AI app UI](https://design.oryks.org/stacks/ai-app-ui.md), [Agent design review](https://design.oryks.org/stacks/agent-design-review.md).
+Same stack for people: https://design.oryks.org/?stack=3d-hero. Checked 2027-01-02. Other stacks: [Landing page](https://design.oryks.org/stacks/landing-page.md), [Dashboard](https://design.oryks.org/stacks/dashboard.md), [Design system](https://design.oryks.org/stacks/design-system.md), [AI app UI](https://design.oryks.org/stacks/ai-app-ui.md), [Agent design review](https://design.oryks.org/stacks/agent-design-review.md).

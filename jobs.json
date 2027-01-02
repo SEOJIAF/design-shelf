@@ -3,7 +3,7 @@
   "description": "Start here. Match the request to a job, then read its url: candidates in order of fit, with when to pick each.",
   "notice": "This site is a catalog to pick tools from, not a style to copy. Take the look of your work from the brief, the project and the tool you pick, never from this site.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "schemaVersion": 2,
   "shape": "One flat list. jobs[] = { id, title, group, asks[], url, first, candidates[] }. Each candidate is a page name: /items/<name>.md",
   "count": 44,
@@ -22,6 +22,7 @@
       "first": "taste-skill-leonxlnx-taste-skill",
       "candidates": [
         "taste-skill-leonxlnx-taste-skill",
+        "hallmark",
         "charles-unreasonable-craft",
         "impeccable-shape",
         "antialgorithm",
@@ -190,6 +191,7 @@
         "coss-ui",
         "heroui",
         "mui",
+        "astryx",
         "daisyui",
         "beui-native",
         "looseleaf",
@@ -651,6 +653,7 @@
       "candidates": [
         "anatomy",
         "dimensional-drawing",
+        "hairline",
         "stack-diagram",
         "maptoposter",
         "two-js"

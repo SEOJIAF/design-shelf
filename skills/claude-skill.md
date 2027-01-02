@@ -37,6 +37,7 @@ Skills that come with it:
 
 - [3d-website-builder](https://raw.githubusercontent.com/Motionsites-AI/claude-skill/main/plugins/motionsites-web-builder/skills/3d-website-builder/SKILL.md)
 - [cinematic-scroll-websites](https://raw.githubusercontent.com/Motionsites-AI/claude-skill/main/plugins/motionsites-web-builder/skills/cinematic-scroll-websites/SKILL.md)
+- [living-dashboards](https://raw.githubusercontent.com/Motionsites-AI/claude-skill/main/plugins/motionsites-web-builder/skills/living-dashboards/SKILL.md)
 - [walk-in](https://raw.githubusercontent.com/Motionsites-AI/claude-skill/main/plugins/motionsites-web-builder/skills/walk-in/SKILL.md)
 
 Folder: https://github.com/Motionsites-AI/claude-skill/tree/main/plugins/motionsites-web-builder/skills/motionsites-web-builder. It also has scripts or assets, which you only get by installing it.

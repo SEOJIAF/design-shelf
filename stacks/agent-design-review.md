@@ -21,4 +21,4 @@ This site is a catalog to pick tools from, not a style to copy. Take the look of
 - **Taste Skill (Leonxlnx/taste-skill):** Adds a hook that runs a Node check at the end of each turn. Full pages get at least eight sections unless you ask for fewer. New layouts need Node 22+.
 
 ---
-Same stack for people: https://design.oryks.org/?stack=agent-design-review. Checked 2027-01-01. Other stacks: [Landing page](https://design.oryks.org/stacks/landing-page.md), [Dashboard](https://design.oryks.org/stacks/dashboard.md), [3D hero](https://design.oryks.org/stacks/3d-hero.md), [Design system](https://design.oryks.org/stacks/design-system.md), [AI app UI](https://design.oryks.org/stacks/ai-app-ui.md).
+Same stack for people: https://design.oryks.org/?stack=agent-design-review. Checked 2027-01-02. Other stacks: [Landing page](https://design.oryks.org/stacks/landing-page.md), [Dashboard](https://design.oryks.org/stacks/dashboard.md), [3D hero](https://design.oryks.org/stacks/3d-hero.md), [Design system](https://design.oryks.org/stacks/design-system.md), [AI app UI](https://design.oryks.org/stacks/ai-app-ui.md).

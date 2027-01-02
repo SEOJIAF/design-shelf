@@ -60,4 +60,4 @@ For requests like: "text editor with formatting", "Notion-like editor", "comment
 - **Page:** https://design.oryks.org/items/quill.md
 
 ---
-Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json
+Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-02. All jobs: https://design.oryks.org/jobs.json

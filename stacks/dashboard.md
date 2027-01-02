@@ -21,4 +21,4 @@ This site is a catalog to pick tools from, not a style to copy. Take the look of
 - **Lucide:** Keep the Feather license notice in your bundle. Trademarks still apply to brand logos. Verified active by Scout research on 22 Dec 2026.
 
 ---
-Same stack for people: https://design.oryks.org/?stack=dashboard. Checked 2027-01-01. Other stacks: [Landing page](https://design.oryks.org/stacks/landing-page.md), [3D hero](https://design.oryks.org/stacks/3d-hero.md), [Design system](https://design.oryks.org/stacks/design-system.md), [AI app UI](https://design.oryks.org/stacks/ai-app-ui.md), [Agent design review](https://design.oryks.org/stacks/agent-design-review.md).
+Same stack for people: https://design.oryks.org/?stack=dashboard. Checked 2027-01-02. Other stacks: [Landing page](https://design.oryks.org/stacks/landing-page.md), [3D hero](https://design.oryks.org/stacks/3d-hero.md), [Design system](https://design.oryks.org/stacks/design-system.md), [AI app UI](https://design.oryks.org/stacks/ai-app-ui.md), [Agent design review](https://design.oryks.org/stacks/agent-design-review.md).

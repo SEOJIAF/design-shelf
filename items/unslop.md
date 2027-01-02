@@ -7,7 +7,7 @@
 - **Maturity:** growing (actively developed with real adoption; check the changelog)
 - **Pricing:** free: free — CC-BY-4.0 (commercial allowed WITH attribution to Damir Sokolovsky / @heydamir); creator also sells paid $199 reviews & 3-day unslops
 - **License:** CC-BY-4.0 (open with conditions (SIL OFL, MPL, GPL/AGPL, CC BY, Commons Clause): read the terms first)
-- **GitHub stars:** 32,558 (as of 2027-01-01)
+- **GitHub stars:** 36,446 (as of 2027-01-01)
 - **Website:** https://heydamir.design/unslop
 - **Repository:** https://github.com/heydamir/unslop
 - **Works on:** existing work

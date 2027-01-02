@@ -93,4 +93,4 @@ For requests like: "animate in React", "scroll animations", "which animation lib
 - **Page:** https://design.oryks.org/items/tweenjs.md
 
 ---
-Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json
+Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-02. All jobs: https://design.oryks.org/jobs.json

@@ -6,9 +6,10 @@ Same page as https://design.oryks.org/jobs/technical-art.md
 
 1. **Anatomy** (`anatomy`): It explains how something works and reacts to the reader. free, permissive, growing, 8,400 tokens. Style risk: Strong look: isometric 3D machine drawings. Feedback from a user: “i dont like this 3d yellow look”. [Text](https://raw.githubusercontent.com/wheresryan22/anatomy/main/SKILL.md)
 2. **Dimensional Drawing** (`dimensional-drawing`): It is a measured black-and-white sheet. free, permissive, early, 1,500+ tokens. [Text](https://raw.githubusercontent.com/enesozturk/dimensional-drawing/main/skills/dimensional-drawing/SKILL.md)
-3. **Stack Diagram** (`stack-diagram`): A plain system diagram is enough. free, permissive, growing.
-4. **MapToPoster** (`maptoposter`): It is a map poster. free, permissive, growing.
-5. **Two.js** (`two-js`): You draw flat shapes in code, as SVG, canvas or WebGL. free, permissive, established.
+3. **Hairline** (`hairline`): You want a ready line figure that reacts to the pointer. free, permissive, growing.
+4. **Stack Diagram** (`stack-diagram`): A plain system diagram is enough. free, permissive, growing.
+5. **MapToPoster** (`maptoposter`): It is a map poster. free, permissive, growing.
+6. **Two.js** (`two-js`): You draw flat shapes in code, as SVG, canvas or WebGL. free, permissive, established.
 
 ## Details
 
@@ -36,7 +37,17 @@ For requests like: "isometric illustration", "exploded view", "spec sheet of thi
 - **Install:** `npx skills add enesozturk/dimensional-drawing`
 - **Page:** https://design.oryks.org/items/dimensional-drawing.md
 
-### 3. Stack Diagram
+### 3. Hairline
+
+- **Pick when:** You want a ready line figure that reacts to the pointer
+- **What it does:** 33 ready-made isometric line figures that react to the pointer. They are SVG with no dependencies, for plain JavaScript or React.
+- **Skip when:** You need UI components, general animation or a figure outside the set, unless an agent draws one with its skill.
+- **Facts:** Asset library; JavaScript, React; free; MIT; growing
+- **Its agent skill:** https://raw.githubusercontent.com/lucasmarkes/hairline/main/skills/hairline-adopt/SKILL.md
+- **Install:** `npm i @lucasmarkes/hairline`
+- **Page:** https://design.oryks.org/items/hairline.md
+
+### 4. Stack Diagram
 
 - **Pick when:** A plain system diagram is enough
 - **What it does:** Turns a one-sentence architecture description into a clean stack diagram using official tech logos fetched at build time.
@@ -45,7 +56,7 @@ For requests like: "isometric illustration", "exploded view", "spec sheet of thi
 - **Its agent skill:** https://raw.githubusercontent.com/caru-ini/stack-diagram/main/skills/stack-diagram/SKILL.md (2 reference files on its page)
 - **Page:** https://design.oryks.org/items/stack-diagram.md
 
-### 4. MapToPoster
+### 5. MapToPoster
 
 - **Pick when:** It is a map poster
 - **What it does:** Python generator that turns real-world geographic map data into minimalist poster artwork.
@@ -53,7 +64,7 @@ For requests like: "isometric illustration", "exploded view", "spec sheet of thi
 - **Facts:** Tool; Python CLI; free; MIT; growing
 - **Page:** https://design.oryks.org/items/maptoposter.md
 
-### 5. Two.js
+### 6. Two.js
 
 - **Pick when:** You draw flat shapes in code, as SVG, canvas or WebGL
 - **What it does:** One API for 2D shapes and animation that can draw to SVG, canvas or WebGL.
@@ -64,4 +75,4 @@ For requests like: "isometric illustration", "exploded view", "spec sheet of thi
 - **Page:** https://design.oryks.org/items/two-js.md
 
 ---
-Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json
+Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-02. All jobs: https://design.oryks.org/jobs.json

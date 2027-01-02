@@ -17,7 +17,7 @@ Best fit first: take the closest line that suits your stack, price and license. 
 13. **Bencho** (`bencho`): Micro-interactions with sound. freemium, license: unclear, early.
 14. **Kobra** (`kobra`): Click sounds and an MCP install. freemium, license: proprietary, early.
 15. **Canvas UI** (`canvas-ui`): Effects drawn on canvas. free, license: conditions, growing.
-16. **Hairline** (`hairline`): Fine line detail. free, permissive, growing.
+16. **Hairline** (`hairline`): Line illustrations that react to the pointer. free, permissive, growing.
 17. **dqnamo Lab (formerly Kitchen)** (`dqnamo-lab`): Small experiments such as scramble text. free, license: unclear, early.
 18. **Fancy Components** (`fancy-components`): Playful pieces such as falling objects and image trails. free, permissive, growing.
 19. **Osmo** (`osmo`): Webflow or plain HTML, and you will pay for a membership. paid, license: proprietary, growing.
@@ -159,11 +159,12 @@ For requests like: "animated sections", "micro-interactions", "fancy buttons and
 
 ### 16. Hairline
 
-- **Pick when:** Fine line detail
-- **What it does:** Fine-line / precision motion & UI detail TypeScript library.
-- **Skip when:** You need a full animation engine with timelines.
-- **Facts:** Motion library; TypeScript; free; MIT; growing
+- **Pick when:** Line illustrations that react to the pointer
+- **What it does:** 33 ready-made isometric line figures that react to the pointer. They are SVG with no dependencies, for plain JavaScript or React.
+- **Skip when:** You need UI components, general animation or a figure outside the set, unless an agent draws one with its skill.
+- **Facts:** Asset library; JavaScript, React; free; MIT; growing
 - **Its agent skill:** https://raw.githubusercontent.com/lucasmarkes/hairline/main/skills/hairline-adopt/SKILL.md
+- **Install:** `npm i @lucasmarkes/hairline`
 - **Page:** https://design.oryks.org/items/hairline.md
 
 ### 17. dqnamo Lab (formerly Kitchen)
@@ -210,4 +211,4 @@ For requests like: "animated sections", "micro-interactions", "fancy buttons and
 - **Page:** https://design.oryks.org/items/rare-ui.md
 
 ---
-Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json
+Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-02. All jobs: https://design.oryks.org/jobs.json

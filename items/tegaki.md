@@ -30,8 +30,8 @@ Relatively new repo (created Mar 2026).
 
 ## Alternatives
 
-- [Hairline](https://design.oryks.org/items/hairline.md): You want precise fine-line motion and detailing on UI.
 - [Anime.js](https://design.oryks.org/items/anime-js.md): You want a lightweight engine for CSS, SVG and canvas animation.
+- [Motion](https://design.oryks.org/items/motion.md): You need the standard React animation library for gestures, layout and exit animations.
 
 ## Jobs it is a candidate for
 

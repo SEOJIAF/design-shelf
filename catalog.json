@@ -2,8 +2,8 @@
   "name": "The Design Shelf",
   "description": "Curated, checked catalog of UI libraries, component kits, motion, icon, shader, WebGL and data-viz libraries, fonts, design references and agent design skills, each with pricing, license, caveats and when to use it.",
   "siteUrl": "https://design.oryks.org",
-  "updated": "2027-01-01",
-  "count": 207,
+  "updated": "2027-01-02",
+  "count": 209,
   "schemaVersion": 2,
   "files": {
     "jobs": "https://design.oryks.org/jobs.json",
@@ -70,9 +70,9 @@
     "shader-library": "Shader library",
     "utility": "Utility",
     "webgl-library": "WebGL library",
+    "asset-library": "Asset library",
     "icon-library": "Icon library",
     "dataviz-library": "Data viz library",
-    "asset-library": "Asset library",
     "vfx-library": "VFX library",
     "color-library": "Color library"
   },
@@ -553,7 +553,7 @@
       "tier": "free",
       "license": "CC-BY-4.0",
       "licenseGroup": "conditions",
-      "stars": 32558,
+      "stars": 36446,
       "install": "npx skills add heydamir/unslop",
       "use_when": "An existing screen has purple gradients, glows, emoji labels, uneven spacing or shouting copy and should look designed. Also works from a live URL or a screenshot.",
       "avoid_when": "There is no UI yet, or the screen is already well designed and needs a final polish.",
@@ -1112,36 +1112,38 @@
       "name": "Hairline",
       "url": "https://hairline.lucasmarkes.com/",
       "repo": "https://github.com/lucasmarkes/hairline",
-      "type": "motion-library",
-      "typeLabel": "Motion library",
-      "framework": "TypeScript",
+      "type": "asset-library",
+      "typeLabel": "Asset library",
+      "framework": "JavaScript, React",
       "maturity": "growing",
       "pricing": "free — open-source MIT TypeScript library",
       "tier": "free",
       "license": "MIT",
       "licenseGroup": "permissive",
-      "stars": 5200,
-      "install": null,
-      "use_when": "You want precise fine-line motion and detailing on UI.",
-      "avoid_when": "You need a full animation engine with timelines.",
+      "stars": 5626,
+      "install": "npm i @lucasmarkes/hairline",
+      "use_when": "You want a technical line illustration for a hero, feature card or empty state that responds when people point at it.",
+      "avoid_when": "You need UI components, general animation or a figure outside the set, unless an agent draws one with its skill.",
       "alternatives": [
-        "tegaki",
-        "motion"
+        "anatomy",
+        "dimensional-drawing",
+        "two-js"
       ],
       "tags": [
-        "motion-library",
+        "asset-library",
         "free",
         "permissive",
         "growing",
         "github",
         "reel"
       ],
-      "description": "Fine-line / precision motion & UI detail TypeScript library.",
-      "caveats": "Created Oct 2026; verify active maintenance before locking production stacks.",
+      "description": "33 ready-made isometric line figures that react to the pointer. They are SVG with no dependencies, for plain JavaScript or React.",
+      "caveats": "Version 0.5, so pin it. Ships as ES modules only, so require() does not work. React 18+ is needed only for the React version.",
       "read": "https://raw.githubusercontent.com/lucasmarkes/hairline/main/skills/hairline-adopt/SKILL.md",
       "preferredStack": false,
       "jobs": [
-        "animated-components"
+        "animated-components",
+        "technical-art"
       ],
       "source": "Instagram reel",
       "reels": [
@@ -1224,8 +1226,8 @@
       "use_when": "You want handwriting or stroke-drawing animations.",
       "avoid_when": "You need general UI transitions.",
       "alternatives": [
-        "hairline",
-        "anime-js"
+        "anime-js",
+        "motion"
       ],
       "tags": [
         "motion-library",
@@ -10774,6 +10776,132 @@
       "image": "https://design.oryks.org/assets/slint.webp",
       "page": "https://design.oryks.org/#item=slint",
       "markdown": "https://design.oryks.org/items/slint.md"
+    },
+    {
+      "slug": "astryx",
+      "name": "Astryx",
+      "url": "https://astryx.atmeta.com/",
+      "repo": "https://github.com/meta/astryx",
+      "type": "ui-library",
+      "typeLabel": "UI library",
+      "framework": "React 19",
+      "maturity": "growing",
+      "pricing": "free — open-source MIT",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 38494,
+      "install": "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex",
+      "use_when": "You want one complete, accessible kit for a React 19 app, and want to restyle it with Tailwind, CSS modules or plain CSS.",
+      "avoid_when": "You are on React 18 or older, do not use React, or cannot accept breaking changes yet.",
+      "alternatives": [
+        "mantine",
+        "shadcn-ui",
+        "mui"
+      ],
+      "tags": [
+        "ui-library",
+        "free",
+        "permissive",
+        "growing",
+        "github",
+        "reel"
+      ],
+      "description": "Meta’s React design system: 150+ accessible components with themes, dark mode, page templates and a command-line tool made for people and agents.",
+      "caveats": "Still in beta, so pin the version. Needs React 19+, and the command-line tool needs Node 22.13+. Its init command writes a guide into your AGENTS.md or CLAUDE.md.",
+      "read": "https://raw.githubusercontent.com/meta/astryx/main/plugins/astryx/skills/astryx/SKILL.md",
+      "preferredStack": false,
+      "jobs": [
+        "components"
+      ],
+      "source": "Instagram reel",
+      "reels": [
+        "Dgc2pEQAIr2"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/Dgc2pEQAIr2/"
+      ],
+      "added": "2027-01-02",
+      "image": "https://design.oryks.org/assets/astryx.webp",
+      "page": "https://design.oryks.org/#item=astryx",
+      "markdown": "https://design.oryks.org/items/astryx.md"
+    },
+    {
+      "slug": "hallmark",
+      "name": "Hallmark",
+      "url": "https://www.usehallmark.com/",
+      "repo": "https://github.com/Nutlope/hallmark",
+      "type": "skill",
+      "typeLabel": "Agent skill",
+      "framework": "Agent skill (Claude Code, Codex, Cursor)",
+      "maturity": "growing",
+      "pricing": "free — open-source MIT skill",
+      "tier": "free",
+      "license": "MIT",
+      "licenseGroup": "permissive",
+      "stars": 74272,
+      "install": "npx skills add nutlope/hallmark",
+      "use_when": "You want a new page with a strong look and would rather choose from three directions than write a long brief.",
+      "avoid_when": "The project already has a design system to follow, or it is a dashboard or native app.",
+      "alternatives": [
+        "taste-skill-leonxlnx-taste-skill",
+        "impeccable",
+        "unslop"
+      ],
+      "tags": [
+        "skill",
+        "free",
+        "permissive",
+        "growing",
+        "github",
+        "reel"
+      ],
+      "description": "Designs a page around a material, such as paper or metal. Offers three of its 50 themes, builds the hero first, then checks the result for signs of AI design. Can also redesign or audit an existing page.",
+      "caveats": "Asks you to pick a theme before it builds. Without Chrome and puppeteer-core it only runs the checks that need no browser. Its stock photos keep their own licenses, credited on the page.",
+      "read": "https://raw.githubusercontent.com/Nutlope/hallmark/main/skills/hallmark/SKILL.md",
+      "preferredStack": false,
+      "jobs": [
+        "new-page"
+      ],
+      "skill": {
+        "stage": [
+          "new",
+          "existing"
+        ],
+        "gives": "A finished page in HTML and CSS, or a list of problems if you ask for an audit",
+        "needs": "Node 18+; Chrome and puppeteer-core for the browser checks",
+        "asks": [
+          "Make a landing page for my coffee roastery with Hallmark",
+          "/hallmark audit this page"
+        ],
+        "instead": [
+          {
+            "slug": "taste-skill-leonxlnx-taste-skill",
+            "when": "you want it built from the brief without choosing a theme"
+          },
+          {
+            "slug": "impeccable",
+            "when": "you want to fix one thing at a time, or it is a native app screen"
+          },
+          {
+            "slug": "unslop",
+            "when": "the page exists and only its look should change"
+          }
+        ],
+        "checked": "2027-01-02",
+        "tokens": 4600
+      },
+      "source": "Instagram reel",
+      "reels": [
+        "Dgc2pEQAIr2"
+      ],
+      "reelUrls": [
+        "https://www.instagram.com/reel/Dgc2pEQAIr2/"
+      ],
+      "added": "2027-01-02",
+      "image": "https://design.oryks.org/assets/hallmark.webp",
+      "page": "https://design.oryks.org/#item=hallmark",
+      "markdown": "https://design.oryks.org/items/hallmark.md"
     }
   ]
 }

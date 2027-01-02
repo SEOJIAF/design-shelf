@@ -21,4 +21,4 @@ This site is a catalog to pick tools from, not a style to copy. Take the look of
 - **Sonner:** Client-only: mount a single <Toaster /> at the root. React Strict Mode's double effects can duplicate toasts. Pass theme explicitly. Verified active by Scout research on 22 Dec 2026.
 
 ---
-Same stack for people: https://design.oryks.org/?stack=ai-app-ui. Checked 2027-01-01. Other stacks: [Landing page](https://design.oryks.org/stacks/landing-page.md), [Dashboard](https://design.oryks.org/stacks/dashboard.md), [3D hero](https://design.oryks.org/stacks/3d-hero.md), [Design system](https://design.oryks.org/stacks/design-system.md), [Agent design review](https://design.oryks.org/stacks/agent-design-review.md).
+Same stack for people: https://design.oryks.org/?stack=ai-app-ui. Checked 2027-01-02. Other stacks: [Landing page](https://design.oryks.org/stacks/landing-page.md), [Dashboard](https://design.oryks.org/stacks/dashboard.md), [3D hero](https://design.oryks.org/stacks/3d-hero.md), [Design system](https://design.oryks.org/stacks/design-system.md), [Agent design review](https://design.oryks.org/stacks/agent-design-review.md).

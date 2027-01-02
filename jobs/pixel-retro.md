@@ -51,4 +51,4 @@ For requests like: "pixel art", "16-bit game", "retro arcade style".
 - **Page:** https://design.oryks.org/items/charles-arcade-assets.md
 
 ---
-Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json
+Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-02. All jobs: https://design.oryks.org/jobs.json

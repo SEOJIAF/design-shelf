@@ -95,4 +95,4 @@ For requests like: "ChatGPT-style UI", "streaming messages", "voice assistant or
 - **Page:** https://design.oryks.org/items/beautiful-ui.md
 
 ---
-Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-01. All jobs: https://design.oryks.org/jobs.json
+Read the page of your pick before you recommend it: it has the caveats. Checked 2027-01-02. All jobs: https://design.oryks.org/jobs.json
